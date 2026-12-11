@@ -1,0 +1,68 @@
+{
+  "id": "goldilocks",
+  "title": "Goldilocks and the Three Bears",
+  "licence": "public-domain",
+  "source": "English folk tale (Robert Southey, The Story of the Three Bears, 1837), retold for Blendy",
+  "cover": "media/images/story-three-bears.webp",
+  "pages": [
+    {
+      "text": "Three bears lived in a little house in the woods: Daddy Bear, Mummy Bear and Baby Bear.",
+      "image": "media/images/stories/goldilocks-1.webp",
+      "audio": "media/audio/stories/goldilocks-1.mp3"
+    },
+    {
+      "text": "One morning, their porridge was too hot to eat, so they went for a walk.",
+      "image": "media/images/stories/goldilocks-2.webp",
+      "audio": "media/audio/stories/goldilocks-2.mp3"
+    },
+    {
+      "text": "A girl called Goldilocks came to the little house and went inside.",
+      "image": "media/images/stories/goldilocks-3.webp",
+      "audio": "media/audio/stories/goldilocks-3.mp3"
+    },
+    {
+      "text": "She tasted the porridge. Baby Bear's porridge was just right, so she ate it all up.",
+      "image": "media/images/stories/goldilocks-4.webp",
+      "audio": "media/audio/stories/goldilocks-4.mp3"
+    },
+    {
+      "text": "She felt sleepy, so she went upstairs. Baby Bear's bed was just right, and she fell fast asleep.",
+      "image": "media/images/stories/goldilocks-5.webp",
+      "audio": "media/audio/stories/goldilocks-5.mp3"
+    },
+    {
+      "text": "The three bears came home. \"Someone has been eating my porridge!\" said Baby Bear.",
+      "image": "media/images/stories/goldilocks-6.webp",
+      "audio": "media/audio/stories/goldilocks-6.mp3"
+    },
+    {
+      "text": "\"Someone is sleeping in my bed!\" said Baby Bear.",
+      "image": "media/images/stories/goldilocks-7.webp",
+      "audio": "media/audio/stories/goldilocks-7.mp3"
+    },
+    {
+      "text": "Goldilocks woke up, saw the three bears and ran all the way home.",
+      "image": "media/images/stories/goldilocks-8.webp",
+      "audio": "media/audio/stories/goldilocks-8.mp3"
+    }
+  ],
+  "question": {
+    "text": "Who ate Baby Bear's porridge?",
+    "audio": "media/audio/stories/goldilocks-question.mp3",
+    "answer": "girl",
+    "model": {
+      "text": "Goldilocks ate Baby Bear's porridge.",
+      "audio": "media/audio/stories/goldilocks-answer.mp3"
+    },
+    "pictures": [
+      {
+        "id": "bear",
+        "image": "media/images/bear.webp"
+      },
+      {
+        "id": "girl",
+        "image": "media/images/girl.webp"
+      }
+    ]
+  }
+}

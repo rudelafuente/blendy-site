@@ -1,0 +1,134 @@
+{
+  "id": "more-letters",
+  "title": "j v w x y z zz qu",
+  "colour": "--color-consonant",
+  "kind": "letters",
+  "newSounds": [
+    {
+      "id": "ks",
+      "ipa": "ks",
+      "audio": "media/sounds/ks.mp3"
+    },
+    {
+      "id": "kw",
+      "ipa": "kw",
+      "audio": "media/sounds/kw.mp3"
+    }
+  ],
+  "newGpcs": [
+    {
+      "id": "j",
+      "grapheme": "j",
+      "soundId": "j",
+      "kind": "single",
+      "example": "jam"
+    },
+    {
+      "id": "v",
+      "grapheme": "v",
+      "soundId": "v",
+      "kind": "single",
+      "example": "van"
+    },
+    {
+      "id": "w",
+      "grapheme": "w",
+      "soundId": "w",
+      "kind": "single",
+      "example": "web"
+    },
+    {
+      "id": "x",
+      "grapheme": "x",
+      "soundId": "ks",
+      "kind": "single",
+      "example": "box"
+    },
+    {
+      "id": "y",
+      "grapheme": "y",
+      "soundId": "y",
+      "kind": "single",
+      "example": "yoyo"
+    },
+    {
+      "id": "z",
+      "grapheme": "z",
+      "soundId": "z",
+      "kind": "single",
+      "example": "zip"
+    },
+    {
+      "id": "zz",
+      "grapheme": "zz",
+      "soundId": "z",
+      "kind": "digraph",
+      "example": "puzzle"
+    },
+    {
+      "id": "qu",
+      "grapheme": "qu",
+      "soundId": "kw",
+      "kind": "digraph",
+      "example": "quilt"
+    }
+  ],
+  "pictures": [
+    {
+      "word": "box",
+      "sounds": ["b", "o", "ks"],
+      "image": "media/images/box.webp",
+      "audio": "media/audio/words/box.mp3"
+    },
+    {
+      "word": "yoyo",
+      "sounds": ["y", "oa", "y", "oa"],
+      "image": "media/images/yoyo.webp",
+      "audio": "media/audio/words/yoyo.mp3"
+    },
+    {
+      "word": "zip",
+      "sounds": ["z", "i", "p"],
+      "image": "media/images/zip.webp",
+      "audio": "media/audio/words/zip.mp3"
+    },
+    {
+      "word": "puzzle",
+      "sounds": ["p", "u", "z", "schwa", "l"],
+      "image": "media/images/puzzle.webp",
+      "audio": "media/audio/words/puzzle.mp3"
+    },
+    {
+      "word": "quilt",
+      "sounds": ["kw", "i", "l", "t"],
+      "image": "media/images/quilt.webp",
+      "audio": "media/audio/words/quilt.mp3"
+    }
+  ],
+  "stickers": [
+    {
+      "id": "yoyo",
+      "image": "media/images/yoyo.webp"
+    },
+    {
+      "id": "puzzle",
+      "image": "media/images/puzzle.webp"
+    },
+    {
+      "id": "van",
+      "image": "media/images/van.webp"
+    },
+    {
+      "id": "jet",
+      "image": "media/images/jet.webp"
+    },
+    {
+      "id": "web",
+      "image": "media/images/web.webp"
+    },
+    {
+      "id": "zip",
+      "image": "media/images/zip.webp"
+    }
+  ]
+}

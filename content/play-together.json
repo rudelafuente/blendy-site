@@ -1,0 +1,211 @@
+{
+  "stages": {
+    "sound-games": [
+      {
+        "id": "i-spy-in-the-car",
+        "title": "I spy in the car",
+        "instructions": "Say \"I spy with my little eye something beginning with /s/\", saying the pure sound, not the letter name. Take turns. When your child guesses, say the word slowly together: s-u-n.",
+        "sounds": ["s", "m", "t"],
+        "words": ["sun"]
+      },
+      {
+        "id": "robot-talk",
+        "title": "Robot talk",
+        "instructions": "Talk like a robot and say a word one sound at a time: \"Touch your l-e-g!\", \"Where is the c-u-p?\". Your child blends the sounds and finds it. Then let them be the robot.",
+        "words": ["leg", "cup", "bed"]
+      },
+      {
+        "id": "odd-one-out",
+        "title": "Odd one out",
+        "instructions": "Say three words, two that start with the same sound: sun, sock, dog. Ask which one sounds different. Say them again slowly if your child is not sure.",
+        "sounds": ["s", "d"],
+        "words": ["sun", "sock", "dog"]
+      },
+      {
+        "id": "ship-or-sip",
+        "title": "Ship or sip?",
+        "instructions": "Say two words that sound nearly the same: ship and sip, ship and chip. Your child holds a finger to their lips for /sh/ and pretends to drink for /s/. Swap roles.",
+        "sounds": ["sh", "s", "ch"],
+        "words": ["ship", "sip", "chip"]
+      },
+      {
+        "id": "last-sound-echo",
+        "title": "Last sound echo",
+        "instructions": "Say a word and ask your child to echo only its last sound: hat ends with /t/, bus ends with /s/. Keep the sounds short: /t/, not \"tuh\".",
+        "sounds": ["t", "s"],
+        "words": ["hat", "bus"]
+      }
+    ],
+    "single-letters": [
+      {
+        "id": "letter-hunt",
+        "title": "Letter hunt on a walk",
+        "instructions": "Look for the letters your child knows on signs, shop fronts and number plates. Say the sound, not the name: /s/ for s, /a/ for a.",
+        "sounds": ["s", "a", "t", "p"]
+      },
+      {
+        "id": "sand-tray-letters",
+        "title": "Sand tray letters",
+        "instructions": "Spread salt, flour or sand on a tray. Say a sound and let your child write its letter with one finger, saying the sound as they write. Shake the tray to start again.",
+        "sounds": ["i", "n", "m", "d"]
+      },
+      {
+        "id": "sound-bag",
+        "title": "Sound bag",
+        "instructions": "Put a few small things in a bag: a pen, a cup, a toy dog. Your child takes one out, says its first sound and points to that letter on a fridge magnet or a page.",
+        "sounds": ["p", "k", "d"],
+        "words": ["pen", "cup", "dog"]
+      },
+      {
+        "id": "letters-on-my-back",
+        "title": "Letters on my back",
+        "instructions": "Draw a letter on your child's back with your finger and ask for its sound. Then swap: your child draws one on your back.",
+        "sounds": ["g", "o", "e", "u", "r", "h", "b", "f", "l"]
+      }
+    ],
+    "pink": [
+      {
+        "id": "robot-words",
+        "title": "Robot words",
+        "instructions": "Say a word in sounds, c-a-t, and ask your child to blend it and point to it in the room or in a book. Then they say a word in sounds for you.",
+        "words": ["cat", "cup", "pen", "hat"]
+      },
+      {
+        "id": "label-the-house",
+        "title": "Label the house",
+        "instructions": "Write short words on sticky notes: bed, mug, cup, mat, lid. Your child reads each one, sounding it out if needed, and sticks it on the thing.",
+        "words": ["bed", "mug", "cup", "mat", "lid"]
+      },
+      {
+        "id": "change-one-sound",
+        "title": "Change one sound",
+        "instructions": "Say cat. Now change /k/ to /h/: what is it? Hat! Then /m/: mat. Use fridge magnets if you have them, or just play out loud.",
+        "sounds": ["k", "h", "m"],
+        "words": ["cat", "hat", "mat"]
+      }
+    ],
+    "more-letters": [
+      {
+        "id": "buzzy-z",
+        "title": "Buzzy z",
+        "instructions": "Buzz like a bee, /zzz/, and look for things with that sound: a zip, a zebra crossing, a puzzle. Your child buzzes each time they find one.",
+        "sounds": ["z"],
+        "words": ["zip", "puzzle"]
+      },
+      {
+        "id": "x-marks-the-box",
+        "title": "X marks the box",
+        "instructions": "Hide a toy in a box and draw an x on it. Say box slowly and listen for /ks/ at the end. Find more: fox, six.",
+        "sounds": ["ks"],
+        "words": ["box", "fox"]
+      },
+      {
+        "id": "quick-quiet-quilt",
+        "title": "Quick, quiet quilt",
+        "instructions": "Say quick, quiet, quilt and ask what sound they share: /kw/. Walk quickly, then quietly, as your child says each word.",
+        "sounds": ["kw"],
+        "words": ["quilt"]
+      },
+      {
+        "id": "jam-van-yoyo",
+        "title": "Jam, van, yoyo",
+        "instructions": "Take turns saying a word that starts with /j/, /v/ or /y/: jam, van, yoyo. Jump for /j/, pretend to drive for /v/ and nod yes for /y/.",
+        "sounds": ["j", "v", "y"],
+        "words": ["jam", "van", "yoyo"]
+      }
+    ],
+    "blue": [
+      {
+        "id": "hop-the-sounds",
+        "title": "Hop the sounds",
+        "instructions": "Say a word like frog and hop once for each sound: f-r-o-g is four hops. Try drum, flag and stamp.",
+        "words": ["frog", "drum", "flag", "stamp"]
+      },
+      {
+        "id": "shopping-list",
+        "title": "Shopping list",
+        "instructions": "Write two or three words on a shopping list, such as milk and plum. At the shop, your child reads the list and finds each thing.",
+        "words": ["milk", "plum", "crisp"]
+      },
+      {
+        "id": "silly-sentences",
+        "title": "Silly sentences",
+        "instructions": "Make up a silly sentence with two words that start with two sounds together: the crab can clap, the frog has a flag. Your child says the first two sounds of each word.",
+        "words": ["crab", "clap", "frog", "flag"]
+      },
+      {
+        "id": "bedtime-blends",
+        "title": "Bedtime blends",
+        "instructions": "While you read a bedtime story, stop at a short word your child can read, like stick, swim or tent, and let them read it to you.",
+        "words": ["stick", "swim", "tent"]
+      }
+    ],
+    "green": [
+      {
+        "id": "quiet-sh",
+        "title": "Sh! The quiet game",
+        "instructions": "Put a finger to your lips and say /sh/. Whisper words with /sh/ in turn: ship, fish, shell, brush. The one who says a word without /sh/ has to whisper the next one.",
+        "sounds": ["sh"],
+        "words": ["ship", "fish", "shell", "brush"]
+      },
+      {
+        "id": "choo-choo-train",
+        "title": "Choo-choo train",
+        "instructions": "Be a train going /ch/ /ch/ /ch/ around the room. Stop at a chair, a chin or a cheek and say the word. Who can find the most?",
+        "sounds": ["ch"],
+        "words": ["chair", "chin", "chip"]
+      },
+      {
+        "id": "rain-train-snail",
+        "title": "Rain, train, snail",
+        "instructions": "Listen for /ai/ on a rainy walk: rain, snail, tail, train. Each time your child hears it, they draw a snail trail in the air.",
+        "sounds": ["ai"],
+        "words": ["rain", "snail", "train"]
+      },
+      {
+        "id": "star-spotting",
+        "title": "Star spotting in the car",
+        "instructions": "On a journey, say /ar/ each time you see a car, a park or a star sticker. Write car or star on a misty window and read it together.",
+        "sounds": ["ar"],
+        "words": ["car", "park", "star"]
+      },
+      {
+        "id": "moon-and-spoon",
+        "title": "Moon and spoon",
+        "instructions": "Hold a spoon up like a moon and say /oo/. Find more /oo/ words together: food, boot, zoo, pool.",
+        "sounds": ["oo-long"],
+        "words": ["moon", "spoon", "food"]
+      }
+    ],
+    "green-alternatives": [
+      {
+        "id": "spelling-sort",
+        "title": "Two ways to spell it",
+        "instructions": "Write play, cake and rain on paper. Read them together and ask what sound they share: /ai/. Circle the letters that spell it in each word.",
+        "sounds": ["ai"],
+        "words": ["play", "cake", "rain"]
+      },
+      {
+        "id": "ee-team",
+        "title": "The /ee/ team",
+        "instructions": "Find things with /ee/ on a walk: a tree, a bee, a leaf, the sea. Write two of them down at home and spot the different spellings.",
+        "sounds": ["ee"],
+        "words": ["tree", "bee", "leaf", "sea"]
+      },
+      {
+        "id": "snow-boat-bone",
+        "title": "Snow, boat, bone",
+        "instructions": "Say /oa/ like a surprised \"oh!\" whenever you hear it: snow, boat, bone, rope. Then write one word and let your child change one sound.",
+        "sounds": ["oa"],
+        "words": ["snow", "boat", "bone", "rope"]
+      },
+      {
+        "id": "cloud-and-cow",
+        "title": "Cloud and cow",
+        "instructions": "Say /ow/ as if you bumped your toe. Look for clouds, a cow, a mouth to shout with, and read cloud and cow together.",
+        "sounds": ["ow"],
+        "words": ["cloud", "cow", "mouth"]
+      }
+    ]
+  }
+}

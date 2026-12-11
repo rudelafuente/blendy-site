@@ -1,0 +1,4 @@
+{
+  "stages": ["sound-games", "single-letters", "pink", "more-letters", "blue", "green", "green-alternatives"],
+  "stories": ["three-little-pigs", "gingerbread-man", "lion-and-mouse", "hare-and-tortoise", "goldilocks"]
+}

@@ -1,0 +1,292 @@
+{
+  "sounds": [
+    {
+      "audio": "media/sounds/a.mp3",
+      "source": "legacy",
+      "reviewed": true,
+      "flagged": false
+    },
+    {
+      "audio": "media/sounds/ai.mp3",
+      "source": "legacy",
+      "reviewed": true,
+      "flagged": false
+    },
+    {
+      "audio": "media/sounds/air.mp3",
+      "source": "legacy",
+      "reviewed": true,
+      "flagged": false
+    },
+    {
+      "audio": "media/sounds/ar.mp3",
+      "source": "legacy",
+      "reviewed": true,
+      "flagged": false
+    },
+    {
+      "audio": "media/sounds/b.mp3",
+      "source": "legacy",
+      "reviewed": true,
+      "flagged": false
+    },
+    {
+      "audio": "media/sounds/ch.mp3",
+      "source": "legacy",
+      "reviewed": true,
+      "flagged": false
+    },
+    {
+      "audio": "media/sounds/d.mp3",
+      "source": "legacy",
+      "reviewed": true,
+      "flagged": false
+    },
+    {
+      "audio": "media/sounds/e.mp3",
+      "source": "legacy",
+      "reviewed": true,
+      "flagged": false
+    },
+    {
+      "audio": "media/sounds/ear.mp3",
+      "source": "legacy",
+      "reviewed": true,
+      "flagged": false
+    },
+    {
+      "audio": "media/sounds/ee.mp3",
+      "source": "legacy",
+      "reviewed": true,
+      "flagged": false
+    },
+    {
+      "audio": "media/sounds/f.mp3",
+      "source": "legacy",
+      "reviewed": true,
+      "flagged": false
+    },
+    {
+      "audio": "media/sounds/g.mp3",
+      "source": "legacy",
+      "reviewed": true,
+      "flagged": false
+    },
+    {
+      "audio": "media/sounds/gz.mp3",
+      "source": "legacy",
+      "reviewed": true,
+      "flagged": false
+    },
+    {
+      "audio": "media/sounds/h.mp3",
+      "source": "legacy",
+      "reviewed": true,
+      "flagged": false
+    },
+    {
+      "audio": "media/sounds/i.mp3",
+      "source": "legacy",
+      "reviewed": true,
+      "flagged": false
+    },
+    {
+      "audio": "media/sounds/igh.mp3",
+      "source": "legacy",
+      "reviewed": true,
+      "flagged": false
+    },
+    {
+      "audio": "media/sounds/j.mp3",
+      "source": "legacy",
+      "reviewed": true,
+      "flagged": false
+    },
+    {
+      "audio": "media/sounds/k.mp3",
+      "source": "legacy",
+      "reviewed": true,
+      "flagged": false
+    },
+    {
+      "audio": "media/sounds/ks.mp3",
+      "source": "legacy",
+      "reviewed": true,
+      "flagged": false
+    },
+    {
+      "audio": "media/sounds/kw.mp3",
+      "source": "legacy",
+      "reviewed": true,
+      "flagged": false
+    },
+    {
+      "audio": "media/sounds/l.mp3",
+      "source": "legacy",
+      "reviewed": true,
+      "flagged": false
+    },
+    {
+      "audio": "media/sounds/m.mp3",
+      "source": "legacy",
+      "reviewed": true,
+      "flagged": false
+    },
+    {
+      "audio": "media/sounds/n.mp3",
+      "source": "legacy",
+      "reviewed": true,
+      "flagged": false
+    },
+    {
+      "audio": "media/sounds/ng.mp3",
+      "source": "legacy",
+      "reviewed": true,
+      "flagged": false
+    },
+    {
+      "audio": "media/sounds/o.mp3",
+      "source": "legacy",
+      "reviewed": true,
+      "flagged": false
+    },
+    {
+      "audio": "media/sounds/oa.mp3",
+      "source": "legacy",
+      "reviewed": true,
+      "flagged": false
+    },
+    {
+      "audio": "media/sounds/oi.mp3",
+      "source": "legacy",
+      "reviewed": true,
+      "flagged": false
+    },
+    {
+      "audio": "media/sounds/oo-long.mp3",
+      "source": "legacy",
+      "reviewed": true,
+      "flagged": false
+    },
+    {
+      "audio": "media/sounds/oo-short.mp3",
+      "source": "legacy",
+      "reviewed": true,
+      "flagged": false
+    },
+    {
+      "audio": "media/sounds/or.mp3",
+      "source": "legacy",
+      "reviewed": true,
+      "flagged": false
+    },
+    {
+      "audio": "media/sounds/ow.mp3",
+      "source": "legacy",
+      "reviewed": true,
+      "flagged": false
+    },
+    {
+      "audio": "media/sounds/p.mp3",
+      "source": "legacy",
+      "reviewed": true,
+      "flagged": false
+    },
+    {
+      "audio": "media/sounds/r.mp3",
+      "source": "legacy",
+      "reviewed": true,
+      "flagged": false
+    },
+    {
+      "audio": "media/sounds/s.mp3",
+      "source": "legacy",
+      "reviewed": true,
+      "flagged": false
+    },
+    {
+      "audio": "media/sounds/schwa.mp3",
+      "source": "legacy",
+      "reviewed": true,
+      "flagged": false
+    },
+    {
+      "audio": "media/sounds/sh.mp3",
+      "source": "legacy",
+      "reviewed": true,
+      "flagged": false
+    },
+    {
+      "audio": "media/sounds/t.mp3",
+      "source": "legacy",
+      "reviewed": true,
+      "flagged": false
+    },
+    {
+      "audio": "media/sounds/th-voiced.mp3",
+      "source": "legacy",
+      "reviewed": true,
+      "flagged": false
+    },
+    {
+      "audio": "media/sounds/th.mp3",
+      "source": "legacy",
+      "reviewed": true,
+      "flagged": false
+    },
+    {
+      "audio": "media/sounds/u.mp3",
+      "source": "legacy",
+      "reviewed": true,
+      "flagged": false
+    },
+    {
+      "audio": "media/sounds/ur.mp3",
+      "source": "legacy",
+      "reviewed": true,
+      "flagged": false
+    },
+    {
+      "audio": "media/sounds/ure.mp3",
+      "source": "legacy",
+      "reviewed": true,
+      "flagged": false
+    },
+    {
+      "audio": "media/sounds/v.mp3",
+      "source": "legacy",
+      "reviewed": true,
+      "flagged": false
+    },
+    {
+      "audio": "media/sounds/w.mp3",
+      "source": "legacy",
+      "reviewed": true,
+      "flagged": false
+    },
+    {
+      "audio": "media/sounds/y.mp3",
+      "source": "legacy",
+      "reviewed": true,
+      "flagged": false
+    },
+    {
+      "audio": "media/sounds/yoo.mp3",
+      "source": "legacy",
+      "reviewed": true,
+      "flagged": false
+    },
+    {
+      "audio": "media/sounds/z.mp3",
+      "source": "legacy",
+      "reviewed": true,
+      "flagged": false
+    },
+    {
+      "audio": "media/sounds/zh.mp3",
+      "source": "legacy",
+      "reviewed": true,
+      "flagged": false
+    }
+  ]
+}

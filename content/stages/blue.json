@@ -1,0 +1,1331 @@
+{
+  "id": "blue",
+  "title": "Blue series",
+  "colour": "--color-vowel",
+  "kind": "reading",
+  "puzzleWords": [
+    {
+      "id": "puzzle-he",
+      "spelling": "he",
+      "audio": "media/audio/words/puzzle-he.mp3"
+    },
+    {
+      "id": "puzzle-she",
+      "spelling": "she",
+      "audio": "media/audio/words/puzzle-she.mp3"
+    },
+    {
+      "id": "puzzle-we",
+      "spelling": "we",
+      "audio": "media/audio/words/puzzle-we.mp3"
+    },
+    {
+      "id": "puzzle-me",
+      "spelling": "me",
+      "audio": "media/audio/words/puzzle-me.mp3"
+    },
+    {
+      "id": "puzzle-be",
+      "spelling": "be",
+      "audio": "media/audio/words/puzzle-be.mp3"
+    },
+    {
+      "id": "puzzle-was",
+      "spelling": "was",
+      "audio": "media/audio/words/puzzle-was.mp3"
+    },
+    {
+      "id": "puzzle-my",
+      "spelling": "my",
+      "audio": "media/audio/words/puzzle-my.mp3"
+    },
+    {
+      "id": "puzzle-you",
+      "spelling": "you",
+      "audio": "media/audio/words/puzzle-you.mp3"
+    },
+    {
+      "id": "puzzle-they",
+      "spelling": "they",
+      "audio": "media/audio/words/puzzle-they.mp3"
+    },
+    {
+      "id": "puzzle-her",
+      "spelling": "her",
+      "audio": "media/audio/words/puzzle-her.mp3"
+    },
+    {
+      "id": "puzzle-all",
+      "spelling": "all",
+      "audio": "media/audio/words/puzzle-all.mp3"
+    },
+    {
+      "id": "puzzle-are",
+      "spelling": "are",
+      "audio": "media/audio/words/puzzle-are.mp3"
+    }
+  ],
+  "words": [
+    {
+      "id": "frog",
+      "spelling": "frog",
+      "gpcs": ["f", "r", "o", "g"],
+      "imageable": true,
+      "image": "media/images/frog.webp",
+      "audio": "media/audio/words/frog.mp3",
+      "example": {
+        "text": "This is a frog. The frog jumps into the pond.",
+        "audio": "media/audio/examples/frog.mp3"
+      }
+    },
+    {
+      "id": "flag",
+      "spelling": "flag",
+      "gpcs": ["f", "l", "a", "g"],
+      "imageable": true,
+      "image": "media/images/flag.webp",
+      "audio": "media/audio/words/flag.mp3",
+      "example": {
+        "text": "This is a flag. The flag flaps in the wind.",
+        "audio": "media/audio/examples/flag.mp3"
+      }
+    },
+    {
+      "id": "crab",
+      "spelling": "crab",
+      "gpcs": ["c", "r", "a", "b"],
+      "imageable": true,
+      "image": "media/images/crab.webp",
+      "audio": "media/audio/words/crab.mp3",
+      "example": {
+        "text": "This is a crab. The crab walks sideways on the sand.",
+        "audio": "media/audio/examples/crab.mp3"
+      }
+    },
+    {
+      "id": "drum",
+      "spelling": "drum",
+      "gpcs": ["d", "r", "u", "m"],
+      "imageable": true,
+      "image": "media/images/drum.webp",
+      "audio": "media/audio/words/drum.mp3",
+      "example": {
+        "text": "This is a drum. Bang, bang goes the drum!",
+        "audio": "media/audio/examples/drum.mp3"
+      }
+    },
+    {
+      "id": "plug",
+      "spelling": "plug",
+      "gpcs": ["p", "l", "u", "g"],
+      "imageable": true,
+      "image": "media/images/plug.webp",
+      "audio": "media/audio/words/plug.mp3",
+      "example": {
+        "text": "This is a plug. The plug keeps the water in the bath.",
+        "audio": "media/audio/examples/plug.mp3"
+      }
+    },
+    {
+      "id": "pram",
+      "spelling": "pram",
+      "gpcs": ["p", "r", "a", "m"],
+      "imageable": true,
+      "image": "media/images/pram.webp",
+      "audio": "media/audio/words/pram.mp3",
+      "example": {
+        "text": "This is a pram. The baby sleeps in the pram.",
+        "audio": "media/audio/examples/pram.mp3"
+      }
+    },
+    {
+      "id": "sled",
+      "spelling": "sled",
+      "gpcs": ["s", "l", "e", "d"],
+      "imageable": true,
+      "image": "media/images/sled.webp",
+      "audio": "media/audio/words/sled.mp3",
+      "example": {
+        "text": "This is a sled. We slide down the snowy hill on a sled.",
+        "audio": "media/audio/examples/sled.mp3"
+      }
+    },
+    {
+      "id": "slug",
+      "spelling": "slug",
+      "gpcs": ["s", "l", "u", "g"],
+      "imageable": true,
+      "image": "media/images/slug.webp",
+      "audio": "media/audio/words/slug.mp3",
+      "example": {
+        "text": "This is a slug. The slug is slow and slimy.",
+        "audio": "media/audio/examples/slug.mp3"
+      }
+    },
+    {
+      "id": "swim",
+      "spelling": "swim",
+      "gpcs": ["s", "w", "i", "m"],
+      "imageable": true,
+      "image": "media/images/swim.svg",
+      "audio": "media/audio/words/swim.mp3",
+      "action": true,
+      "example": {
+        "text": "Look, the boy can swim. Fish swim in the sea.",
+        "audio": "media/audio/examples/swim.mp3"
+      }
+    },
+    {
+      "id": "clap",
+      "spelling": "clap",
+      "gpcs": ["c", "l", "a", "p"],
+      "imageable": true,
+      "image": "media/images/clap.svg",
+      "audio": "media/audio/words/clap.mp3",
+      "action": true,
+      "example": {
+        "text": "Clap your hands! We clap when we are happy.",
+        "audio": "media/audio/examples/clap.mp3"
+      }
+    },
+    {
+      "id": "plum",
+      "spelling": "plum",
+      "gpcs": ["p", "l", "u", "m"],
+      "imageable": true,
+      "image": "media/images/plum.webp",
+      "audio": "media/audio/words/plum.mp3",
+      "example": {
+        "text": "This is a plum. A plum is a purple fruit.",
+        "audio": "media/audio/examples/plum.mp3"
+      }
+    },
+    {
+      "id": "twig",
+      "spelling": "twig",
+      "gpcs": ["t", "w", "i", "g"],
+      "imageable": true,
+      "image": "media/images/twig.webp",
+      "audio": "media/audio/words/twig.mp3",
+      "example": {
+        "text": "This is a twig. A twig is a little stick from a tree.",
+        "audio": "media/audio/examples/twig.mp3"
+      }
+    },
+    {
+      "id": "twins",
+      "spelling": "twins",
+      "gpcs": ["t", "w", "i", "n", "s"],
+      "imageable": true,
+      "image": "media/images/twins.webp",
+      "audio": "media/audio/words/twins.mp3",
+      "example": {
+        "text": "These are twins. Twins are born on the same day.",
+        "audio": "media/audio/examples/twins.mp3"
+      }
+    },
+    {
+      "id": "brick",
+      "spelling": "brick",
+      "gpcs": ["b", "r", "i", "ck"],
+      "imageable": true,
+      "image": "media/images/brick.webp",
+      "audio": "media/audio/words/brick.mp3",
+      "example": {
+        "text": "This is a brick. We build a wall with bricks.",
+        "audio": "media/audio/examples/brick.mp3"
+      }
+    },
+    {
+      "id": "clock",
+      "spelling": "clock",
+      "gpcs": ["c", "l", "o", "ck"],
+      "imageable": true,
+      "image": "media/images/clock.webp",
+      "audio": "media/audio/words/clock.mp3",
+      "example": {
+        "text": "This is a clock. The clock tells us the time.",
+        "audio": "media/audio/examples/clock.mp3"
+      }
+    },
+    {
+      "id": "truck",
+      "spelling": "truck",
+      "gpcs": ["t", "r", "u", "ck"],
+      "imageable": true,
+      "image": "media/images/truck.webp",
+      "audio": "media/audio/words/truck.mp3",
+      "example": {
+        "text": "This is a truck. The big truck carries boxes.",
+        "audio": "media/audio/examples/truck.mp3"
+      }
+    },
+    {
+      "id": "stick",
+      "spelling": "stick",
+      "gpcs": ["s", "t", "i", "ck"],
+      "imageable": true,
+      "image": "media/images/stick.webp",
+      "audio": "media/audio/words/stick.mp3",
+      "example": {
+        "text": "This is a stick. The dog fetches the stick.",
+        "audio": "media/audio/examples/stick.mp3"
+      }
+    },
+    {
+      "id": "snack",
+      "spelling": "snack",
+      "gpcs": ["s", "n", "a", "ck"],
+      "imageable": true,
+      "image": "media/images/snack.webp",
+      "audio": "media/audio/words/snack.mp3",
+      "example": {
+        "text": "This is a snack. An apple is a good snack.",
+        "audio": "media/audio/examples/snack.mp3"
+      }
+    },
+    {
+      "id": "drip",
+      "spelling": "drip",
+      "gpcs": ["d", "r", "i", "p"],
+      "imageable": true,
+      "image": "media/images/drip.webp",
+      "audio": "media/audio/words/drip.mp3",
+      "example": {
+        "text": "This is a drip. Drip, drip goes the tap.",
+        "audio": "media/audio/examples/drip.mp3"
+      }
+    },
+    {
+      "id": "dress",
+      "spelling": "dress",
+      "gpcs": ["d", "r", "e", "ss"],
+      "imageable": true,
+      "image": "media/images/dress.webp",
+      "audio": "media/audio/words/dress.mp3",
+      "example": {
+        "text": "This is a dress. She wears a pretty dress.",
+        "audio": "media/audio/examples/dress.mp3"
+      }
+    },
+    {
+      "id": "crib",
+      "spelling": "crib",
+      "gpcs": ["c", "r", "i", "b"],
+      "imageable": true,
+      "image": "media/images/crib.webp",
+      "audio": "media/audio/words/crib.mp3",
+      "example": {
+        "text": "This is a crib. The baby sleeps in a crib.",
+        "audio": "media/audio/examples/crib.mp3"
+      }
+    },
+    {
+      "id": "crisp",
+      "spelling": "crisp",
+      "gpcs": ["c", "r", "i", "s", "p"],
+      "imageable": true,
+      "image": "media/images/crisp.webp",
+      "audio": "media/audio/words/crisp.mp3",
+      "example": {
+        "text": "This is a crisp. Crisps are thin and crunchy.",
+        "audio": "media/audio/examples/crisp.mp3"
+      }
+    },
+    {
+      "id": "stamp",
+      "spelling": "stamp",
+      "gpcs": ["s", "t", "a", "m", "p"],
+      "imageable": true,
+      "image": "media/images/stamp.webp",
+      "audio": "media/audio/words/stamp.mp3",
+      "example": {
+        "text": "This is a stamp. We put a stamp on a letter.",
+        "audio": "media/audio/examples/stamp.mp3"
+      }
+    },
+    {
+      "id": "milk",
+      "spelling": "milk",
+      "gpcs": ["m", "i", "l", "k"],
+      "imageable": true,
+      "image": "media/images/milk.webp",
+      "audio": "media/audio/words/milk.mp3",
+      "example": {
+        "text": "This is milk. I drink a glass of milk.",
+        "audio": "media/audio/examples/milk.mp3"
+      }
+    },
+    {
+      "id": "tent",
+      "spelling": "tent",
+      "gpcs": ["t", "e", "n", "t"],
+      "imageable": true,
+      "image": "media/images/tent.webp",
+      "audio": "media/audio/words/tent.mp3",
+      "example": {
+        "text": "This is a tent. We sleep in a tent when we go camping.",
+        "audio": "media/audio/examples/tent.mp3"
+      }
+    },
+    {
+      "id": "nest",
+      "spelling": "nest",
+      "gpcs": ["n", "e", "s", "t"],
+      "imageable": true,
+      "image": "media/images/nest.webp",
+      "audio": "media/audio/words/nest.mp3",
+      "example": {
+        "text": "This is a nest. The bird lays its eggs in the nest.",
+        "audio": "media/audio/examples/nest.mp3"
+      }
+    },
+    {
+      "id": "sand",
+      "spelling": "sand",
+      "gpcs": ["s", "a", "n", "d"],
+      "imageable": true,
+      "image": "media/images/sand.webp",
+      "audio": "media/audio/words/sand.mp3",
+      "example": {
+        "text": "This is sand. We play with sand at the beach.",
+        "audio": "media/audio/examples/sand.mp3"
+      }
+    },
+    {
+      "id": "lamp",
+      "spelling": "lamp",
+      "gpcs": ["l", "a", "m", "p"],
+      "imageable": true,
+      "image": "media/images/lamp.webp",
+      "audio": "media/audio/words/lamp.mp3",
+      "example": {
+        "text": "This is a lamp. The lamp gives us light.",
+        "audio": "media/audio/examples/lamp.mp3"
+      }
+    },
+    {
+      "id": "belt",
+      "spelling": "belt",
+      "gpcs": ["b", "e", "l", "t"],
+      "imageable": true,
+      "image": "media/images/belt.webp",
+      "audio": "media/audio/words/belt.mp3",
+      "example": {
+        "text": "This is a belt. A belt holds up your trousers.",
+        "audio": "media/audio/examples/belt.mp3"
+      }
+    },
+    {
+      "id": "desk",
+      "spelling": "desk",
+      "gpcs": ["d", "e", "s", "k"],
+      "imageable": true,
+      "image": "media/images/desk.webp",
+      "audio": "media/audio/words/desk.mp3",
+      "example": {
+        "text": "This is a desk. I draw at my desk.",
+        "audio": "media/audio/examples/desk.mp3"
+      }
+    },
+    {
+      "id": "tusk",
+      "spelling": "tusk",
+      "gpcs": ["t", "u", "s", "k"],
+      "imageable": true,
+      "image": "media/images/tusk.webp",
+      "audio": "media/audio/words/tusk.mp3",
+      "example": {
+        "text": "This is a tusk. The elephant has two long tusks.",
+        "audio": "media/audio/examples/tusk.mp3"
+      }
+    },
+    {
+      "id": "jump",
+      "spelling": "jump",
+      "gpcs": ["j", "u", "m", "p"],
+      "imageable": true,
+      "image": "media/images/jump.svg",
+      "audio": "media/audio/words/jump.mp3",
+      "action": true,
+      "example": {
+        "text": "Jump! The children jump up and down.",
+        "audio": "media/audio/examples/jump.mp3"
+      }
+    },
+    {
+      "id": "hand",
+      "spelling": "hand",
+      "gpcs": ["h", "a", "n", "d"],
+      "imageable": true,
+      "image": "media/images/hand.webp",
+      "audio": "media/audio/words/hand.mp3",
+      "example": {
+        "text": "This is a hand. I wave my hand to say hello.",
+        "audio": "media/audio/examples/hand.mp3"
+      }
+    },
+    {
+      "id": "pond",
+      "spelling": "pond",
+      "gpcs": ["p", "o", "n", "d"],
+      "imageable": true,
+      "image": "media/images/pond.webp",
+      "audio": "media/audio/words/pond.mp3",
+      "example": {
+        "text": "This is a pond. Ducks swim in the pond.",
+        "audio": "media/audio/examples/pond.mp3"
+      }
+    },
+    {
+      "id": "gift",
+      "spelling": "gift",
+      "gpcs": ["g", "i", "f", "t"],
+      "imageable": true,
+      "image": "media/images/gift.webp",
+      "audio": "media/audio/words/gift.mp3",
+      "example": {
+        "text": "This is a gift. A gift is a present for you.",
+        "audio": "media/audio/examples/gift.mp3"
+      }
+    },
+    {
+      "id": "fist",
+      "spelling": "fist",
+      "gpcs": ["f", "i", "s", "t"],
+      "imageable": true,
+      "image": "media/images/fist.webp",
+      "audio": "media/audio/words/fist.mp3",
+      "example": {
+        "text": "This is a fist. Close your hand to make a fist.",
+        "audio": "media/audio/examples/fist.mp3"
+      }
+    },
+    {
+      "id": "vest",
+      "spelling": "vest",
+      "gpcs": ["v", "e", "s", "t"],
+      "imageable": true,
+      "image": "media/images/vest.webp",
+      "audio": "media/audio/words/vest.mp3",
+      "example": {
+        "text": "This is a vest. I wear a vest under my shirt.",
+        "audio": "media/audio/examples/vest.mp3"
+      }
+    },
+    {
+      "id": "pump",
+      "spelling": "pump",
+      "gpcs": ["p", "u", "m", "p"],
+      "imageable": true,
+      "image": "media/images/pump.webp",
+      "audio": "media/audio/words/pump.mp3",
+      "example": {
+        "text": "This is a pump. We pump air into the tyres.",
+        "audio": "media/audio/examples/pump.mp3"
+      }
+    },
+    {
+      "id": "golf",
+      "spelling": "golf",
+      "gpcs": ["g", "o", "l", "f"],
+      "imageable": true,
+      "image": "media/images/golf.webp",
+      "audio": "media/audio/words/golf.mp3",
+      "example": {
+        "text": "This is golf. We hit a little ball into a hole.",
+        "audio": "media/audio/examples/golf.mp3"
+      }
+    },
+    {
+      "id": "bulb",
+      "spelling": "bulb",
+      "gpcs": ["b", "u", "l", "b"],
+      "imageable": true,
+      "image": "media/images/bulb.webp",
+      "audio": "media/audio/words/bulb.mp3",
+      "example": {
+        "text": "This is a bulb. The bulb lights up the room.",
+        "audio": "media/audio/examples/bulb.mp3"
+      }
+    },
+    {
+      "id": "quilt",
+      "spelling": "quilt",
+      "gpcs": ["qu", "i", "l", "t"],
+      "imageable": true,
+      "image": "media/images/quilt.webp",
+      "audio": "media/audio/words/quilt.mp3",
+      "example": {
+        "text": "This is a quilt. A warm quilt is on my bed.",
+        "audio": "media/audio/examples/quilt.mp3"
+      }
+    },
+    {
+      "id": "drill",
+      "spelling": "drill",
+      "gpcs": ["d", "r", "i", "ll"],
+      "imageable": true,
+      "image": "media/images/drill.webp",
+      "audio": "media/audio/words/drill.mp3",
+      "example": {
+        "text": "This is a drill. The drill makes holes in the wall.",
+        "audio": "media/audio/examples/drill.mp3"
+      }
+    },
+    {
+      "id": "skip",
+      "spelling": "skip",
+      "gpcs": ["s", "k", "i", "p"],
+      "imageable": true,
+      "image": "media/images/skip.svg",
+      "audio": "media/audio/words/skip.mp3",
+      "action": true,
+      "example": {
+        "text": "Skip! The girl can skip with a rope.",
+        "audio": "media/audio/examples/skip.mp3"
+      }
+    },
+    {
+      "id": "step",
+      "spelling": "step",
+      "gpcs": ["s", "t", "e", "p"],
+      "imageable": true,
+      "image": "media/images/step.webp",
+      "audio": "media/audio/words/step.mp3",
+      "example": {
+        "text": "This is a step. Go up the steps one by one.",
+        "audio": "media/audio/examples/step.mp3"
+      }
+    },
+    {
+      "id": "drop",
+      "spelling": "drop",
+      "gpcs": ["d", "r", "o", "p"],
+      "imageable": true,
+      "image": "media/images/drop.webp",
+      "audio": "media/audio/words/drop.mp3",
+      "example": {
+        "text": "This is a drop. A drop of rain falls from the sky.",
+        "audio": "media/audio/examples/drop.mp3"
+      }
+    },
+    {
+      "id": "spin",
+      "spelling": "spin",
+      "gpcs": ["s", "p", "i", "n"],
+      "imageable": true,
+      "image": "media/images/spin.svg",
+      "audio": "media/audio/words/spin.mp3",
+      "action": true,
+      "example": {
+        "text": "Spin! The top can spin round and round.",
+        "audio": "media/audio/examples/spin.mp3"
+      }
+    },
+    {
+      "id": "grin",
+      "spelling": "grin",
+      "gpcs": ["g", "r", "i", "n"],
+      "imageable": true,
+      "image": "media/images/grin.webp",
+      "audio": "media/audio/words/grin.mp3",
+      "example": {
+        "text": "This is a grin. A big grin is a happy smile.",
+        "audio": "media/audio/examples/grin.mp3"
+      }
+    },
+    {
+      "id": "spill",
+      "spelling": "spill",
+      "gpcs": ["s", "p", "i", "ll"],
+      "imageable": true,
+      "image": "media/images/spill.webp",
+      "audio": "media/audio/words/spill.mp3",
+      "example": {
+        "text": "This is a spill. Oops! The milk made a spill.",
+        "audio": "media/audio/examples/spill.mp3"
+      }
+    },
+    {
+      "id": "sniff",
+      "spelling": "sniff",
+      "gpcs": ["s", "n", "i", "ff"],
+      "imageable": true,
+      "image": "media/images/sniff.svg",
+      "audio": "media/audio/words/sniff.mp3",
+      "action": true,
+      "example": {
+        "text": "Sniff! The dog can sniff the flowers.",
+        "audio": "media/audio/examples/sniff.mp3"
+      }
+    },
+    {
+      "id": "cliff",
+      "spelling": "cliff",
+      "gpcs": ["c", "l", "i", "ff"],
+      "imageable": true,
+      "image": "media/images/cliff.webp",
+      "audio": "media/audio/words/cliff.mp3",
+      "example": {
+        "text": "This is a cliff. The cliff is high above the sea.",
+        "audio": "media/audio/examples/cliff.mp3"
+      }
+    },
+    {
+      "id": "frost",
+      "spelling": "frost",
+      "gpcs": ["f", "r", "o", "s", "t"],
+      "imageable": true,
+      "image": "media/images/frost.webp",
+      "audio": "media/audio/words/frost.mp3",
+      "example": {
+        "text": "This is frost. Frost makes the grass white and cold.",
+        "audio": "media/audio/examples/frost.mp3"
+      }
+    },
+    {
+      "id": "kilt",
+      "spelling": "kilt",
+      "gpcs": ["k", "i", "l", "t"],
+      "imageable": true,
+      "image": "media/images/kilt.webp",
+      "audio": "media/audio/words/kilt.mp3",
+      "example": {
+        "text": "This is a kilt. A kilt is a skirt from Scotland.",
+        "audio": "media/audio/examples/kilt.mp3"
+      }
+    },
+    {
+      "id": "mint",
+      "spelling": "mint",
+      "gpcs": ["m", "i", "n", "t"],
+      "imageable": true,
+      "image": "media/images/mint.webp",
+      "audio": "media/audio/words/mint.mp3",
+      "example": {
+        "text": "This is mint. Mint leaves smell fresh.",
+        "audio": "media/audio/examples/mint.mp3"
+      }
+    },
+    {
+      "id": "clam",
+      "spelling": "clam",
+      "gpcs": ["c", "l", "a", "m"],
+      "imageable": true,
+      "image": "media/images/clam.webp",
+      "audio": "media/audio/words/clam.mp3",
+      "example": {
+        "text": "This is a clam. A clam lives in a shell in the sea.",
+        "audio": "media/audio/examples/clam.mp3"
+      }
+    },
+    {
+      "id": "stump",
+      "spelling": "stump",
+      "gpcs": ["s", "t", "u", "m", "p"],
+      "imageable": true,
+      "image": "media/images/stump.webp",
+      "audio": "media/audio/words/stump.mp3",
+      "example": {
+        "text": "This is a stump. A stump is what is left of a tree.",
+        "audio": "media/audio/examples/stump.mp3"
+      }
+    },
+    {
+      "id": "squid",
+      "spelling": "squid",
+      "gpcs": ["s", "qu", "i", "d"],
+      "imageable": true,
+      "image": "media/images/squid.webp",
+      "audio": "media/audio/words/squid.mp3",
+      "example": {
+        "text": "This is a squid. A squid has long arms.",
+        "audio": "media/audio/examples/squid.mp3"
+      }
+    },
+    {
+      "id": "trap",
+      "spelling": "trap",
+      "gpcs": ["t", "r", "a", "p"],
+      "imageable": true,
+      "image": "media/images/trap.webp",
+      "audio": "media/audio/words/trap.mp3",
+      "example": {
+        "text": "This is a trap. The trap catches a mouse.",
+        "audio": "media/audio/examples/trap.mp3"
+      }
+    },
+    {
+      "id": "camp",
+      "spelling": "camp",
+      "gpcs": ["c", "a", "m", "p"],
+      "imageable": true,
+      "image": "media/images/camp.webp",
+      "audio": "media/audio/words/camp.mp3",
+      "example": {
+        "text": "This is a camp. We sleep in tents at the camp.",
+        "audio": "media/audio/examples/camp.mp3"
+      }
+    },
+    {
+      "id": "crust",
+      "spelling": "crust",
+      "gpcs": ["c", "r", "u", "s", "t"],
+      "imageable": true,
+      "image": "media/images/crust.webp",
+      "audio": "media/audio/words/crust.mp3",
+      "example": {
+        "text": "This is a crust. The crust is the edge of the bread.",
+        "audio": "media/audio/examples/crust.mp3"
+      }
+    },
+    {
+      "id": "lift",
+      "spelling": "lift",
+      "gpcs": ["l", "i", "f", "t"],
+      "imageable": true,
+      "image": "media/images/lift.webp",
+      "audio": "media/audio/words/lift.mp3",
+      "example": {
+        "text": "This is a lift. The lift goes up and down.",
+        "audio": "media/audio/examples/lift.mp3"
+      }
+    },
+    {
+      "id": "stem",
+      "spelling": "stem",
+      "gpcs": ["s", "t", "e", "m"],
+      "imageable": true,
+      "image": "media/images/stem.webp",
+      "audio": "media/audio/words/stem.mp3",
+      "example": {
+        "text": "This is a stem. The flower grows on a long stem.",
+        "audio": "media/audio/examples/stem.mp3"
+      }
+    },
+    {
+      "id": "hump",
+      "spelling": "hump",
+      "gpcs": ["h", "u", "m", "p"],
+      "imageable": true,
+      "image": "media/images/hump.webp",
+      "audio": "media/audio/words/hump.mp3",
+      "example": {
+        "text": "This is a hump. The camel has a hump on its back.",
+        "audio": "media/audio/examples/hump.mp3"
+      }
+    },
+    {
+      "id": "bump",
+      "spelling": "bump",
+      "gpcs": ["b", "u", "m", "p"],
+      "imageable": true,
+      "image": "media/images/bump.webp",
+      "audio": "media/audio/words/bump.mp3",
+      "example": {
+        "text": "This is a bump. Ouch! I have a bump on my head.",
+        "audio": "media/audio/examples/bump.mp3"
+      }
+    },
+    {
+      "id": "flip",
+      "spelling": "flip",
+      "gpcs": ["f", "l", "i", "p"],
+      "imageable": true,
+      "image": "media/images/flip.svg",
+      "audio": "media/audio/words/flip.mp3",
+      "action": true,
+      "example": {
+        "text": "Flip! We flip the pancake in the pan.",
+        "audio": "media/audio/examples/flip.mp3"
+      }
+    },
+    {
+      "id": "mask",
+      "spelling": "mask",
+      "gpcs": ["m", "a", "s", "k"],
+      "imageable": true,
+      "image": "media/images/mask.webp",
+      "audio": "media/audio/words/mask.mp3",
+      "example": {
+        "text": "This is a mask. I wear a mask to dress up.",
+        "audio": "media/audio/examples/mask.mp3"
+      }
+    }
+  ],
+  "phrases": [
+    {
+      "id": "a-big-frog",
+      "text": "a big frog",
+      "image": "media/images/phrases/a-big-frog.webp",
+      "audio": "media/audio/phrases/a-big-frog.mp3",
+      "foil": {
+        "id": "a-big-crab",
+        "text": "a big crab",
+        "image": "media/images/phrases/a-big-crab.webp"
+      }
+    },
+    {
+      "id": "a-big-crab",
+      "text": "a big crab",
+      "image": "media/images/phrases/a-big-crab.webp",
+      "audio": "media/audio/phrases/a-big-crab.mp3",
+      "foil": {
+        "id": "a-big-frog",
+        "text": "a big frog",
+        "image": "media/images/phrases/a-big-frog.webp"
+      }
+    },
+    {
+      "id": "a-red-flag",
+      "text": "a red flag",
+      "image": "media/images/phrases/a-red-flag.webp",
+      "audio": "media/audio/phrases/a-red-flag.mp3",
+      "foil": {
+        "id": "a-red-vest",
+        "text": "a red vest",
+        "image": "media/images/phrases/a-red-vest.webp"
+      }
+    },
+    {
+      "id": "a-red-vest",
+      "text": "a red vest",
+      "image": "media/images/phrases/a-red-vest.webp",
+      "audio": "media/audio/phrases/a-red-vest.mp3",
+      "foil": {
+        "id": "a-red-flag",
+        "text": "a red flag",
+        "image": "media/images/phrases/a-red-flag.webp"
+      }
+    },
+    {
+      "id": "a-duck-on-the-pond",
+      "text": "a duck on the pond",
+      "image": "media/images/phrases/a-duck-on-the-pond.webp",
+      "audio": "media/audio/phrases/a-duck-on-the-pond.mp3",
+      "foil": {
+        "id": "a-frog-on-the-pond",
+        "text": "a frog on the pond",
+        "image": "media/images/phrases/a-frog-on-the-pond.webp"
+      }
+    },
+    {
+      "id": "a-frog-on-the-pond",
+      "text": "a frog on the pond",
+      "image": "media/images/phrases/a-frog-on-the-pond.webp",
+      "audio": "media/audio/phrases/a-frog-on-the-pond.mp3",
+      "foil": {
+        "id": "a-duck-on-the-pond",
+        "text": "a duck on the pond",
+        "image": "media/images/phrases/a-duck-on-the-pond.webp"
+      }
+    },
+    {
+      "id": "a-clock-on-the-desk",
+      "text": "a clock on the desk",
+      "image": "media/images/phrases/a-clock-on-the-desk.webp",
+      "audio": "media/audio/phrases/a-clock-on-the-desk.mp3",
+      "foil": {
+        "id": "a-lamp-on-the-desk",
+        "text": "a lamp on the desk",
+        "image": "media/images/phrases/a-lamp-on-the-desk.webp"
+      }
+    },
+    {
+      "id": "a-lamp-on-the-desk",
+      "text": "a lamp on the desk",
+      "image": "media/images/phrases/a-lamp-on-the-desk.webp",
+      "audio": "media/audio/phrases/a-lamp-on-the-desk.mp3",
+      "foil": {
+        "id": "a-clock-on-the-desk",
+        "text": "a clock on the desk",
+        "image": "media/images/phrases/a-clock-on-the-desk.webp"
+      }
+    },
+    {
+      "id": "six-red-bricks",
+      "text": "six red bricks",
+      "image": "media/images/phrases/six-red-bricks.webp",
+      "audio": "media/audio/phrases/six-red-bricks.mp3",
+      "foil": {
+        "id": "six-red-sticks",
+        "text": "six red sticks",
+        "image": "media/images/phrases/six-red-sticks.webp"
+      }
+    },
+    {
+      "id": "six-red-sticks",
+      "text": "six red sticks",
+      "image": "media/images/phrases/six-red-sticks.webp",
+      "audio": "media/audio/phrases/six-red-sticks.mp3",
+      "foil": {
+        "id": "six-red-bricks",
+        "text": "six red bricks",
+        "image": "media/images/phrases/six-red-bricks.webp"
+      }
+    },
+    {
+      "id": "a-crab-in-the-sand",
+      "text": "a crab in the sand",
+      "image": "media/images/phrases/a-crab-in-the-sand.webp",
+      "audio": "media/audio/phrases/a-crab-in-the-sand.mp3",
+      "foil": {
+        "id": "a-crab-in-the-pond",
+        "text": "a crab in the pond",
+        "image": "media/images/phrases/a-crab-in-the-pond.webp"
+      }
+    },
+    {
+      "id": "a-crab-in-the-pond",
+      "text": "a crab in the pond",
+      "image": "media/images/phrases/a-crab-in-the-pond.webp",
+      "audio": "media/audio/phrases/a-crab-in-the-pond.mp3",
+      "foil": {
+        "id": "a-crab-in-the-sand",
+        "text": "a crab in the sand",
+        "image": "media/images/phrases/a-crab-in-the-sand.webp"
+      }
+    }
+  ],
+  "sentences": [
+    {
+      "id": "the-frog-can-jump",
+      "text": "The frog can jump.",
+      "image": "media/images/sentences/the-frog-can-jump.webp",
+      "audio": "media/audio/sentences/the-frog-can-jump.mp3",
+      "foil": {
+        "id": "the-frog-can-swim",
+        "text": "The frog can swim.",
+        "image": "media/images/sentences/the-frog-can-swim.webp"
+      }
+    },
+    {
+      "id": "the-frog-can-swim",
+      "text": "The frog can swim.",
+      "image": "media/images/sentences/the-frog-can-swim.webp",
+      "audio": "media/audio/sentences/the-frog-can-swim.mp3",
+      "foil": {
+        "id": "the-frog-can-jump",
+        "text": "The frog can jump.",
+        "image": "media/images/sentences/the-frog-can-jump.webp"
+      }
+    },
+    {
+      "id": "she-has-a-red-dress",
+      "text": "She has a red dress.",
+      "image": "media/images/sentences/she-has-a-red-dress.webp",
+      "audio": "media/audio/sentences/she-has-a-red-dress.mp3",
+      "foil": {
+        "id": "she-has-a-red-vest",
+        "text": "She has a red vest.",
+        "image": "media/images/sentences/she-has-a-red-vest.webp"
+      }
+    },
+    {
+      "id": "she-has-a-red-vest",
+      "text": "She has a red vest.",
+      "image": "media/images/sentences/she-has-a-red-vest.webp",
+      "audio": "media/audio/sentences/she-has-a-red-vest.mp3",
+      "foil": {
+        "id": "she-has-a-red-dress",
+        "text": "She has a red dress.",
+        "image": "media/images/sentences/she-has-a-red-dress.webp"
+      }
+    },
+    {
+      "id": "he-has-a-big-drum",
+      "text": "He has a big drum.",
+      "image": "media/images/sentences/he-has-a-big-drum.webp",
+      "audio": "media/audio/sentences/he-has-a-big-drum.mp3",
+      "foil": {
+        "id": "he-has-a-big-flag",
+        "text": "He has a big flag.",
+        "image": "media/images/sentences/he-has-a-big-flag.webp"
+      }
+    },
+    {
+      "id": "he-has-a-big-flag",
+      "text": "He has a big flag.",
+      "image": "media/images/sentences/he-has-a-big-flag.webp",
+      "audio": "media/audio/sentences/he-has-a-big-flag.mp3",
+      "foil": {
+        "id": "he-has-a-big-drum",
+        "text": "He has a big drum.",
+        "image": "media/images/sentences/he-has-a-big-drum.webp"
+      }
+    },
+    {
+      "id": "my-truck-is-stuck-in-the-mud",
+      "text": "My truck is stuck in the mud.",
+      "image": "media/images/sentences/my-truck-is-stuck-in-the-mud.webp",
+      "audio": "media/audio/sentences/my-truck-is-stuck-in-the-mud.mp3",
+      "foil": {
+        "id": "my-truck-is-stuck-in-the-sand",
+        "text": "My truck is stuck in the sand.",
+        "image": "media/images/sentences/my-truck-is-stuck-in-the-sand.webp"
+      }
+    },
+    {
+      "id": "my-truck-is-stuck-in-the-sand",
+      "text": "My truck is stuck in the sand.",
+      "image": "media/images/sentences/my-truck-is-stuck-in-the-sand.webp",
+      "audio": "media/audio/sentences/my-truck-is-stuck-in-the-sand.mp3",
+      "foil": {
+        "id": "my-truck-is-stuck-in-the-mud",
+        "text": "My truck is stuck in the mud.",
+        "image": "media/images/sentences/my-truck-is-stuck-in-the-mud.webp"
+      }
+    },
+    {
+      "id": "the-ducks-swim-in-the-pond",
+      "text": "The ducks swim in the pond.",
+      "image": "media/images/sentences/the-ducks-swim-in-the-pond.webp",
+      "audio": "media/audio/sentences/the-ducks-swim-in-the-pond.mp3",
+      "foil": {
+        "id": "the-frogs-swim-in-the-pond",
+        "text": "The frogs swim in the pond.",
+        "image": "media/images/sentences/the-frogs-swim-in-the-pond.webp"
+      }
+    },
+    {
+      "id": "the-frogs-swim-in-the-pond",
+      "text": "The frogs swim in the pond.",
+      "image": "media/images/sentences/the-frogs-swim-in-the-pond.webp",
+      "audio": "media/audio/sentences/the-frogs-swim-in-the-pond.mp3",
+      "foil": {
+        "id": "the-ducks-swim-in-the-pond",
+        "text": "The ducks swim in the pond.",
+        "image": "media/images/sentences/the-ducks-swim-in-the-pond.webp"
+      }
+    },
+    {
+      "id": "her-milk-is-on-the-desk",
+      "text": "Her milk is on the desk.",
+      "image": "media/images/sentences/her-milk-is-on-the-desk.webp",
+      "audio": "media/audio/sentences/her-milk-is-on-the-desk.mp3",
+      "foil": {
+        "id": "her-lamp-is-on-the-desk",
+        "text": "Her lamp is on the desk.",
+        "image": "media/images/sentences/her-lamp-is-on-the-desk.webp"
+      }
+    },
+    {
+      "id": "her-lamp-is-on-the-desk",
+      "text": "Her lamp is on the desk.",
+      "image": "media/images/sentences/her-lamp-is-on-the-desk.webp",
+      "audio": "media/audio/sentences/her-lamp-is-on-the-desk.mp3",
+      "foil": {
+        "id": "her-milk-is-on-the-desk",
+        "text": "Her milk is on the desk.",
+        "image": "media/images/sentences/her-milk-is-on-the-desk.webp"
+      }
+    },
+    {
+      "id": "all-the-plums-are-in-the-box",
+      "text": "All the plums are in the box.",
+      "image": "media/images/sentences/all-the-plums-are-in-the-box.webp",
+      "audio": "media/audio/sentences/all-the-plums-are-in-the-box.mp3",
+      "foil": {
+        "id": "all-the-plums-are-in-the-bag",
+        "text": "All the plums are in the bag.",
+        "image": "media/images/sentences/all-the-plums-are-in-the-bag.webp"
+      }
+    },
+    {
+      "id": "all-the-plums-are-in-the-bag",
+      "text": "All the plums are in the bag.",
+      "image": "media/images/sentences/all-the-plums-are-in-the-bag.webp",
+      "audio": "media/audio/sentences/all-the-plums-are-in-the-bag.mp3",
+      "foil": {
+        "id": "all-the-plums-are-in-the-box",
+        "text": "All the plums are in the box.",
+        "image": "media/images/sentences/all-the-plums-are-in-the-box.webp"
+      }
+    }
+  ],
+  "booklets": [
+    {
+      "id": "the-frog",
+      "title": "The frog",
+      "pages": [
+        {
+          "text": "A frog sat on a log.",
+          "image": "media/images/booklets/the-frog-1.webp",
+          "audio": "media/audio/booklets/the-frog-1.mp3"
+        },
+        {
+          "text": "The frog can jump and swim.",
+          "image": "media/images/booklets/the-frog-2.webp",
+          "audio": "media/audio/booklets/the-frog-2.mp3"
+        },
+        {
+          "text": "The frog got a big bug.",
+          "image": "media/images/booklets/the-frog-3.webp",
+          "audio": "media/audio/booklets/the-frog-3.mp3"
+        },
+        {
+          "text": "Yum! The frog is glad.",
+          "image": "media/images/booklets/the-frog-4.webp",
+          "audio": "media/audio/booklets/the-frog-4.mp3"
+        }
+      ]
+    },
+    {
+      "id": "the-red-flag",
+      "title": "The red flag",
+      "pages": [
+        {
+          "text": "Dad has a red flag.",
+          "image": "media/images/booklets/the-red-flag-1.webp",
+          "audio": "media/audio/booklets/the-red-flag-1.mp3"
+        },
+        {
+          "text": "He ran up a big hill.",
+          "image": "media/images/booklets/the-red-flag-2.webp",
+          "audio": "media/audio/booklets/the-red-flag-2.mp3"
+        },
+        {
+          "text": "The flag flaps in the wind.",
+          "image": "media/images/booklets/the-red-flag-3.webp",
+          "audio": "media/audio/booklets/the-red-flag-3.mp3"
+        },
+        {
+          "text": "Dad and the flag are at the top!",
+          "image": "media/images/booklets/the-red-flag-4.webp",
+          "audio": "media/audio/booklets/the-red-flag-4.mp3"
+        }
+      ]
+    },
+    {
+      "id": "the-tent",
+      "title": "The tent",
+      "pages": [
+        {
+          "text": "We camp in a big tent.",
+          "image": "media/images/booklets/the-tent-1.webp",
+          "audio": "media/audio/booklets/the-tent-1.mp3"
+        },
+        {
+          "text": "Mum and Dad are in the tent.",
+          "image": "media/images/booklets/the-tent-2.webp",
+          "audio": "media/audio/booklets/the-tent-2.mp3"
+        },
+        {
+          "text": "My bed is in the tent.",
+          "image": "media/images/booklets/the-tent-3.webp",
+          "audio": "media/audio/booklets/the-tent-3.mp3"
+        },
+        {
+          "text": "They nap and we nap.",
+          "image": "media/images/booklets/the-tent-4.webp",
+          "audio": "media/audio/booklets/the-tent-4.mp3"
+        }
+      ]
+    },
+    {
+      "id": "the-crab",
+      "title": "The crab",
+      "pages": [
+        {
+          "text": "A crab is in the sand.",
+          "image": "media/images/booklets/the-crab-1.webp",
+          "audio": "media/audio/booklets/the-crab-1.mp3"
+        },
+        {
+          "text": "It digs and digs.",
+          "image": "media/images/booklets/the-crab-2.webp",
+          "audio": "media/audio/booklets/the-crab-2.mp3"
+        },
+        {
+          "text": "Her legs are red.",
+          "image": "media/images/booklets/the-crab-3.webp",
+          "audio": "media/audio/booklets/the-crab-3.mp3"
+        },
+        {
+          "text": "The crab ran into the pond.",
+          "image": "media/images/booklets/the-crab-4.webp",
+          "audio": "media/audio/booklets/the-crab-4.mp3"
+        }
+      ]
+    },
+    {
+      "id": "the-truck",
+      "title": "The truck",
+      "pages": [
+        {
+          "text": "Dad has a big truck.",
+          "image": "media/images/booklets/the-truck-1.webp",
+          "audio": "media/audio/booklets/the-truck-1.mp3"
+        },
+        {
+          "text": "The truck got stuck in the mud.",
+          "image": "media/images/booklets/the-truck-2.webp",
+          "audio": "media/audio/booklets/the-truck-2.mp3"
+        },
+        {
+          "text": "Can you help me?",
+          "image": "media/images/booklets/the-truck-3.webp",
+          "audio": "media/audio/booklets/the-truck-3.mp3"
+        },
+        {
+          "text": "Yes! The truck is not stuck.",
+          "image": "media/images/booklets/the-truck-4.webp",
+          "audio": "media/audio/booklets/the-truck-4.mp3"
+        }
+      ]
+    },
+    {
+      "id": "the-gift",
+      "title": "The gift",
+      "pages": [
+        {
+          "text": "A big box was on the desk.",
+          "image": "media/images/booklets/the-gift-1.webp",
+          "audio": "media/audio/booklets/the-gift-1.mp3"
+        },
+        {
+          "text": "Is it a drum? Is it a clock?",
+          "image": "media/images/booklets/the-gift-2.webp",
+          "audio": "media/audio/booklets/the-gift-2.mp3"
+        },
+        {
+          "text": "It can not be a clock.",
+          "image": "media/images/booklets/the-gift-3.webp",
+          "audio": "media/audio/booklets/the-gift-3.mp3"
+        },
+        {
+          "text": "It is a quilt! The twins jump on it.",
+          "image": "media/images/booklets/the-gift-4.webp",
+          "audio": "media/audio/booklets/the-gift-4.mp3"
+        }
+      ]
+    }
+  ],
+  "stickers": [
+    {
+      "id": "frog",
+      "image": "media/images/frog.webp"
+    },
+    {
+      "id": "squid",
+      "image": "media/images/squid.webp"
+    },
+    {
+      "id": "truck",
+      "image": "media/images/truck.webp"
+    },
+    {
+      "id": "gift",
+      "image": "media/images/gift.webp"
+    },
+    {
+      "id": "clock",
+      "image": "media/images/clock.webp"
+    },
+    {
+      "id": "tent",
+      "image": "media/images/tent.webp"
+    }
+  ]
+}

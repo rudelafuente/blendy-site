@@ -1,0 +1,1153 @@
+{
+  "id": "green-alternatives",
+  "title": "Green series: alternative spellings",
+  "colour": "--color-phonogram",
+  "kind": "reading",
+  "newSounds": [
+    {
+      "id": "yoo",
+      "ipa": "juː",
+      "audio": "media/sounds/yoo.mp3"
+    }
+  ],
+  "newGpcs": [
+    {
+      "id": "ay",
+      "grapheme": "ay",
+      "soundId": "ai",
+      "kind": "digraph"
+    },
+    {
+      "id": "a-e",
+      "grapheme": "a-e",
+      "soundId": "ai",
+      "kind": "split"
+    },
+    {
+      "id": "ea",
+      "grapheme": "ea",
+      "soundId": "ee",
+      "kind": "digraph"
+    },
+    {
+      "id": "ie",
+      "grapheme": "ie",
+      "soundId": "igh",
+      "kind": "digraph"
+    },
+    {
+      "id": "i-e",
+      "grapheme": "i-e",
+      "soundId": "igh",
+      "kind": "split"
+    },
+    {
+      "id": "ow-oa",
+      "grapheme": "ow",
+      "soundId": "oa",
+      "kind": "digraph"
+    },
+    {
+      "id": "o-e",
+      "grapheme": "o-e",
+      "soundId": "oa",
+      "kind": "split"
+    },
+    {
+      "id": "ew",
+      "grapheme": "ew",
+      "soundId": "oo-long",
+      "kind": "digraph"
+    },
+    {
+      "id": "ue",
+      "grapheme": "ue",
+      "soundId": "oo-long",
+      "kind": "digraph"
+    },
+    {
+      "id": "u-e",
+      "grapheme": "u-e",
+      "soundId": "yoo",
+      "kind": "split"
+    },
+    {
+      "id": "ir",
+      "grapheme": "ir",
+      "soundId": "ur",
+      "kind": "digraph"
+    },
+    {
+      "id": "ou",
+      "grapheme": "ou",
+      "soundId": "ow",
+      "kind": "digraph"
+    },
+    {
+      "id": "oy",
+      "grapheme": "oy",
+      "soundId": "oi",
+      "kind": "digraph"
+    }
+  ],
+  "words": [
+    {
+      "id": "hay",
+      "spelling": "hay",
+      "gpcs": ["h", "ay"],
+      "imageable": true,
+      "image": "media/images/hay.webp",
+      "audio": "media/audio/words/hay.mp3",
+      "example": {
+        "text": "This is hay. The horse eats hay.",
+        "audio": "media/audio/examples/hay.mp3"
+      }
+    },
+    {
+      "id": "tray",
+      "spelling": "tray",
+      "gpcs": ["t", "r", "ay"],
+      "imageable": true,
+      "image": "media/images/tray.webp",
+      "audio": "media/audio/words/tray.mp3",
+      "example": {
+        "text": "This is a tray. The cups are on a tray.",
+        "audio": "media/audio/examples/tray.mp3"
+      }
+    },
+    {
+      "id": "clay",
+      "spelling": "clay",
+      "gpcs": ["c", "l", "ay"],
+      "imageable": true,
+      "image": "media/images/clay.webp",
+      "audio": "media/audio/words/clay.mp3",
+      "example": {
+        "text": "This is clay. I make a pot with clay.",
+        "audio": "media/audio/examples/clay.mp3"
+      }
+    },
+    {
+      "id": "spray",
+      "spelling": "spray",
+      "gpcs": ["s", "p", "r", "ay"],
+      "imageable": true,
+      "image": "media/images/spray.webp",
+      "audio": "media/audio/words/spray.mp3",
+      "example": {
+        "text": "This is a spray. I spray water on the plants.",
+        "audio": "media/audio/examples/spray.mp3"
+      }
+    },
+    {
+      "id": "crayon",
+      "spelling": "crayon",
+      "gpcs": ["c", "r", "ay", "o", "n"],
+      "imageable": true,
+      "image": "media/images/crayon.webp",
+      "audio": "media/audio/words/crayon.mp3",
+      "example": {
+        "text": "This is a crayon. I draw with a crayon.",
+        "audio": "media/audio/examples/crayon.mp3"
+      }
+    },
+    {
+      "id": "play",
+      "spelling": "play",
+      "gpcs": ["p", "l", "ay"],
+      "imageable": true,
+      "image": "media/images/play.webp",
+      "audio": "media/audio/words/play.mp3",
+      "example": {
+        "text": "They play. We play with a ball.",
+        "audio": "media/audio/examples/play.mp3"
+      }
+    },
+    {
+      "id": "cake",
+      "spelling": "cake",
+      "gpcs": ["c", "a-e", "k"],
+      "imageable": true,
+      "image": "media/images/cake.webp",
+      "audio": "media/audio/words/cake.mp3",
+      "example": {
+        "text": "This is a cake. We eat cake at a party.",
+        "audio": "media/audio/examples/cake.mp3"
+      }
+    },
+    {
+      "id": "gate",
+      "spelling": "gate",
+      "gpcs": ["g", "a-e", "t"],
+      "imageable": true,
+      "image": "media/images/gate.webp",
+      "audio": "media/audio/words/gate.mp3",
+      "example": {
+        "text": "This is a gate. I shut the gate.",
+        "audio": "media/audio/examples/gate.mp3"
+      }
+    },
+    {
+      "id": "plate",
+      "spelling": "plate",
+      "gpcs": ["p", "l", "a-e", "t"],
+      "imageable": true,
+      "image": "media/images/plate.webp",
+      "audio": "media/audio/words/plate.mp3",
+      "example": {
+        "text": "This is a plate. My food is on a plate.",
+        "audio": "media/audio/examples/plate.mp3"
+      }
+    },
+    {
+      "id": "snake",
+      "spelling": "snake",
+      "gpcs": ["s", "n", "a-e", "k"],
+      "imageable": true,
+      "image": "media/images/snake.webp",
+      "audio": "media/audio/words/snake.mp3",
+      "example": {
+        "text": "This is a snake. The snake says hiss.",
+        "audio": "media/audio/examples/snake.mp3"
+      }
+    },
+    {
+      "id": "game",
+      "spelling": "game",
+      "gpcs": ["g", "a-e", "m"],
+      "imageable": true,
+      "image": "media/images/game.webp",
+      "audio": "media/audio/words/game.mp3",
+      "example": {
+        "text": "This is a game. We play a game together.",
+        "audio": "media/audio/examples/game.mp3"
+      }
+    },
+    {
+      "id": "lake",
+      "spelling": "lake",
+      "gpcs": ["l", "a-e", "k"],
+      "imageable": true,
+      "image": "media/images/lake.webp",
+      "audio": "media/audio/words/lake.mp3",
+      "example": {
+        "text": "This is a lake. Ducks swim on the lake.",
+        "audio": "media/audio/examples/lake.mp3"
+      }
+    },
+    {
+      "id": "cave",
+      "spelling": "cave",
+      "gpcs": ["c", "a-e", "v"],
+      "imageable": true,
+      "image": "media/images/cave.webp",
+      "audio": "media/audio/words/cave.mp3",
+      "example": {
+        "text": "This is a cave. A bear sleeps in the cave.",
+        "audio": "media/audio/examples/cave.mp3"
+      }
+    },
+    {
+      "id": "wave",
+      "spelling": "wave",
+      "gpcs": ["w", "a-e", "v"],
+      "imageable": true,
+      "image": "media/images/wave.webp",
+      "audio": "media/audio/words/wave.mp3",
+      "example": {
+        "text": "This is a wave. The big wave splashes on the beach.",
+        "audio": "media/audio/examples/wave.mp3"
+      }
+    },
+    {
+      "id": "sea",
+      "spelling": "sea",
+      "gpcs": ["s", "ea"],
+      "imageable": true,
+      "image": "media/images/sea.webp",
+      "audio": "media/audio/words/sea.mp3",
+      "example": {
+        "text": "This is the sea. Fish swim in the sea.",
+        "audio": "media/audio/examples/sea.mp3"
+      }
+    },
+    {
+      "id": "tea",
+      "spelling": "tea",
+      "gpcs": ["t", "ea"],
+      "imageable": true,
+      "image": "media/images/tea.webp",
+      "audio": "media/audio/words/tea.mp3",
+      "example": {
+        "text": "This is tea. Grandma drinks a cup of tea.",
+        "audio": "media/audio/examples/tea.mp3"
+      }
+    },
+    {
+      "id": "leaf",
+      "spelling": "leaf",
+      "gpcs": ["l", "ea", "f"],
+      "imageable": true,
+      "image": "media/images/leaf.webp",
+      "audio": "media/audio/words/leaf.mp3",
+      "example": {
+        "text": "This is a leaf. The leaf falls from the tree.",
+        "audio": "media/audio/examples/leaf.mp3"
+      }
+    },
+    {
+      "id": "seal",
+      "spelling": "seal",
+      "gpcs": ["s", "ea", "l"],
+      "imageable": true,
+      "image": "media/images/seal.webp",
+      "audio": "media/audio/words/seal.mp3",
+      "example": {
+        "text": "This is a seal. The seal swims in the sea.",
+        "audio": "media/audio/examples/seal.mp3"
+      }
+    },
+    {
+      "id": "peach",
+      "spelling": "peach",
+      "gpcs": ["p", "ea", "ch"],
+      "imageable": true,
+      "image": "media/images/peach.webp",
+      "audio": "media/audio/words/peach.mp3",
+      "example": {
+        "text": "This is a peach. The peach is soft and sweet.",
+        "audio": "media/audio/examples/peach.mp3"
+      }
+    },
+    {
+      "id": "beach",
+      "spelling": "beach",
+      "gpcs": ["b", "ea", "ch"],
+      "imageable": true,
+      "image": "media/images/beach.webp",
+      "audio": "media/audio/words/beach.mp3",
+      "example": {
+        "text": "This is a beach. We play in the sand on the beach.",
+        "audio": "media/audio/examples/beach.mp3"
+      }
+    },
+    {
+      "id": "bean",
+      "spelling": "bean",
+      "gpcs": ["b", "ea", "n"],
+      "imageable": true,
+      "image": "media/images/bean.webp",
+      "audio": "media/audio/words/bean.mp3",
+      "example": {
+        "text": "This is a bean. A bean is green.",
+        "audio": "media/audio/examples/bean.mp3"
+      }
+    },
+    {
+      "id": "beak",
+      "spelling": "beak",
+      "gpcs": ["b", "ea", "k"],
+      "imageable": true,
+      "image": "media/images/beak.webp",
+      "audio": "media/audio/words/beak.mp3",
+      "example": {
+        "text": "This is a beak. The bird has a yellow beak.",
+        "audio": "media/audio/examples/beak.mp3"
+      }
+    },
+    {
+      "id": "pie",
+      "spelling": "pie",
+      "gpcs": ["p", "ie"],
+      "imageable": true,
+      "image": "media/images/pie.webp",
+      "audio": "media/audio/words/pie.mp3",
+      "example": {
+        "text": "This is a pie. We eat apple pie.",
+        "audio": "media/audio/examples/pie.mp3"
+      }
+    },
+    {
+      "id": "tie",
+      "spelling": "tie",
+      "gpcs": ["t", "ie"],
+      "imageable": true,
+      "image": "media/images/tie.webp",
+      "audio": "media/audio/words/tie.mp3",
+      "example": {
+        "text": "This is a tie. Dad wears a tie.",
+        "audio": "media/audio/examples/tie.mp3"
+      }
+    },
+    {
+      "id": "magpie",
+      "spelling": "magpie",
+      "gpcs": ["m", "a", "g", "p", "ie"],
+      "imageable": true,
+      "image": "media/images/magpie.webp",
+      "audio": "media/audio/words/magpie.mp3",
+      "example": {
+        "text": "This is a magpie. A magpie is a black and white bird.",
+        "audio": "media/audio/examples/magpie.mp3"
+      }
+    },
+    {
+      "id": "bike",
+      "spelling": "bike",
+      "gpcs": ["b", "i-e", "k"],
+      "imageable": true,
+      "image": "media/images/bike.webp",
+      "audio": "media/audio/words/bike.mp3",
+      "example": {
+        "text": "This is a bike. I ride my bike.",
+        "audio": "media/audio/examples/bike.mp3"
+      }
+    },
+    {
+      "id": "kite",
+      "spelling": "kite",
+      "gpcs": ["k", "i-e", "t"],
+      "imageable": true,
+      "image": "media/images/kite.webp",
+      "audio": "media/audio/words/kite.mp3",
+      "example": {
+        "text": "This is a kite. The kite flies in the wind.",
+        "audio": "media/audio/examples/kite.mp3"
+      }
+    },
+    {
+      "id": "slide",
+      "spelling": "slide",
+      "gpcs": ["s", "l", "i-e", "d"],
+      "imageable": true,
+      "image": "media/images/slide.webp",
+      "audio": "media/audio/words/slide.mp3",
+      "example": {
+        "text": "This is a slide. I go down the slide.",
+        "audio": "media/audio/examples/slide.mp3"
+      }
+    },
+    {
+      "id": "smile",
+      "spelling": "smile",
+      "gpcs": ["s", "m", "i-e", "l"],
+      "imageable": true,
+      "image": "media/images/smile.webp",
+      "audio": "media/audio/words/smile.mp3",
+      "example": {
+        "text": "This is a smile. I smile when I am happy.",
+        "audio": "media/audio/examples/smile.mp3"
+      }
+    },
+    {
+      "id": "five",
+      "spelling": "five",
+      "gpcs": ["f", "i-e", "v"],
+      "imageable": true,
+      "image": "media/images/five.webp",
+      "audio": "media/audio/words/five.mp3",
+      "example": {
+        "text": "This is five. I have five fingers on my hand.",
+        "audio": "media/audio/examples/five.mp3"
+      }
+    },
+    {
+      "id": "nine",
+      "spelling": "nine",
+      "gpcs": ["n", "i-e", "n"],
+      "imageable": true,
+      "image": "media/images/nine.webp",
+      "audio": "media/audio/words/nine.mp3",
+      "example": {
+        "text": "This is nine. I can count to nine.",
+        "audio": "media/audio/examples/nine.mp3"
+      }
+    },
+    {
+      "id": "hive",
+      "spelling": "hive",
+      "gpcs": ["h", "i-e", "v"],
+      "imageable": true,
+      "image": "media/images/hive.webp",
+      "audio": "media/audio/words/hive.mp3",
+      "example": {
+        "text": "This is a hive. The bees live in a hive.",
+        "audio": "media/audio/examples/hive.mp3"
+      }
+    },
+    {
+      "id": "snow",
+      "spelling": "snow",
+      "gpcs": ["s", "n", "ow-oa"],
+      "imageable": true,
+      "image": "media/images/snow.webp",
+      "audio": "media/audio/words/snow.mp3",
+      "example": {
+        "text": "This is snow. The snow is cold and white.",
+        "audio": "media/audio/examples/snow.mp3"
+      }
+    },
+    {
+      "id": "crow",
+      "spelling": "crow",
+      "gpcs": ["c", "r", "ow-oa"],
+      "imageable": true,
+      "image": "media/images/crow.webp",
+      "audio": "media/audio/words/crow.mp3",
+      "example": {
+        "text": "This is a crow. The crow is a black bird.",
+        "audio": "media/audio/examples/crow.mp3"
+      }
+    },
+    {
+      "id": "bowl",
+      "spelling": "bowl",
+      "gpcs": ["b", "ow-oa", "l"],
+      "imageable": true,
+      "image": "media/images/bowl.webp",
+      "audio": "media/audio/words/bowl.mp3",
+      "example": {
+        "text": "This is a bowl. I eat soup from a bowl.",
+        "audio": "media/audio/examples/bowl.mp3"
+      }
+    },
+    {
+      "id": "window",
+      "spelling": "window",
+      "gpcs": ["w", "i", "n", "d", "ow-oa"],
+      "imageable": true,
+      "image": "media/images/window.webp",
+      "audio": "media/audio/words/window.mp3",
+      "example": {
+        "text": "This is a window. I look out of the window.",
+        "audio": "media/audio/examples/window.mp3"
+      }
+    },
+    {
+      "id": "rainbow",
+      "spelling": "rainbow",
+      "gpcs": ["r", "ai", "n", "b", "ow-oa"],
+      "imageable": true,
+      "image": "media/images/rainbow.webp",
+      "audio": "media/audio/words/rainbow.mp3",
+      "example": {
+        "text": "This is a rainbow. A rainbow has lots of colours.",
+        "audio": "media/audio/examples/rainbow.mp3"
+      }
+    },
+    {
+      "id": "pillow",
+      "spelling": "pillow",
+      "gpcs": ["p", "i", "ll", "ow-oa"],
+      "imageable": true,
+      "image": "media/images/pillow.webp",
+      "audio": "media/audio/words/pillow.mp3",
+      "example": {
+        "text": "This is a pillow. I put my head on the pillow.",
+        "audio": "media/audio/examples/pillow.mp3"
+      }
+    },
+    {
+      "id": "elbow",
+      "spelling": "elbow",
+      "gpcs": ["e", "l", "b", "ow-oa"],
+      "imageable": true,
+      "image": "media/images/elbow.webp",
+      "audio": "media/audio/words/elbow.mp3",
+      "example": {
+        "text": "This is an elbow. My arm bends at the elbow.",
+        "audio": "media/audio/examples/elbow.mp3"
+      }
+    },
+    {
+      "id": "yellow",
+      "spelling": "yellow",
+      "gpcs": ["y", "e", "ll", "ow-oa"],
+      "imageable": true,
+      "image": "media/images/yellow.webp",
+      "audio": "media/audio/words/yellow.mp3",
+      "example": {
+        "text": "This is yellow. The sun is yellow.",
+        "audio": "media/audio/examples/yellow.mp3"
+      }
+    },
+    {
+      "id": "bone",
+      "spelling": "bone",
+      "gpcs": ["b", "o-e", "n"],
+      "imageable": true,
+      "image": "media/images/bone.webp",
+      "audio": "media/audio/words/bone.mp3",
+      "example": {
+        "text": "This is a bone. The dog has a bone.",
+        "audio": "media/audio/examples/bone.mp3"
+      }
+    },
+    {
+      "id": "nose",
+      "spelling": "nose",
+      "gpcs": ["n", "o-e", "s"],
+      "imageable": true,
+      "image": "media/images/nose.webp",
+      "audio": "media/audio/words/nose.mp3",
+      "example": {
+        "text": "This is a nose. I smell with my nose.",
+        "audio": "media/audio/examples/nose.mp3"
+      }
+    },
+    {
+      "id": "rope",
+      "spelling": "rope",
+      "gpcs": ["r", "o-e", "p"],
+      "imageable": true,
+      "image": "media/images/rope.webp",
+      "audio": "media/audio/words/rope.mp3",
+      "example": {
+        "text": "This is a rope. We pull the rope.",
+        "audio": "media/audio/examples/rope.mp3"
+      }
+    },
+    {
+      "id": "globe",
+      "spelling": "globe",
+      "gpcs": ["g", "l", "o-e", "b"],
+      "imageable": true,
+      "image": "media/images/globe.webp",
+      "audio": "media/audio/words/globe.mp3",
+      "example": {
+        "text": "This is a globe. A globe shows the world.",
+        "audio": "media/audio/examples/globe.mp3"
+      }
+    },
+    {
+      "id": "stone",
+      "spelling": "stone",
+      "gpcs": ["s", "t", "o-e", "n"],
+      "imageable": true,
+      "image": "media/images/stone.webp",
+      "audio": "media/audio/words/stone.mp3",
+      "example": {
+        "text": "This is a stone. I throw a stone in the river.",
+        "audio": "media/audio/examples/stone.mp3"
+      }
+    },
+    {
+      "id": "cone",
+      "spelling": "cone",
+      "gpcs": ["c", "o-e", "n"],
+      "imageable": true,
+      "image": "media/images/cone.webp",
+      "audio": "media/audio/words/cone.mp3",
+      "example": {
+        "text": "This is a cone. The ice cream is in a cone.",
+        "audio": "media/audio/examples/cone.mp3"
+      }
+    },
+    {
+      "id": "rose",
+      "spelling": "rose",
+      "gpcs": ["r", "o-e", "s"],
+      "imageable": true,
+      "image": "media/images/rose.webp",
+      "audio": "media/audio/words/rose.mp3",
+      "example": {
+        "text": "This is a rose. The rose is red.",
+        "audio": "media/audio/examples/rose.mp3"
+      }
+    },
+    {
+      "id": "hole",
+      "spelling": "hole",
+      "gpcs": ["h", "o-e", "l"],
+      "imageable": true,
+      "image": "media/images/hole.webp",
+      "audio": "media/audio/words/hole.mp3",
+      "example": {
+        "text": "This is a hole. The rabbit digs a hole.",
+        "audio": "media/audio/examples/hole.mp3"
+      }
+    },
+    {
+      "id": "screw",
+      "spelling": "screw",
+      "gpcs": ["s", "c", "r", "ew"],
+      "imageable": true,
+      "image": "media/images/screw.webp",
+      "audio": "media/audio/words/screw.mp3",
+      "example": {
+        "text": "This is a screw. Dad turns the screw.",
+        "audio": "media/audio/examples/screw.mp3"
+      }
+    },
+    {
+      "id": "chew",
+      "spelling": "chew",
+      "gpcs": ["ch", "ew"],
+      "imageable": true,
+      "image": "media/images/chew.webp",
+      "audio": "media/audio/words/chew.mp3",
+      "example": {
+        "text": "I chew. I chew my food.",
+        "audio": "media/audio/examples/chew.mp3"
+      }
+    },
+    {
+      "id": "grew",
+      "spelling": "grew",
+      "gpcs": ["g", "r", "ew"],
+      "imageable": true,
+      "image": "media/images/grew.webp",
+      "audio": "media/audio/words/grew.mp3",
+      "example": {
+        "text": "The seed grew. It grew into a big sunflower.",
+        "audio": "media/audio/examples/grew.mp3"
+      }
+    },
+    {
+      "id": "crew",
+      "spelling": "crew",
+      "gpcs": ["c", "r", "ew"],
+      "imageable": true,
+      "image": "media/images/crew.webp",
+      "audio": "media/audio/words/crew.mp3",
+      "example": {
+        "text": "This is a crew. The crew sails the ship.",
+        "audio": "media/audio/examples/crew.mp3"
+      }
+    },
+    {
+      "id": "jewel",
+      "spelling": "jewel",
+      "gpcs": ["j", "ew", "e", "l"],
+      "imageable": true,
+      "image": "media/images/jewel.webp",
+      "audio": "media/audio/words/jewel.mp3",
+      "example": {
+        "text": "This is a jewel. The crown has a red jewel.",
+        "audio": "media/audio/examples/jewel.mp3"
+      }
+    },
+    {
+      "id": "glue",
+      "spelling": "glue",
+      "gpcs": ["g", "l", "ue"],
+      "imageable": true,
+      "image": "media/images/glue.webp",
+      "audio": "media/audio/words/glue.mp3",
+      "example": {
+        "text": "This is glue. I stick the paper with glue.",
+        "audio": "media/audio/examples/glue.mp3"
+      }
+    },
+    {
+      "id": "blue",
+      "spelling": "blue",
+      "gpcs": ["b", "l", "ue"],
+      "imageable": true,
+      "image": "media/images/blue.webp",
+      "audio": "media/audio/words/blue.mp3",
+      "example": {
+        "text": "This is blue. The sky is blue.",
+        "audio": "media/audio/examples/blue.mp3"
+      }
+    },
+    {
+      "id": "bluebell",
+      "spelling": "bluebell",
+      "gpcs": ["b", "l", "ue", "b", "e", "ll"],
+      "imageable": true,
+      "image": "media/images/bluebell.webp",
+      "audio": "media/audio/words/bluebell.mp3",
+      "example": {
+        "text": "This is a bluebell. A bluebell is a little blue flower.",
+        "audio": "media/audio/examples/bluebell.mp3"
+      }
+    },
+    {
+      "id": "cube",
+      "spelling": "cube",
+      "gpcs": ["c", "u-e", "b"],
+      "imageable": true,
+      "image": "media/images/cube.webp",
+      "audio": "media/audio/words/cube.mp3",
+      "example": {
+        "text": "This is a cube. A cube has six sides.",
+        "audio": "media/audio/examples/cube.mp3"
+      }
+    },
+    {
+      "id": "tube",
+      "spelling": "tube",
+      "gpcs": ["t", "u-e", "b"],
+      "imageable": true,
+      "image": "media/images/tube.webp",
+      "audio": "media/audio/words/tube.mp3",
+      "example": {
+        "text": "This is a tube. The toothpaste is in a tube.",
+        "audio": "media/audio/examples/tube.mp3"
+      }
+    },
+    {
+      "id": "mule",
+      "spelling": "mule",
+      "gpcs": ["m", "u-e", "l"],
+      "imageable": true,
+      "image": "media/images/mule.webp",
+      "audio": "media/audio/words/mule.mp3",
+      "example": {
+        "text": "This is a mule. The mule carries the bags.",
+        "audio": "media/audio/examples/mule.mp3"
+      }
+    },
+    {
+      "id": "dune",
+      "spelling": "dune",
+      "gpcs": ["d", "u-e", "n"],
+      "imageable": true,
+      "image": "media/images/dune.webp",
+      "audio": "media/audio/words/dune.mp3",
+      "example": {
+        "text": "This is a dune. A dune is a hill of sand.",
+        "audio": "media/audio/examples/dune.mp3"
+      }
+    },
+    {
+      "id": "bird",
+      "spelling": "bird",
+      "gpcs": ["b", "ir", "d"],
+      "imageable": true,
+      "image": "media/images/bird.webp",
+      "audio": "media/audio/words/bird.mp3",
+      "example": {
+        "text": "This is a bird. The bird sings in the tree.",
+        "audio": "media/audio/examples/bird.mp3"
+      }
+    },
+    {
+      "id": "girl",
+      "spelling": "girl",
+      "gpcs": ["g", "ir", "l"],
+      "imageable": true,
+      "image": "media/images/girl.webp",
+      "audio": "media/audio/words/girl.mp3",
+      "example": {
+        "text": "This is a girl. The girl has a ball.",
+        "audio": "media/audio/examples/girl.mp3"
+      }
+    },
+    {
+      "id": "shirt",
+      "spelling": "shirt",
+      "gpcs": ["sh", "ir", "t"],
+      "imageable": true,
+      "image": "media/images/shirt.webp",
+      "audio": "media/audio/words/shirt.mp3",
+      "example": {
+        "text": "This is a shirt. I wear a shirt to school.",
+        "audio": "media/audio/examples/shirt.mp3"
+      }
+    },
+    {
+      "id": "skirt",
+      "spelling": "skirt",
+      "gpcs": ["s", "k", "ir", "t"],
+      "imageable": true,
+      "image": "media/images/skirt.webp",
+      "audio": "media/audio/words/skirt.mp3",
+      "example": {
+        "text": "This is a skirt. She wears a red skirt.",
+        "audio": "media/audio/examples/skirt.mp3"
+      }
+    },
+    {
+      "id": "dirt",
+      "spelling": "dirt",
+      "gpcs": ["d", "ir", "t"],
+      "imageable": true,
+      "image": "media/images/dirt.webp",
+      "audio": "media/audio/words/dirt.mp3",
+      "example": {
+        "text": "This is dirt. My boots are covered in dirt.",
+        "audio": "media/audio/examples/dirt.mp3"
+      }
+    },
+    {
+      "id": "birthday",
+      "spelling": "birthday",
+      "gpcs": ["b", "ir", "th", "d", "ay"],
+      "imageable": true,
+      "image": "media/images/birthday.webp",
+      "audio": "media/audio/words/birthday.mp3",
+      "example": {
+        "text": "This is a birthday. I have a cake on my birthday.",
+        "audio": "media/audio/examples/birthday.mp3"
+      }
+    },
+    {
+      "id": "chirp",
+      "spelling": "chirp",
+      "gpcs": ["ch", "ir", "p"],
+      "imageable": true,
+      "image": "media/images/chirp.webp",
+      "audio": "media/audio/words/chirp.mp3",
+      "example": {
+        "text": "The birds chirp. Little birds chirp in the morning.",
+        "audio": "media/audio/examples/chirp.mp3"
+      }
+    },
+    {
+      "id": "cloud",
+      "spelling": "cloud",
+      "gpcs": ["c", "l", "ou", "d"],
+      "imageable": true,
+      "image": "media/images/cloud.webp",
+      "audio": "media/audio/words/cloud.mp3",
+      "example": {
+        "text": "This is a cloud. The cloud is in the sky.",
+        "audio": "media/audio/examples/cloud.mp3"
+      }
+    },
+    {
+      "id": "mouth",
+      "spelling": "mouth",
+      "gpcs": ["m", "ou", "th"],
+      "imageable": true,
+      "image": "media/images/mouth.webp",
+      "audio": "media/audio/words/mouth.mp3",
+      "example": {
+        "text": "This is a mouth. I eat with my mouth.",
+        "audio": "media/audio/examples/mouth.mp3"
+      }
+    },
+    {
+      "id": "shout",
+      "spelling": "shout",
+      "gpcs": ["sh", "ou", "t"],
+      "imageable": true,
+      "image": "media/images/shout.webp",
+      "audio": "media/audio/words/shout.mp3",
+      "example": {
+        "text": "I shout. I shout hooray!",
+        "audio": "media/audio/examples/shout.mp3"
+      }
+    },
+    {
+      "id": "count",
+      "spelling": "count",
+      "gpcs": ["c", "ou", "n", "t"],
+      "imageable": true,
+      "image": "media/images/count.webp",
+      "audio": "media/audio/words/count.mp3",
+      "example": {
+        "text": "I count. I count one, two, three.",
+        "audio": "media/audio/examples/count.mp3"
+      }
+    },
+    {
+      "id": "sprout",
+      "spelling": "sprout",
+      "gpcs": ["s", "p", "r", "ou", "t"],
+      "imageable": true,
+      "image": "media/images/sprout.webp",
+      "audio": "media/audio/words/sprout.mp3",
+      "example": {
+        "text": "This is a sprout. A sprout is a little green vegetable.",
+        "audio": "media/audio/examples/sprout.mp3"
+      }
+    },
+    {
+      "id": "trousers",
+      "spelling": "trousers",
+      "gpcs": ["t", "r", "ou", "s", "er", "s"],
+      "imageable": true,
+      "image": "media/images/trousers.webp",
+      "audio": "media/audio/words/trousers.mp3",
+      "example": {
+        "text": "These are trousers. I wear trousers on my legs.",
+        "audio": "media/audio/examples/trousers.mp3"
+      }
+    },
+    {
+      "id": "couch",
+      "spelling": "couch",
+      "gpcs": ["c", "ou", "ch"],
+      "imageable": true,
+      "image": "media/images/couch.webp",
+      "audio": "media/audio/words/couch.mp3",
+      "example": {
+        "text": "This is a couch. We sit on the couch.",
+        "audio": "media/audio/examples/couch.mp3"
+      }
+    },
+    {
+      "id": "pouch",
+      "spelling": "pouch",
+      "gpcs": ["p", "ou", "ch"],
+      "imageable": true,
+      "image": "media/images/pouch.webp",
+      "audio": "media/audio/words/pouch.mp3",
+      "example": {
+        "text": "This is a pouch. The kangaroo has a baby in its pouch.",
+        "audio": "media/audio/examples/pouch.mp3"
+      }
+    },
+    {
+      "id": "boy",
+      "spelling": "boy",
+      "gpcs": ["b", "oy"],
+      "imageable": true,
+      "image": "media/images/boy.webp",
+      "audio": "media/audio/words/boy.mp3",
+      "example": {
+        "text": "This is a boy. The boy kicks a ball.",
+        "audio": "media/audio/examples/boy.mp3"
+      }
+    },
+    {
+      "id": "toy",
+      "spelling": "toy",
+      "gpcs": ["t", "oy"],
+      "imageable": true,
+      "image": "media/images/toy.webp",
+      "audio": "media/audio/words/toy.mp3",
+      "example": {
+        "text": "This is a toy. I play with my toy.",
+        "audio": "media/audio/examples/toy.mp3"
+      }
+    },
+    {
+      "id": "oyster",
+      "spelling": "oyster",
+      "gpcs": ["oy", "s", "t", "er"],
+      "imageable": true,
+      "image": "media/images/oyster.webp",
+      "audio": "media/audio/words/oyster.mp3",
+      "example": {
+        "text": "This is an oyster. An oyster lives in the sea.",
+        "audio": "media/audio/examples/oyster.mp3"
+      }
+    },
+    {
+      "id": "cowboy",
+      "spelling": "cowboy",
+      "gpcs": ["c", "ow", "b", "oy"],
+      "imageable": true,
+      "image": "media/images/cowboy.webp",
+      "audio": "media/audio/words/cowboy.mp3",
+      "example": {
+        "text": "This is a cowboy. The cowboy rides a horse.",
+        "audio": "media/audio/examples/cowboy.mp3"
+      }
+    },
+    {
+      "id": "drone",
+      "spelling": "drone",
+      "gpcs": ["d", "r", "o-e", "n"],
+      "imageable": true,
+      "image": "media/images/drone.webp",
+      "audio": "media/audio/words/drone.mp3",
+      "example": {
+        "text": "This is a drone. The drone flies up in the sky.",
+        "audio": "media/audio/examples/drone.mp3"
+      }
+    },
+    {
+      "id": "flame",
+      "spelling": "flame",
+      "gpcs": ["f", "l", "a-e", "m"],
+      "imageable": true,
+      "image": "media/images/flame.webp",
+      "audio": "media/audio/words/flame.mp3",
+      "example": {
+        "text": "This is a flame. A flame is very hot.",
+        "audio": "media/audio/examples/flame.mp3"
+      }
+    },
+    {
+      "id": "frame",
+      "spelling": "frame",
+      "gpcs": ["f", "r", "a-e", "m"],
+      "imageable": true,
+      "image": "media/images/frame.webp",
+      "audio": "media/audio/words/frame.mp3",
+      "example": {
+        "text": "This is a frame. My picture is in a frame.",
+        "audio": "media/audio/examples/frame.mp3"
+      }
+    },
+    {
+      "id": "jeans",
+      "spelling": "jeans",
+      "gpcs": ["j", "ea", "n", "s"],
+      "imageable": true,
+      "image": "media/images/jeans.webp",
+      "audio": "media/audio/words/jeans.mp3",
+      "example": {
+        "text": "These are jeans. I wear jeans on my legs.",
+        "audio": "media/audio/examples/jeans.mp3"
+      }
+    },
+    {
+      "id": "joystick",
+      "spelling": "joystick",
+      "gpcs": ["j", "oy", "s", "t", "i", "ck"],
+      "imageable": true,
+      "image": "media/images/joystick.webp",
+      "audio": "media/audio/words/joystick.mp3",
+      "example": {
+        "text": "This is a joystick. I play a game with a joystick.",
+        "audio": "media/audio/examples/joystick.mp3"
+      }
+    },
+    {
+      "id": "lime",
+      "spelling": "lime",
+      "gpcs": ["l", "i-e", "m"],
+      "imageable": true,
+      "image": "media/images/lime.webp",
+      "audio": "media/audio/words/lime.mp3",
+      "example": {
+        "text": "This is a lime. A lime is a little green fruit.",
+        "audio": "media/audio/examples/lime.mp3"
+      }
+    },
+    {
+      "id": "note",
+      "spelling": "note",
+      "gpcs": ["n", "o-e", "t"],
+      "imageable": true,
+      "image": "media/images/note.webp",
+      "audio": "media/audio/words/note.mp3",
+      "example": {
+        "text": "This is a note. A note is a sound in a song.",
+        "audio": "media/audio/examples/note.mp3"
+      }
+    }
+  ],
+  "stickers": [
+    {
+      "id": "snake",
+      "image": "media/images/snake.webp"
+    },
+    {
+      "id": "seal",
+      "image": "media/images/seal.webp"
+    },
+    {
+      "id": "rainbow",
+      "image": "media/images/rainbow.webp"
+    },
+    {
+      "id": "magpie",
+      "image": "media/images/magpie.webp"
+    },
+    {
+      "id": "crayon",
+      "image": "media/images/crayon.webp"
+    },
+    {
+      "id": "cake",
+      "image": "media/images/cake.webp"
+    }
+  ]
+}

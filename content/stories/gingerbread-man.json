@@ -1,0 +1,67 @@
+{
+  "id": "gingerbread-man",
+  "title": "The Gingerbread Man",
+  "licence": "public-domain",
+  "source": "American folk tale (St. Nicholas Magazine, 1875), retold for Blendy",
+  "cover": "media/images/story-gingerbread-man.webp",
+  "pages": [
+    {
+      "text": "A little old woman baked a gingerbread man for tea.",
+      "image": "media/images/stories/gingerbread-man-1.webp",
+      "audio": "media/audio/stories/gingerbread-man-1.mp3"
+    },
+    {
+      "text": "When she opened the oven, he jumped out and ran away! \"Run, run, as fast as you can! You can't catch me, I'm the gingerbread man!\"",
+      "image": "media/images/stories/gingerbread-man-2.webp",
+      "audio": "media/audio/stories/gingerbread-man-2.mp3"
+    },
+    {
+      "text": "He ran past a horse and a sheep. They chased him, but they could not catch him.",
+      "image": "media/images/stories/gingerbread-man-3.webp",
+      "audio": "media/audio/stories/gingerbread-man-3.mp3"
+    },
+    {
+      "text": "He ran and ran until he came to a wide river.",
+      "image": "media/images/stories/gingerbread-man-4.webp",
+      "audio": "media/audio/stories/gingerbread-man-4.mp3"
+    },
+    {
+      "text": "A sly fox said, \"Jump on my tail, and I will carry you across.\"",
+      "image": "media/images/stories/gingerbread-man-5.webp",
+      "audio": "media/audio/stories/gingerbread-man-5.mp3"
+    },
+    {
+      "text": "In the middle of the river, the fox said, \"Jump on my nose!\" So the gingerbread man did.",
+      "image": "media/images/stories/gingerbread-man-6.webp",
+      "audio": "media/audio/stories/gingerbread-man-6.mp3"
+    },
+    {
+      "text": "Snap! The fox gobbled him up. And that was the end of the gingerbread man.",
+      "image": "media/images/stories/gingerbread-man-7.webp",
+      "audio": "media/audio/stories/gingerbread-man-7.mp3"
+    }
+  ],
+  "question": {
+    "text": "Who tricked the gingerbread man?",
+    "audio": "media/audio/stories/gingerbread-man-question.mp3",
+    "answer": "fox",
+    "model": {
+      "text": "The sly fox tricked the gingerbread man.",
+      "audio": "media/audio/stories/gingerbread-man-answer.mp3"
+    },
+    "pictures": [
+      {
+        "id": "horse",
+        "image": "media/images/horse.webp"
+      },
+      {
+        "id": "fox",
+        "image": "media/images/fox.webp"
+      },
+      {
+        "id": "sheep",
+        "image": "media/images/sheep.webp"
+      }
+    ]
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "id": "three-little-pigs",
+  "title": "The Three Little Pigs",
+  "licence": "public-domain",
+  "source": "English folk tale (Joseph Jacobs, English Fairy Tales, 1890), retold for Blendy",
+  "cover": "media/images/story-three-little-pigs.webp",
+  "pages": [
+    {
+      "text": "Once upon a time, three little pigs set off to build their own houses.",
+      "image": "media/images/stories/three-little-pigs-1.webp",
+      "audio": "media/audio/stories/three-little-pigs-1.mp3"
+    },
+    {
+      "text": "The first little pig built a house of straw.",
+      "image": "media/images/stories/three-little-pigs-2.webp",
+      "audio": "media/audio/stories/three-little-pigs-2.mp3"
+    },
+    {
+      "text": "The second little pig built a house of sticks.",
+      "image": "media/images/stories/three-little-pigs-3.webp",
+      "audio": "media/audio/stories/three-little-pigs-3.mp3"
+    },
+    {
+      "text": "The third little pig built a house of bricks. It took him a long, long time.",
+      "image": "media/images/stories/three-little-pigs-4.webp",
+      "audio": "media/audio/stories/three-little-pigs-4.mp3"
+    },
+    {
+      "text": "Along came a big bad wolf. He huffed and he puffed, and he blew the straw house down!",
+      "image": "media/images/stories/three-little-pigs-5.webp",
+      "audio": "media/audio/stories/three-little-pigs-5.mp3"
+    },
+    {
+      "text": "He huffed and he puffed, and he blew the stick house down! The two little pigs ran to the house of bricks.",
+      "image": "media/images/stories/three-little-pigs-6.webp",
+      "audio": "media/audio/stories/three-little-pigs-6.mp3"
+    },
+    {
+      "text": "But however hard he huffed and puffed, the wolf could not blow the brick house down.",
+      "image": "media/images/stories/three-little-pigs-7.webp",
+      "audio": "media/audio/stories/three-little-pigs-7.mp3"
+    },
+    {
+      "text": "So the wolf ran away, and the three little pigs lived safely in their house of bricks.",
+      "image": "media/images/stories/three-little-pigs-8.webp",
+      "audio": "media/audio/stories/three-little-pigs-8.mp3"
+    }
+  ],
+  "question": {
+    "text": "Who blew the houses down?",
+    "audio": "media/audio/stories/three-little-pigs-question.mp3",
+    "answer": "wolf",
+    "model": {
+      "text": "The big bad wolf blew the houses down.",
+      "audio": "media/audio/stories/three-little-pigs-answer.mp3"
+    },
+    "pictures": [
+      {
+        "id": "pig",
+        "image": "media/images/pig.webp"
+      },
+      {
+        "id": "wolf",
+        "image": "media/images/wolf.webp"
+      },
+      {
+        "id": "fox",
+        "image": "media/images/fox.webp"
+      }
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "id": "lion-and-mouse",
+  "title": "The Lion and the Mouse",
+  "licence": "public-domain",
+  "source": "Aesop's Fables, retold for Blendy",
+  "cover": "media/images/story-lion-and-mouse.webp",
+  "pages": [
+    {
+      "text": "A big lion was fast asleep in the warm sun.",
+      "image": "media/images/stories/lion-and-mouse-1.webp",
+      "audio": "media/audio/stories/lion-and-mouse-1.mp3"
+    },
+    {
+      "text": "A little mouse ran over his nose, and the lion woke up with a roar.",
+      "image": "media/images/stories/lion-and-mouse-2.webp",
+      "audio": "media/audio/stories/lion-and-mouse-2.mp3"
+    },
+    {
+      "text": "The lion caught the mouse in his paw. \"Please let me go,\" said the mouse. \"One day I will help you.\"",
+      "image": "media/images/stories/lion-and-mouse-3.webp",
+      "audio": "media/audio/stories/lion-and-mouse-3.mp3"
+    },
+    {
+      "text": "The lion laughed, but he let the little mouse go.",
+      "image": "media/images/stories/lion-and-mouse-4.webp",
+      "audio": "media/audio/stories/lion-and-mouse-4.mp3"
+    },
+    {
+      "text": "One day, the lion was caught in a hunter's net. He roared and roared.",
+      "image": "media/images/stories/lion-and-mouse-5.webp",
+      "audio": "media/audio/stories/lion-and-mouse-5.mp3"
+    },
+    {
+      "text": "The little mouse heard him. She nibbled and nibbled the ropes until the lion was free.",
+      "image": "media/images/stories/lion-and-mouse-6.webp",
+      "audio": "media/audio/stories/lion-and-mouse-6.mp3"
+    },
+    {
+      "text": "\"Thank you, little mouse,\" said the lion. A little friend can be a great friend.",
+      "image": "media/images/stories/lion-and-mouse-7.webp",
+      "audio": "media/audio/stories/lion-and-mouse-7.mp3"
+    }
+  ],
+  "question": {
+    "text": "Who helped the lion?",
+    "audio": "media/audio/stories/lion-and-mouse-question.mp3",
+    "answer": "mouse",
+    "model": {
+      "text": "The little mouse helped the lion.",
+      "audio": "media/audio/stories/lion-and-mouse-answer.mp3"
+    },
+    "pictures": [
+      {
+        "id": "fox",
+        "image": "media/images/fox.webp"
+      },
+      {
+        "id": "mouse",
+        "image": "media/images/mouse.webp"
+      },
+      {
+        "id": "pig",
+        "image": "media/images/pig.webp"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1642 @@
+{
+  "id": "pink",
+  "title": "Pink series",
+  "colour": "--color-consonant",
+  "kind": "reading",
+  "puzzleWords": [
+    {
+      "id": "puzzle-the",
+      "spelling": "the",
+      "audio": "media/audio/words/puzzle-the.mp3"
+    },
+    {
+      "id": "puzzle-to",
+      "spelling": "to",
+      "audio": "media/audio/words/puzzle-to.mp3"
+    },
+    {
+      "id": "puzzle-i",
+      "spelling": "I",
+      "audio": "media/audio/words/puzzle-i.mp3"
+    },
+    {
+      "id": "puzzle-no",
+      "spelling": "no",
+      "audio": "media/audio/words/puzzle-no.mp3"
+    },
+    {
+      "id": "puzzle-go",
+      "spelling": "go",
+      "audio": "media/audio/words/puzzle-go.mp3"
+    },
+    {
+      "id": "puzzle-into",
+      "spelling": "into",
+      "audio": "media/audio/words/puzzle-into.mp3"
+    }
+  ],
+  "words": [
+    {
+      "id": "cat",
+      "spelling": "cat",
+      "gpcs": ["c", "a", "t"],
+      "imageable": true,
+      "image": "media/images/cat.webp",
+      "audio": "media/audio/words/cat.mp3",
+      "example": {
+        "text": "This is a cat. The cat says miaow.",
+        "audio": "media/audio/examples/cat.mp3"
+      }
+    },
+    {
+      "id": "dog",
+      "spelling": "dog",
+      "gpcs": ["d", "o", "g"],
+      "imageable": true,
+      "image": "media/images/dog.webp",
+      "audio": "media/audio/words/dog.mp3",
+      "example": {
+        "text": "This is a dog. The dog wags its tail.",
+        "audio": "media/audio/examples/dog.mp3"
+      }
+    },
+    {
+      "id": "pig",
+      "spelling": "pig",
+      "gpcs": ["p", "i", "g"],
+      "imageable": true,
+      "image": "media/images/pig.webp",
+      "audio": "media/audio/words/pig.mp3",
+      "example": {
+        "text": "This is a pig. The pig rolls in the mud.",
+        "audio": "media/audio/examples/pig.mp3"
+      }
+    },
+    {
+      "id": "hen",
+      "spelling": "hen",
+      "gpcs": ["h", "e", "n"],
+      "imageable": true,
+      "image": "media/images/hen.webp",
+      "audio": "media/audio/words/hen.mp3",
+      "example": {
+        "text": "This is a hen. The hen lays an egg.",
+        "audio": "media/audio/examples/hen.mp3"
+      }
+    },
+    {
+      "id": "rat",
+      "spelling": "rat",
+      "gpcs": ["r", "a", "t"],
+      "imageable": true,
+      "image": "media/images/rat.webp",
+      "audio": "media/audio/words/rat.mp3",
+      "example": {
+        "text": "This is a rat. The rat has a long tail.",
+        "audio": "media/audio/examples/rat.mp3"
+      }
+    },
+    {
+      "id": "bat",
+      "spelling": "bat",
+      "gpcs": ["b", "a", "t"],
+      "imageable": true,
+      "image": "media/images/bat.webp",
+      "audio": "media/audio/words/bat.mp3",
+      "example": {
+        "text": "This is a bat. The bat flies at night.",
+        "audio": "media/audio/examples/bat.mp3"
+      }
+    },
+    {
+      "id": "bug",
+      "spelling": "bug",
+      "gpcs": ["b", "u", "g"],
+      "imageable": true,
+      "image": "media/images/bug.webp",
+      "audio": "media/audio/words/bug.mp3",
+      "example": {
+        "text": "This is a bug. The bug is very small.",
+        "audio": "media/audio/examples/bug.mp3"
+      }
+    },
+    {
+      "id": "cub",
+      "spelling": "cub",
+      "gpcs": ["c", "u", "b"],
+      "imageable": true,
+      "image": "media/images/cub.webp",
+      "audio": "media/audio/words/cub.mp3",
+      "example": {
+        "text": "This is a cub. A cub is a baby bear.",
+        "audio": "media/audio/examples/cub.mp3"
+      }
+    },
+    {
+      "id": "pup",
+      "spelling": "pup",
+      "gpcs": ["p", "u", "p"],
+      "imageable": true,
+      "image": "media/images/pup.webp",
+      "audio": "media/audio/words/pup.mp3",
+      "example": {
+        "text": "This is a pup. A pup is a baby dog.",
+        "audio": "media/audio/examples/pup.mp3"
+      }
+    },
+    {
+      "id": "ram",
+      "spelling": "ram",
+      "gpcs": ["r", "a", "m"],
+      "imageable": true,
+      "image": "media/images/ram.webp",
+      "audio": "media/audio/words/ram.mp3",
+      "example": {
+        "text": "This is a ram. The ram has big horns.",
+        "audio": "media/audio/examples/ram.mp3"
+      }
+    },
+    {
+      "id": "cod",
+      "spelling": "cod",
+      "gpcs": ["c", "o", "d"],
+      "imageable": true,
+      "image": "media/images/cod.webp",
+      "audio": "media/audio/words/cod.mp3",
+      "example": {
+        "text": "This is a cod. A cod is a fish in the sea.",
+        "audio": "media/audio/examples/cod.mp3"
+      }
+    },
+    {
+      "id": "ham",
+      "spelling": "ham",
+      "gpcs": ["h", "a", "m"],
+      "imageable": true,
+      "image": "media/images/ham.webp",
+      "audio": "media/audio/words/ham.mp3",
+      "example": {
+        "text": "This is ham. I eat ham in a sandwich.",
+        "audio": "media/audio/examples/ham.mp3"
+      }
+    },
+    {
+      "id": "nut",
+      "spelling": "nut",
+      "gpcs": ["n", "u", "t"],
+      "imageable": true,
+      "image": "media/images/nut.webp",
+      "audio": "media/audio/words/nut.mp3",
+      "example": {
+        "text": "This is a nut. A squirrel eats a nut.",
+        "audio": "media/audio/examples/nut.mp3"
+      }
+    },
+    {
+      "id": "bun",
+      "spelling": "bun",
+      "gpcs": ["b", "u", "n"],
+      "imageable": true,
+      "image": "media/images/bun.webp",
+      "audio": "media/audio/words/bun.mp3",
+      "example": {
+        "text": "This is a bun. I eat a bun with jam.",
+        "audio": "media/audio/examples/bun.mp3"
+      }
+    },
+    {
+      "id": "fig",
+      "spelling": "fig",
+      "gpcs": ["f", "i", "g"],
+      "imageable": true,
+      "image": "media/images/fig.webp",
+      "audio": "media/audio/words/fig.mp3",
+      "example": {
+        "text": "This is a fig. A fig is a sweet fruit.",
+        "audio": "media/audio/examples/fig.mp3"
+      }
+    },
+    {
+      "id": "can",
+      "spelling": "can",
+      "gpcs": ["c", "a", "n"],
+      "imageable": true,
+      "image": "media/images/can.webp",
+      "audio": "media/audio/words/can.mp3",
+      "example": {
+        "text": "This is a can. The can has beans in it.",
+        "audio": "media/audio/examples/can.mp3"
+      }
+    },
+    {
+      "id": "bed",
+      "spelling": "bed",
+      "gpcs": ["b", "e", "d"],
+      "imageable": true,
+      "image": "media/images/bed.webp",
+      "audio": "media/audio/words/bed.mp3",
+      "example": {
+        "text": "This is a bed. I sleep in my bed.",
+        "audio": "media/audio/examples/bed.mp3"
+      }
+    },
+    {
+      "id": "mat",
+      "spelling": "mat",
+      "gpcs": ["m", "a", "t"],
+      "imageable": true,
+      "image": "media/images/mat.webp",
+      "audio": "media/audio/words/mat.mp3",
+      "example": {
+        "text": "This is a mat. I wipe my feet on the mat.",
+        "audio": "media/audio/examples/mat.mp3"
+      }
+    },
+    {
+      "id": "bag",
+      "spelling": "bag",
+      "gpcs": ["b", "a", "g"],
+      "imageable": true,
+      "image": "media/images/bag.webp",
+      "audio": "media/audio/words/bag.mp3",
+      "example": {
+        "text": "This is a bag. I put my books in my bag.",
+        "audio": "media/audio/examples/bag.mp3"
+      }
+    },
+    {
+      "id": "pen",
+      "spelling": "pen",
+      "gpcs": ["p", "e", "n"],
+      "imageable": true,
+      "image": "media/images/pen.webp",
+      "audio": "media/audio/words/pen.mp3",
+      "example": {
+        "text": "This is a pen. I draw with a pen.",
+        "audio": "media/audio/examples/pen.mp3"
+      }
+    },
+    {
+      "id": "cup",
+      "spelling": "cup",
+      "gpcs": ["c", "u", "p"],
+      "imageable": true,
+      "image": "media/images/cup.webp",
+      "audio": "media/audio/words/cup.mp3",
+      "example": {
+        "text": "This is a cup. I drink milk from a cup.",
+        "audio": "media/audio/examples/cup.mp3"
+      }
+    },
+    {
+      "id": "rug",
+      "spelling": "rug",
+      "gpcs": ["r", "u", "g"],
+      "imageable": true,
+      "image": "media/images/rug.webp",
+      "audio": "media/audio/words/rug.mp3",
+      "example": {
+        "text": "This is a rug. The rug is on the floor.",
+        "audio": "media/audio/examples/rug.mp3"
+      }
+    },
+    {
+      "id": "pot",
+      "spelling": "pot",
+      "gpcs": ["p", "o", "t"],
+      "imageable": true,
+      "image": "media/images/pot.webp",
+      "audio": "media/audio/words/pot.mp3",
+      "example": {
+        "text": "This is a pot. We cook soup in a pot.",
+        "audio": "media/audio/examples/pot.mp3"
+      }
+    },
+    {
+      "id": "pan",
+      "spelling": "pan",
+      "gpcs": ["p", "a", "n"],
+      "imageable": true,
+      "image": "media/images/pan.webp",
+      "audio": "media/audio/words/pan.mp3",
+      "example": {
+        "text": "This is a pan. We cook eggs in a pan.",
+        "audio": "media/audio/examples/pan.mp3"
+      }
+    },
+    {
+      "id": "tap",
+      "spelling": "tap",
+      "gpcs": ["t", "a", "p"],
+      "imageable": true,
+      "image": "media/images/tap.webp",
+      "audio": "media/audio/words/tap.mp3",
+      "example": {
+        "text": "This is a tap. Water comes out of the tap.",
+        "audio": "media/audio/examples/tap.mp3"
+      }
+    },
+    {
+      "id": "bin",
+      "spelling": "bin",
+      "gpcs": ["b", "i", "n"],
+      "imageable": true,
+      "image": "media/images/bin.webp",
+      "audio": "media/audio/words/bin.mp3",
+      "example": {
+        "text": "This is a bin. I put rubbish in the bin.",
+        "audio": "media/audio/examples/bin.mp3"
+      }
+    },
+    {
+      "id": "lid",
+      "spelling": "lid",
+      "gpcs": ["l", "i", "d"],
+      "imageable": true,
+      "image": "media/images/lid.webp",
+      "audio": "media/audio/words/lid.mp3",
+      "example": {
+        "text": "This is a lid. The lid goes on the box.",
+        "audio": "media/audio/examples/lid.mp3"
+      }
+    },
+    {
+      "id": "mug",
+      "spelling": "mug",
+      "gpcs": ["m", "u", "g"],
+      "imageable": true,
+      "image": "media/images/mug.webp",
+      "audio": "media/audio/words/mug.mp3",
+      "example": {
+        "text": "This is a mug. I drink from a mug.",
+        "audio": "media/audio/examples/mug.mp3"
+      }
+    },
+    {
+      "id": "cot",
+      "spelling": "cot",
+      "gpcs": ["c", "o", "t"],
+      "imageable": true,
+      "image": "media/images/cot.webp",
+      "audio": "media/audio/words/cot.mp3",
+      "example": {
+        "text": "This is a cot. The baby sleeps in a cot.",
+        "audio": "media/audio/examples/cot.mp3"
+      }
+    },
+    {
+      "id": "fan",
+      "spelling": "fan",
+      "gpcs": ["f", "a", "n"],
+      "imageable": true,
+      "image": "media/images/fan.webp",
+      "audio": "media/audio/words/fan.mp3",
+      "example": {
+        "text": "This is a fan. The fan keeps me cool.",
+        "audio": "media/audio/examples/fan.mp3"
+      }
+    },
+    {
+      "id": "tub",
+      "spelling": "tub",
+      "gpcs": ["t", "u", "b"],
+      "imageable": true,
+      "image": "media/images/tub.webp",
+      "audio": "media/audio/words/tub.mp3",
+      "example": {
+        "text": "This is a tub. I have a bath in the tub.",
+        "audio": "media/audio/examples/tub.mp3"
+      }
+    },
+    {
+      "id": "pin",
+      "spelling": "pin",
+      "gpcs": ["p", "i", "n"],
+      "imageable": true,
+      "image": "media/images/pin.webp",
+      "audio": "media/audio/words/pin.mp3",
+      "example": {
+        "text": "This is a pin. A pin is small and sharp.",
+        "audio": "media/audio/examples/pin.mp3"
+      }
+    },
+    {
+      "id": "tin",
+      "spelling": "tin",
+      "gpcs": ["t", "i", "n"],
+      "imageable": true,
+      "image": "media/images/tin.webp",
+      "audio": "media/audio/words/tin.mp3",
+      "example": {
+        "text": "This is a tin. The tin has biscuits in it.",
+        "audio": "media/audio/examples/tin.mp3"
+      }
+    },
+    {
+      "id": "peg",
+      "spelling": "peg",
+      "gpcs": ["p", "e", "g"],
+      "imageable": true,
+      "image": "media/images/peg.webp",
+      "audio": "media/audio/words/peg.mp3",
+      "example": {
+        "text": "This is a peg. A peg holds the socks on the line.",
+        "audio": "media/audio/examples/peg.mp3"
+      }
+    },
+    {
+      "id": "mop",
+      "spelling": "mop",
+      "gpcs": ["m", "o", "p"],
+      "imageable": true,
+      "image": "media/images/mop.webp",
+      "audio": "media/audio/words/mop.mp3",
+      "example": {
+        "text": "This is a mop. I clean the floor with a mop.",
+        "audio": "media/audio/examples/mop.mp3"
+      }
+    },
+    {
+      "id": "leg",
+      "spelling": "leg",
+      "gpcs": ["l", "e", "g"],
+      "imageable": true,
+      "image": "media/images/leg.webp",
+      "audio": "media/audio/words/leg.mp3",
+      "example": {
+        "text": "This is a leg. I stand on one leg.",
+        "audio": "media/audio/examples/leg.mp3"
+      }
+    },
+    {
+      "id": "lip",
+      "spelling": "lip",
+      "gpcs": ["l", "i", "p"],
+      "imageable": true,
+      "image": "media/images/lip.webp",
+      "audio": "media/audio/words/lip.mp3",
+      "example": {
+        "text": "This is a lip. I have two lips on my mouth.",
+        "audio": "media/audio/examples/lip.mp3"
+      }
+    },
+    {
+      "id": "bus",
+      "spelling": "bus",
+      "gpcs": ["b", "u", "s"],
+      "imageable": true,
+      "image": "media/images/bus.webp",
+      "audio": "media/audio/words/bus.mp3",
+      "example": {
+        "text": "This is a bus. I go to school on the bus.",
+        "audio": "media/audio/examples/bus.mp3"
+      }
+    },
+    {
+      "id": "map",
+      "spelling": "map",
+      "gpcs": ["m", "a", "p"],
+      "imageable": true,
+      "image": "media/images/map.webp",
+      "audio": "media/audio/words/map.mp3",
+      "example": {
+        "text": "This is a map. The map shows the way.",
+        "audio": "media/audio/examples/map.mp3"
+      }
+    },
+    {
+      "id": "net",
+      "spelling": "net",
+      "gpcs": ["n", "e", "t"],
+      "imageable": true,
+      "image": "media/images/net.webp",
+      "audio": "media/audio/words/net.mp3",
+      "example": {
+        "text": "This is a net. I catch fish with a net.",
+        "audio": "media/audio/examples/net.mp3"
+      }
+    },
+    {
+      "id": "top",
+      "spelling": "top",
+      "gpcs": ["t", "o", "p"],
+      "imageable": true,
+      "image": "media/images/top.webp",
+      "audio": "media/audio/words/top.mp3",
+      "example": {
+        "text": "This is a top. The top spins round and round.",
+        "audio": "media/audio/examples/top.mp3"
+      }
+    },
+    {
+      "id": "hat",
+      "spelling": "hat",
+      "gpcs": ["h", "a", "t"],
+      "imageable": true,
+      "image": "media/images/hat.webp",
+      "audio": "media/audio/words/hat.mp3",
+      "example": {
+        "text": "This is a hat. I wear a hat on my head.",
+        "audio": "media/audio/examples/hat.mp3"
+      }
+    },
+    {
+      "id": "cap",
+      "spelling": "cap",
+      "gpcs": ["c", "a", "p"],
+      "imageable": true,
+      "image": "media/images/cap.webp",
+      "audio": "media/audio/words/cap.mp3",
+      "example": {
+        "text": "This is a cap. I wear a cap in the sun.",
+        "audio": "media/audio/examples/cap.mp3"
+      }
+    },
+    {
+      "id": "bib",
+      "spelling": "bib",
+      "gpcs": ["b", "i", "b"],
+      "imageable": true,
+      "image": "media/images/bib.webp",
+      "audio": "media/audio/words/bib.mp3",
+      "example": {
+        "text": "This is a bib. The baby wears a bib to eat.",
+        "audio": "media/audio/examples/bib.mp3"
+      }
+    },
+    {
+      "id": "sun",
+      "spelling": "sun",
+      "gpcs": ["s", "u", "n"],
+      "imageable": true,
+      "image": "media/images/sun.webp",
+      "audio": "media/audio/words/sun.mp3",
+      "example": {
+        "text": "This is the sun. The sun is hot and bright.",
+        "audio": "media/audio/examples/sun.mp3"
+      }
+    },
+    {
+      "id": "log",
+      "spelling": "log",
+      "gpcs": ["l", "o", "g"],
+      "imageable": true,
+      "image": "media/images/log.webp",
+      "audio": "media/audio/words/log.mp3",
+      "example": {
+        "text": "This is a log. The log is from a tree.",
+        "audio": "media/audio/examples/log.mp3"
+      }
+    },
+    {
+      "id": "mud",
+      "spelling": "mud",
+      "gpcs": ["m", "u", "d"],
+      "imageable": true,
+      "image": "media/images/mud.webp",
+      "audio": "media/audio/words/mud.mp3",
+      "example": {
+        "text": "This is mud. My boots are full of mud.",
+        "audio": "media/audio/examples/mud.mp3"
+      }
+    },
+    {
+      "id": "pod",
+      "spelling": "pod",
+      "gpcs": ["p", "o", "d"],
+      "imageable": true,
+      "image": "media/images/pod.webp",
+      "audio": "media/audio/words/pod.mp3",
+      "example": {
+        "text": "This is a pod. The peas are in the pod.",
+        "audio": "media/audio/examples/pod.mp3"
+      }
+    },
+    {
+      "id": "run",
+      "spelling": "run",
+      "gpcs": ["r", "u", "n"],
+      "imageable": true,
+      "image": "media/images/run.svg",
+      "audio": "media/audio/words/run.mp3",
+      "action": true,
+      "example": {
+        "text": "Look, I can run. I run very fast.",
+        "audio": "media/audio/examples/run.mp3"
+      }
+    },
+    {
+      "id": "sit",
+      "spelling": "sit",
+      "gpcs": ["s", "i", "t"],
+      "imageable": true,
+      "image": "media/images/sit.svg",
+      "audio": "media/audio/words/sit.mp3",
+      "action": true,
+      "example": {
+        "text": "Look, I can sit. I sit on a chair.",
+        "audio": "media/audio/examples/sit.mp3"
+      }
+    },
+    {
+      "id": "hop",
+      "spelling": "hop",
+      "gpcs": ["h", "o", "p"],
+      "imageable": true,
+      "image": "media/images/hop.svg",
+      "audio": "media/audio/words/hop.mp3",
+      "action": true,
+      "example": {
+        "text": "Look, I can hop. I hop on one leg.",
+        "audio": "media/audio/examples/hop.mp3"
+      }
+    },
+    {
+      "id": "dig",
+      "spelling": "dig",
+      "gpcs": ["d", "i", "g"],
+      "imageable": true,
+      "image": "media/images/dig.svg",
+      "audio": "media/audio/words/dig.mp3",
+      "action": true,
+      "example": {
+        "text": "Look, I can dig. I dig in the sand.",
+        "audio": "media/audio/examples/dig.mp3"
+      }
+    },
+    {
+      "id": "nod",
+      "spelling": "nod",
+      "gpcs": ["n", "o", "d"],
+      "imageable": true,
+      "image": "media/images/nod.svg",
+      "audio": "media/audio/words/nod.mp3",
+      "action": true,
+      "example": {
+        "text": "Look, I can nod. I nod my head for yes.",
+        "audio": "media/audio/examples/nod.mp3"
+      }
+    },
+    {
+      "id": "hug",
+      "spelling": "hug",
+      "gpcs": ["h", "u", "g"],
+      "imageable": true,
+      "image": "media/images/hug.svg",
+      "audio": "media/audio/words/hug.mp3",
+      "action": true,
+      "example": {
+        "text": "This is a hug. I give my mum a hug.",
+        "audio": "media/audio/examples/hug.mp3"
+      }
+    },
+    {
+      "id": "nap",
+      "spelling": "nap",
+      "gpcs": ["n", "a", "p"],
+      "imageable": true,
+      "image": "media/images/nap.webp",
+      "audio": "media/audio/words/nap.mp3",
+      "example": {
+        "text": "This is a nap. The baby has a nap.",
+        "audio": "media/audio/examples/nap.mp3"
+      }
+    },
+    {
+      "id": "cut",
+      "spelling": "cut",
+      "gpcs": ["c", "u", "t"],
+      "imageable": true,
+      "image": "media/images/cut.webp",
+      "audio": "media/audio/words/cut.mp3",
+      "example": {
+        "text": "Look, I can cut. I cut the paper.",
+        "audio": "media/audio/examples/cut.mp3"
+      }
+    },
+    {
+      "id": "sip",
+      "spelling": "sip",
+      "gpcs": ["s", "i", "p"],
+      "imageable": true,
+      "image": "media/images/sip.webp",
+      "audio": "media/audio/words/sip.mp3",
+      "example": {
+        "text": "Look, I can sip. I sip my drink.",
+        "audio": "media/audio/examples/sip.mp3"
+      }
+    },
+    {
+      "id": "red",
+      "spelling": "red",
+      "gpcs": ["r", "e", "d"],
+      "imageable": true,
+      "image": "media/images/red.webp",
+      "audio": "media/audio/words/red.mp3",
+      "example": {
+        "text": "This is red. The apple is red.",
+        "audio": "media/audio/examples/red.mp3"
+      }
+    },
+    {
+      "id": "mum",
+      "spelling": "mum",
+      "gpcs": ["m", "u", "m"],
+      "imageable": true,
+      "image": "media/images/mum.webp",
+      "audio": "media/audio/words/mum.mp3",
+      "example": {
+        "text": "This is my mum. I love my mum.",
+        "audio": "media/audio/examples/mum.mp3"
+      }
+    },
+    {
+      "id": "dad",
+      "spelling": "dad",
+      "gpcs": ["d", "a", "d"],
+      "imageable": true,
+      "image": "media/images/dad.webp",
+      "audio": "media/audio/words/dad.mp3",
+      "example": {
+        "text": "This is my dad. I love my dad.",
+        "audio": "media/audio/examples/dad.mp3"
+      }
+    },
+    {
+      "id": "man",
+      "spelling": "man",
+      "gpcs": ["m", "a", "n"],
+      "imageable": true,
+      "image": "media/images/man.webp",
+      "audio": "media/audio/words/man.mp3",
+      "example": {
+        "text": "This is a man. The man is tall.",
+        "audio": "media/audio/examples/man.mp3"
+      }
+    },
+    {
+      "id": "kid",
+      "spelling": "kid",
+      "gpcs": ["k", "i", "d"],
+      "imageable": true,
+      "image": "media/images/kid.webp",
+      "audio": "media/audio/words/kid.mp3",
+      "example": {
+        "text": "This is a kid. A kid is a baby goat.",
+        "audio": "media/audio/examples/kid.mp3"
+      }
+    },
+    {
+      "id": "hut",
+      "spelling": "hut",
+      "gpcs": ["h", "u", "t"],
+      "imageable": true,
+      "image": "media/images/hut.webp",
+      "audio": "media/audio/words/hut.mp3",
+      "example": {
+        "text": "This is a hut. The hut is small.",
+        "audio": "media/audio/examples/hut.mp3"
+      }
+    },
+    {
+      "id": "den",
+      "spelling": "den",
+      "gpcs": ["d", "e", "n"],
+      "imageable": true,
+      "image": "media/images/den.webp",
+      "audio": "media/audio/words/den.mp3",
+      "example": {
+        "text": "This is a den. A fox lives in a den.",
+        "audio": "media/audio/examples/den.mp3"
+      }
+    },
+    {
+      "id": "fin",
+      "spelling": "fin",
+      "gpcs": ["f", "i", "n"],
+      "imageable": true,
+      "image": "media/images/fin.webp",
+      "audio": "media/audio/words/fin.mp3",
+      "example": {
+        "text": "This is a fin. The shark has a big fin.",
+        "audio": "media/audio/examples/fin.mp3"
+      }
+    }
+  ],
+  "phrases": [
+    {
+      "id": "a-red-hat",
+      "text": "a red hat",
+      "image": "media/images/phrases/a-red-hat.webp",
+      "audio": "media/audio/phrases/a-red-hat.mp3",
+      "foil": {
+        "id": "a-red-bag",
+        "text": "a red bag",
+        "image": "media/images/foils/a-red-bag.webp"
+      }
+    },
+    {
+      "id": "a-big-pig",
+      "text": "a big pig",
+      "image": "media/images/phrases/a-big-pig.webp",
+      "audio": "media/audio/phrases/a-big-pig.mp3",
+      "foil": {
+        "id": "a-big-dog",
+        "text": "a big dog",
+        "image": "media/images/phrases/a-big-dog.webp"
+      }
+    },
+    {
+      "id": "a-hot-sun",
+      "text": "a hot sun",
+      "image": "media/images/phrases/a-hot-sun.webp",
+      "audio": "media/audio/phrases/a-hot-sun.mp3",
+      "foil": {
+        "id": "a-hot-pot",
+        "text": "a hot pot",
+        "image": "media/images/phrases/a-hot-pot.webp"
+      }
+    },
+    {
+      "id": "a-fat-cat",
+      "text": "a fat cat",
+      "image": "media/images/phrases/a-fat-cat.webp",
+      "audio": "media/audio/phrases/a-fat-cat.mp3",
+      "foil": {
+        "id": "a-fat-pig",
+        "text": "a fat pig",
+        "image": "media/images/foils/a-fat-pig.webp"
+      }
+    },
+    {
+      "id": "a-big-dog",
+      "text": "a big dog",
+      "image": "media/images/phrases/a-big-dog.webp",
+      "audio": "media/audio/phrases/a-big-dog.mp3",
+      "foil": {
+        "id": "a-big-pig",
+        "text": "a big pig",
+        "image": "media/images/phrases/a-big-pig.webp"
+      }
+    },
+    {
+      "id": "a-red-bus",
+      "text": "a red bus",
+      "image": "media/images/phrases/a-red-bus.webp",
+      "audio": "media/audio/phrases/a-red-bus.mp3",
+      "foil": {
+        "id": "a-red-hat",
+        "text": "a red hat",
+        "image": "media/images/phrases/a-red-hat.webp"
+      }
+    },
+    {
+      "id": "a-sad-pup",
+      "text": "a sad pup",
+      "image": "media/images/phrases/a-sad-pup.webp",
+      "audio": "media/audio/phrases/a-sad-pup.mp3",
+      "foil": {
+        "id": "a-sad-cat",
+        "text": "a sad cat",
+        "image": "media/images/foils/a-sad-cat.webp"
+      }
+    },
+    {
+      "id": "a-hot-pot",
+      "text": "a hot pot",
+      "image": "media/images/phrases/a-hot-pot.webp",
+      "audio": "media/audio/phrases/a-hot-pot.mp3",
+      "foil": {
+        "id": "a-hot-sun",
+        "text": "a hot sun",
+        "image": "media/images/phrases/a-hot-sun.webp"
+      }
+    },
+    {
+      "id": "a-hen-in-a-hut",
+      "text": "a hen in a hut",
+      "image": "media/images/phrases/a-hen-in-a-hut.webp",
+      "audio": "media/audio/phrases/a-hen-in-a-hut.mp3",
+      "foil": {
+        "id": "a-rat-in-a-hut",
+        "text": "a rat in a hut",
+        "image": "media/images/foils/a-rat-in-a-hut.webp"
+      }
+    },
+    {
+      "id": "a-cat-on-a-mat",
+      "text": "a cat on a mat",
+      "image": "media/images/phrases/a-cat-on-a-mat.webp",
+      "audio": "media/audio/phrases/a-cat-on-a-mat.mp3",
+      "foil": {
+        "id": "a-dog-on-a-mat",
+        "text": "a dog on a mat",
+        "image": "media/images/foils/a-dog-on-a-mat.webp"
+      }
+    },
+    {
+      "id": "a-bug-in-a-cup",
+      "text": "a bug in a cup",
+      "image": "media/images/phrases/a-bug-in-a-cup.webp",
+      "audio": "media/audio/phrases/a-bug-in-a-cup.mp3",
+      "foil": {
+        "id": "a-nut-in-a-cup",
+        "text": "a nut in a cup",
+        "image": "media/images/foils/a-nut-in-a-cup.webp"
+      }
+    },
+    {
+      "id": "a-nut-in-a-tin",
+      "text": "a nut in a tin",
+      "image": "media/images/phrases/a-nut-in-a-tin.webp",
+      "audio": "media/audio/phrases/a-nut-in-a-tin.mp3",
+      "foil": {
+        "id": "a-bug-in-a-tin",
+        "text": "a bug in a tin",
+        "image": "media/images/foils/a-bug-in-a-tin.webp"
+      }
+    },
+    {
+      "id": "a-lid-on-a-pot",
+      "text": "a lid on a pot",
+      "image": "media/images/phrases/a-lid-on-a-pot.webp",
+      "audio": "media/audio/phrases/a-lid-on-a-pot.mp3",
+      "foil": {
+        "id": "a-bug-on-a-pot",
+        "text": "a bug on a pot",
+        "image": "media/images/foils/a-bug-on-a-pot.webp"
+      }
+    },
+    {
+      "id": "a-rat-in-a-bag",
+      "text": "a rat in a bag",
+      "image": "media/images/phrases/a-rat-in-a-bag.webp",
+      "audio": "media/audio/phrases/a-rat-in-a-bag.mp3",
+      "foil": {
+        "id": "a-cat-in-a-bag",
+        "text": "a cat in a bag",
+        "image": "media/images/foils/a-cat-in-a-bag.webp"
+      }
+    },
+    {
+      "id": "a-pig-in-the-mud",
+      "text": "a pig in the mud",
+      "image": "media/images/phrases/a-pig-in-the-mud.webp",
+      "audio": "media/audio/phrases/a-pig-in-the-mud.mp3",
+      "foil": {
+        "id": "a-dog-in-the-mud",
+        "text": "a dog in the mud",
+        "image": "media/images/foils/a-dog-in-the-mud.webp"
+      }
+    },
+    {
+      "id": "a-man-and-a-dog",
+      "text": "a man and a dog",
+      "image": "media/images/phrases/a-man-and-a-dog.webp",
+      "audio": "media/audio/phrases/a-man-and-a-dog.mp3",
+      "foil": {
+        "id": "a-man-and-a-cat",
+        "text": "a man and a cat",
+        "image": "media/images/foils/a-man-and-a-cat.webp"
+      }
+    },
+    {
+      "id": "mum-and-dad",
+      "text": "mum and dad",
+      "image": "media/images/phrases/mum-and-dad.webp",
+      "audio": "media/audio/phrases/mum-and-dad.mp3",
+      "foil": {
+        "id": "mum-and-dog",
+        "text": "mum and dog",
+        "image": "media/images/foils/mum-and-dog.webp"
+      }
+    },
+    {
+      "id": "a-cub-in-a-den",
+      "text": "a cub in a den",
+      "image": "media/images/phrases/a-cub-in-a-den.webp",
+      "audio": "media/audio/phrases/a-cub-in-a-den.mp3",
+      "foil": {
+        "id": "a-pup-in-a-den",
+        "text": "a pup in a den",
+        "image": "media/images/foils/a-pup-in-a-den.webp"
+      }
+    },
+    {
+      "id": "a-pin-on-a-map",
+      "text": "a pin on a map",
+      "image": "media/images/phrases/a-pin-on-a-map.webp",
+      "audio": "media/audio/phrases/a-pin-on-a-map.mp3",
+      "foil": {
+        "id": "a-bug-on-a-map",
+        "text": "a bug on a map",
+        "image": "media/images/foils/a-bug-on-a-map.webp"
+      }
+    },
+    {
+      "id": "a-cap-on-a-peg",
+      "text": "a cap on a peg",
+      "image": "media/images/phrases/a-cap-on-a-peg.webp",
+      "audio": "media/audio/phrases/a-cap-on-a-peg.mp3",
+      "foil": {
+        "id": "a-hat-on-a-peg",
+        "text": "a hat on a peg",
+        "image": "media/images/foils/a-hat-on-a-peg.webp"
+      }
+    },
+    {
+      "id": "a-bun-on-a-pan",
+      "text": "a bun on a pan",
+      "image": "media/images/phrases/a-bun-on-a-pan.webp",
+      "audio": "media/audio/phrases/a-bun-on-a-pan.mp3",
+      "foil": {
+        "id": "a-fig-on-a-pan",
+        "text": "a fig on a pan",
+        "image": "media/images/foils/a-fig-on-a-pan.webp"
+      }
+    },
+    {
+      "id": "a-big-red-rug",
+      "text": "a big red rug",
+      "image": "media/images/phrases/a-big-red-rug.webp",
+      "audio": "media/audio/phrases/a-big-red-rug.mp3",
+      "foil": {
+        "id": "a-big-red-bus",
+        "text": "a big red bus",
+        "image": "media/images/foils/a-big-red-bus.webp"
+      }
+    },
+    {
+      "id": "ten-red-pens",
+      "text": "ten red pens",
+      "image": "media/images/phrases/ten-red-pens.webp",
+      "audio": "media/audio/phrases/ten-red-pens.mp3",
+      "foil": {
+        "id": "ten-red-pins",
+        "text": "ten red pins",
+        "image": "media/images/foils/ten-red-pins.webp"
+      }
+    },
+    {
+      "id": "a-kid-on-a-log",
+      "text": "a kid on a log",
+      "image": "media/images/phrases/a-kid-on-a-log.webp",
+      "audio": "media/audio/phrases/a-kid-on-a-log.mp3",
+      "foil": {
+        "id": "a-dog-on-a-log",
+        "text": "a dog on a log",
+        "image": "media/images/foils/a-dog-on-a-log.webp"
+      }
+    }
+  ],
+  "sentences": [
+    {
+      "id": "the-cat-is-on-the-mat",
+      "text": "The cat is on the mat.",
+      "image": "media/images/sentences/the-cat-is-on-the-mat.webp",
+      "audio": "media/audio/sentences/the-cat-is-on-the-mat.mp3",
+      "foil": {
+        "id": "the-dog-is-on-the-mat",
+        "text": "The dog is on the mat.",
+        "image": "media/images/foils/the-dog-is-on-the-mat.webp"
+      }
+    },
+    {
+      "id": "the-dog-has-a-red-cap",
+      "text": "The dog has a red cap.",
+      "image": "media/images/sentences/the-dog-has-a-red-cap.webp",
+      "audio": "media/audio/sentences/the-dog-has-a-red-cap.mp3",
+      "foil": {
+        "id": "the-dog-has-a-red-hat",
+        "text": "The dog has a red hat.",
+        "image": "media/images/foils/the-dog-has-a-red-hat.webp"
+      }
+    },
+    {
+      "id": "a-big-pig-is-in-the-mud",
+      "text": "A big pig is in the mud.",
+      "image": "media/images/sentences/a-big-pig-is-in-the-mud.webp",
+      "audio": "media/audio/sentences/a-big-pig-is-in-the-mud.mp3",
+      "foil": {
+        "id": "a-big-dog-is-in-the-mud",
+        "text": "A big dog is in the mud.",
+        "image": "media/images/foils/a-big-dog-is-in-the-mud.webp"
+      }
+    },
+    {
+      "id": "the-hen-is-in-the-hut",
+      "text": "The hen is in the hut.",
+      "image": "media/images/sentences/the-hen-is-in-the-hut.webp",
+      "audio": "media/audio/sentences/the-hen-is-in-the-hut.mp3",
+      "foil": {
+        "id": "the-rat-is-in-the-hut",
+        "text": "The rat is in the hut.",
+        "image": "media/images/foils/the-rat-is-in-the-hut.webp"
+      }
+    },
+    {
+      "id": "dad-can-dig",
+      "text": "Dad can dig.",
+      "image": "media/images/sentences/dad-can-dig.webp",
+      "audio": "media/audio/sentences/dad-can-dig.mp3",
+      "foil": {
+        "id": "mum-can-dig",
+        "text": "Mum can dig.",
+        "image": "media/images/foils/mum-can-dig.webp"
+      }
+    },
+    {
+      "id": "mum-has-a-hot-cup",
+      "text": "Mum has a hot cup.",
+      "image": "media/images/sentences/mum-has-a-hot-cup.webp",
+      "audio": "media/audio/sentences/mum-has-a-hot-cup.mp3",
+      "foil": {
+        "id": "mum-has-a-hot-pot",
+        "text": "Mum has a hot pot.",
+        "image": "media/images/foils/mum-has-a-hot-pot.webp"
+      }
+    },
+    {
+      "id": "the-bug-can-hop",
+      "text": "The bug can hop.",
+      "image": "media/images/sentences/the-bug-can-hop.webp",
+      "audio": "media/audio/sentences/the-bug-can-hop.mp3",
+      "foil": {
+        "id": "the-rat-can-hop",
+        "text": "The rat can hop.",
+        "image": "media/images/foils/the-rat-can-hop.webp"
+      }
+    },
+    {
+      "id": "i-can-sit-on-the-rug",
+      "text": "I can sit on the rug.",
+      "image": "media/images/sentences/i-can-sit-on-the-rug.webp",
+      "audio": "media/audio/sentences/i-can-sit-on-the-rug.mp3",
+      "foil": {
+        "id": "i-can-sit-on-the-bed",
+        "text": "I can sit on the bed.",
+        "image": "media/images/foils/i-can-sit-on-the-bed.webp"
+      }
+    },
+    {
+      "id": "the-rat-ran-into-the-bin",
+      "text": "The rat ran into the bin.",
+      "image": "media/images/sentences/the-rat-ran-into-the-bin.webp",
+      "audio": "media/audio/sentences/the-rat-ran-into-the-bin.mp3",
+      "foil": {
+        "id": "the-cat-ran-into-the-bin",
+        "text": "The cat ran into the bin.",
+        "image": "media/images/foils/the-cat-ran-into-the-bin.webp"
+      }
+    },
+    {
+      "id": "go-to-bed-pup",
+      "text": "Go to bed, pup.",
+      "image": "media/images/sentences/go-to-bed-pup.webp",
+      "audio": "media/audio/sentences/go-to-bed-pup.mp3",
+      "foil": {
+        "id": "go-to-bed-cat",
+        "text": "Go to bed, cat.",
+        "image": "media/images/foils/go-to-bed-cat.webp"
+      }
+    },
+    {
+      "id": "the-sun-is-hot",
+      "text": "The sun is hot.",
+      "image": "media/images/sentences/the-sun-is-hot.webp",
+      "audio": "media/audio/sentences/the-sun-is-hot.mp3",
+      "foil": {
+        "id": "the-pot-is-hot",
+        "text": "The pot is hot.",
+        "image": "media/images/foils/the-pot-is-hot.webp"
+      }
+    },
+    {
+      "id": "a-bug-is-on-the-log",
+      "text": "A bug is on the log.",
+      "image": "media/images/sentences/a-bug-is-on-the-log.webp",
+      "audio": "media/audio/sentences/a-bug-is-on-the-log.mp3",
+      "foil": {
+        "id": "a-rat-is-on-the-log",
+        "text": "A rat is on the log.",
+        "image": "media/images/foils/a-rat-is-on-the-log.webp"
+      }
+    },
+    {
+      "id": "the-man-got-on-the-bus",
+      "text": "The man got on the bus.",
+      "image": "media/images/sentences/the-man-got-on-the-bus.webp",
+      "audio": "media/audio/sentences/the-man-got-on-the-bus.mp3",
+      "foil": {
+        "id": "the-dog-got-on-the-bus",
+        "text": "The dog got on the bus.",
+        "image": "media/images/foils/the-dog-got-on-the-bus.webp"
+      }
+    },
+    {
+      "id": "i-can-hug-mum",
+      "text": "I can hug Mum.",
+      "image": "media/images/sentences/i-can-hug-mum.webp",
+      "audio": "media/audio/sentences/i-can-hug-mum.mp3",
+      "foil": {
+        "id": "i-can-hug-dad",
+        "text": "I can hug Dad.",
+        "image": "media/images/foils/i-can-hug-dad.webp"
+      }
+    },
+    {
+      "id": "the-cub-ran-into-the-den",
+      "text": "The cub ran into the den.",
+      "image": "media/images/sentences/the-cub-ran-into-the-den.webp",
+      "audio": "media/audio/sentences/the-cub-ran-into-the-den.mp3",
+      "foil": {
+        "id": "the-pup-ran-into-the-den",
+        "text": "The pup ran into the den.",
+        "image": "media/images/foils/the-pup-ran-into-the-den.webp"
+      }
+    },
+    {
+      "id": "the-cat-is-not-in-the-bag",
+      "text": "The cat is not in the bag.",
+      "image": "media/images/sentences/the-cat-is-not-in-the-bag.webp",
+      "audio": "media/audio/sentences/the-cat-is-not-in-the-bag.mp3",
+      "foil": {
+        "id": "the-dog-is-not-in-the-bag",
+        "text": "The dog is not in the bag.",
+        "image": "media/images/foils/the-dog-is-not-in-the-bag.webp"
+      }
+    },
+    {
+      "id": "the-pen-is-in-the-tin",
+      "text": "The pen is in the tin.",
+      "image": "media/images/sentences/the-pen-is-in-the-tin.webp",
+      "audio": "media/audio/sentences/the-pen-is-in-the-tin.mp3",
+      "foil": {
+        "id": "the-pen-is-in-the-cup",
+        "text": "The pen is in the cup.",
+        "image": "media/images/foils/the-pen-is-in-the-cup.webp"
+      }
+    },
+    {
+      "id": "dad-has-a-big-map",
+      "text": "Dad has a big map.",
+      "image": "media/images/sentences/dad-has-a-big-map.webp",
+      "audio": "media/audio/sentences/dad-has-a-big-map.mp3",
+      "foil": {
+        "id": "dad-has-a-big-bag",
+        "text": "Dad has a big bag.",
+        "image": "media/images/foils/dad-has-a-big-bag.webp"
+      }
+    },
+    {
+      "id": "the-kid-can-run",
+      "text": "The kid can run.",
+      "image": "media/images/sentences/the-kid-can-run.webp",
+      "audio": "media/audio/sentences/the-kid-can-run.mp3",
+      "foil": {
+        "id": "the-kid-can-sit",
+        "text": "The kid can sit.",
+        "image": "media/images/foils/the-kid-can-sit.webp"
+      }
+    },
+    {
+      "id": "the-man-can-nod",
+      "text": "The man can nod.",
+      "image": "media/images/sentences/the-man-can-nod.webp",
+      "audio": "media/audio/sentences/the-man-can-nod.mp3",
+      "foil": {
+        "id": "the-man-can-dig",
+        "text": "The man can dig.",
+        "image": "media/images/foils/the-man-can-dig.webp"
+      }
+    },
+    {
+      "id": "the-pot-has-a-lid",
+      "text": "The pot has a lid.",
+      "image": "media/images/sentences/the-pot-has-a-lid.webp",
+      "audio": "media/audio/sentences/the-pot-has-a-lid.mp3",
+      "foil": {
+        "id": "the-bin-has-a-lid",
+        "text": "The bin has a lid.",
+        "image": "media/images/foils/the-bin-has-a-lid.webp"
+      }
+    },
+    {
+      "id": "the-dog-and-the-cat-nap",
+      "text": "The dog and the cat nap.",
+      "image": "media/images/sentences/the-dog-and-the-cat-nap.webp",
+      "audio": "media/audio/sentences/the-dog-and-the-cat-nap.mp3",
+      "foil": {
+        "id": "the-dog-and-the-pig-nap",
+        "text": "The dog and the pig nap.",
+        "image": "media/images/foils/the-dog-and-the-pig-nap.webp"
+      }
+    }
+  ],
+  "booklets": [
+    {
+      "id": "the-red-hat",
+      "title": "The red hat",
+      "pages": [
+        {
+          "text": "Mum has a red hat.",
+          "image": "media/images/booklets/the-red-hat-1.webp",
+          "audio": "media/audio/booklets/the-red-hat-1.mp3"
+        },
+        {
+          "text": "The hat is on the bed.",
+          "image": "media/images/booklets/the-red-hat-2.webp",
+          "audio": "media/audio/booklets/the-red-hat-2.mp3"
+        },
+        {
+          "text": "The cat sat on the hat.",
+          "image": "media/images/booklets/the-red-hat-3.webp",
+          "audio": "media/audio/booklets/the-red-hat-3.mp3"
+        },
+        {
+          "text": "No, cat! Get off the hat!",
+          "image": "media/images/booklets/the-red-hat-4.webp",
+          "audio": "media/audio/booklets/the-red-hat-4.mp3"
+        },
+        {
+          "text": "The cat and Mum nap on the bed.",
+          "image": "media/images/booklets/the-red-hat-5.webp",
+          "audio": "media/audio/booklets/the-red-hat-5.mp3"
+        }
+      ]
+    },
+    {
+      "id": "the-big-pig",
+      "title": "The big pig",
+      "pages": [
+        {
+          "text": "A big pig is in the mud.",
+          "image": "media/images/booklets/the-big-pig-1.webp",
+          "audio": "media/audio/booklets/the-big-pig-1.mp3"
+        },
+        {
+          "text": "The pig can dig in the mud.",
+          "image": "media/images/booklets/the-big-pig-2.webp",
+          "audio": "media/audio/booklets/the-big-pig-2.mp3"
+        },
+        {
+          "text": "Dad has a tub.",
+          "image": "media/images/booklets/the-big-pig-3.webp",
+          "audio": "media/audio/booklets/the-big-pig-3.mp3"
+        },
+        {
+          "text": "The pig gets into the tub.",
+          "image": "media/images/booklets/the-big-pig-4.webp",
+          "audio": "media/audio/booklets/the-big-pig-4.mp3"
+        },
+        {
+          "text": "Rub, rub, rub! The pig has fun.",
+          "image": "media/images/booklets/the-big-pig-5.webp",
+          "audio": "media/audio/booklets/the-big-pig-5.mp3"
+        }
+      ]
+    },
+    {
+      "id": "the-bug",
+      "title": "The bug",
+      "pages": [
+        {
+          "text": "A bug is on a log.",
+          "image": "media/images/booklets/the-bug-1.webp",
+          "audio": "media/audio/booklets/the-bug-1.mp3"
+        },
+        {
+          "text": "The bug can hop.",
+          "image": "media/images/booklets/the-bug-2.webp",
+          "audio": "media/audio/booklets/the-bug-2.mp3"
+        },
+        {
+          "text": "Hop, bug, hop!",
+          "image": "media/images/booklets/the-bug-3.webp",
+          "audio": "media/audio/booklets/the-bug-3.mp3"
+        },
+        {
+          "text": "The bug hops into a cup.",
+          "image": "media/images/booklets/the-bug-4.webp",
+          "audio": "media/audio/booklets/the-bug-4.mp3"
+        },
+        {
+          "text": "The bug is in the cup.",
+          "image": "media/images/booklets/the-bug-5.webp",
+          "audio": "media/audio/booklets/the-bug-5.mp3"
+        }
+      ]
+    },
+    {
+      "id": "go-to-bed",
+      "title": "Go to bed",
+      "pages": [
+        {
+          "text": "Go to bed, pup!",
+          "image": "media/images/booklets/go-to-bed-1.webp",
+          "audio": "media/audio/booklets/go-to-bed-1.mp3"
+        },
+        {
+          "text": "The pup is not in bed.",
+          "image": "media/images/booklets/go-to-bed-2.webp",
+          "audio": "media/audio/booklets/go-to-bed-2.mp3"
+        },
+        {
+          "text": "The pup is on the rug.",
+          "image": "media/images/booklets/go-to-bed-3.webp",
+          "audio": "media/audio/booklets/go-to-bed-3.mp3"
+        },
+        {
+          "text": "Mum gets the pup.",
+          "image": "media/images/booklets/go-to-bed-4.webp",
+          "audio": "media/audio/booklets/go-to-bed-4.mp3"
+        },
+        {
+          "text": "The pup is in bed. Nap, pup, nap.",
+          "image": "media/images/booklets/go-to-bed-5.webp",
+          "audio": "media/audio/booklets/go-to-bed-5.mp3"
+        }
+      ]
+    },
+    {
+      "id": "the-bus",
+      "title": "The bus",
+      "pages": [
+        {
+          "text": "Dad and I get on the bus.",
+          "image": "media/images/booklets/the-bus-1.webp",
+          "audio": "media/audio/booklets/the-bus-1.mp3"
+        },
+        {
+          "text": "The bus is red.",
+          "image": "media/images/booklets/the-bus-2.webp",
+          "audio": "media/audio/booklets/the-bus-2.mp3"
+        },
+        {
+          "text": "A man sits on the bus.",
+          "image": "media/images/booklets/the-bus-3.webp",
+          "audio": "media/audio/booklets/the-bus-3.mp3"
+        },
+        {
+          "text": "A dog sits on the bus.",
+          "image": "media/images/booklets/the-bus-4.webp",
+          "audio": "media/audio/booklets/the-bus-4.mp3"
+        },
+        {
+          "text": "Dad and I get off the bus.",
+          "image": "media/images/booklets/the-bus-5.webp",
+          "audio": "media/audio/booklets/the-bus-5.mp3"
+        }
+      ]
+    },
+    {
+      "id": "the-hen-and-the-cat",
+      "title": "The hen and the cat",
+      "pages": [
+        {
+          "text": "A hen is in a hut.",
+          "image": "media/images/booklets/the-hen-and-the-cat-1.webp",
+          "audio": "media/audio/booklets/the-hen-and-the-cat-1.mp3"
+        },
+        {
+          "text": "A cat sits on a mat.",
+          "image": "media/images/booklets/the-hen-and-the-cat-2.webp",
+          "audio": "media/audio/booklets/the-hen-and-the-cat-2.mp3"
+        },
+        {
+          "text": "The hen hops to the cat.",
+          "image": "media/images/booklets/the-hen-and-the-cat-3.webp",
+          "audio": "media/audio/booklets/the-hen-and-the-cat-3.mp3"
+        },
+        {
+          "text": "The cat and the hen sit in the sun.",
+          "image": "media/images/booklets/the-hen-and-the-cat-4.webp",
+          "audio": "media/audio/booklets/the-hen-and-the-cat-4.mp3"
+        },
+        {
+          "text": "I hug the cat and the hen.",
+          "image": "media/images/booklets/the-hen-and-the-cat-5.webp",
+          "audio": "media/audio/booklets/the-hen-and-the-cat-5.mp3"
+        }
+      ]
+    }
+  ],
+  "commands": [
+    {
+      "id": "command-hop",
+      "text": "hop",
+      "audio": "media/audio/commands/command-hop.mp3",
+      "animation": "media/animations/command-hop.webp",
+      "invitation": {
+        "text": "Now you hop!",
+        "audio": "media/audio/commands/command-hop-now.mp3"
+      }
+    },
+    {
+      "id": "command-run",
+      "text": "run",
+      "audio": "media/audio/commands/command-run.mp3",
+      "animation": "media/animations/command-run.webp",
+      "invitation": {
+        "text": "Now you run!",
+        "audio": "media/audio/commands/command-run-now.mp3"
+      }
+    },
+    {
+      "id": "command-sit",
+      "text": "sit",
+      "audio": "media/audio/commands/command-sit.mp3",
+      "animation": "media/animations/command-sit.webp",
+      "invitation": {
+        "text": "Now you sit!",
+        "audio": "media/audio/commands/command-sit-now.mp3"
+      }
+    },
+    {
+      "id": "command-dig",
+      "text": "dig",
+      "audio": "media/audio/commands/command-dig.mp3",
+      "animation": "media/animations/command-dig.webp",
+      "invitation": {
+        "text": "Now you dig!",
+        "audio": "media/audio/commands/command-dig-now.mp3"
+      }
+    },
+    {
+      "id": "command-nod",
+      "text": "nod",
+      "audio": "media/audio/commands/command-nod.mp3",
+      "animation": "media/animations/command-nod.webp",
+      "invitation": {
+        "text": "Now you nod!",
+        "audio": "media/audio/commands/command-nod-now.mp3"
+      }
+    },
+    {
+      "id": "command-hug",
+      "text": "hug",
+      "audio": "media/audio/commands/command-hug.mp3",
+      "animation": "media/animations/command-hug.webp",
+      "invitation": {
+        "text": "Now you hug!",
+        "audio": "media/audio/commands/command-hug-now.mp3"
+      }
+    },
+    {
+      "id": "command-hop-on-a-log",
+      "text": "hop on a log",
+      "audio": "media/audio/commands/command-hop-on-a-log.mp3",
+      "animation": "media/animations/command-hop-on-a-log.webp",
+      "invitation": {
+        "text": "Now you hop on a log!",
+        "audio": "media/audio/commands/command-hop-on-a-log-now.mp3"
+      }
+    },
+    {
+      "id": "command-dig-in-the-mud",
+      "text": "dig in the mud",
+      "audio": "media/audio/commands/command-dig-in-the-mud.mp3",
+      "animation": "media/animations/command-dig-in-the-mud.webp",
+      "invitation": {
+        "text": "Now you dig in the mud!",
+        "audio": "media/audio/commands/command-dig-in-the-mud-now.mp3"
+      }
+    },
+    {
+      "id": "command-run-to-the-bus",
+      "text": "run to the bus",
+      "audio": "media/audio/commands/command-run-to-the-bus.mp3",
+      "animation": "media/animations/command-run-to-the-bus.webp",
+      "invitation": {
+        "text": "Now you run to the bus!",
+        "audio": "media/audio/commands/command-run-to-the-bus-now.mp3"
+      }
+    }
+  ],
+  "stickers": [
+    {
+      "id": "horse",
+      "image": "media/images/horse.webp"
+    },
+    {
+      "id": "sheep",
+      "image": "media/images/sheep.webp"
+    },
+    {
+      "id": "goat",
+      "image": "media/images/goat.webp"
+    },
+    {
+      "id": "duck",
+      "image": "media/images/duck.webp"
+    },
+    {
+      "id": "bird",
+      "image": "media/images/bird.webp"
+    },
+    {
+      "id": "mouse",
+      "image": "media/images/mouse.webp"
+    }
+  ]
+}

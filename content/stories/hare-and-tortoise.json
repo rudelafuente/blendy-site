@@ -1,0 +1,63 @@
+{
+  "id": "hare-and-tortoise",
+  "title": "The Hare and the Tortoise",
+  "licence": "public-domain",
+  "source": "Aesop's Fables, retold for Blendy",
+  "cover": "media/images/story-hare-and-tortoise.webp",
+  "pages": [
+    {
+      "text": "A hare liked to boast. \"I am the fastest animal of all!\" he said.",
+      "image": "media/images/stories/hare-and-tortoise-1.webp",
+      "audio": "media/audio/stories/hare-and-tortoise-1.mp3"
+    },
+    {
+      "text": "A tortoise said, \"Let's have a race.\" The hare laughed and laughed.",
+      "image": "media/images/stories/hare-and-tortoise-2.webp",
+      "audio": "media/audio/stories/hare-and-tortoise-2.mp3"
+    },
+    {
+      "text": "Ready, steady, go! The hare ran off very fast.",
+      "image": "media/images/stories/hare-and-tortoise-3.webp",
+      "audio": "media/audio/stories/hare-and-tortoise-3.mp3"
+    },
+    {
+      "text": "The tortoise walked slowly, one step at a time.",
+      "image": "media/images/stories/hare-and-tortoise-4.webp",
+      "audio": "media/audio/stories/hare-and-tortoise-4.mp3"
+    },
+    {
+      "text": "The hare was so far ahead that he lay down in the grass for a nap.",
+      "image": "media/images/stories/hare-and-tortoise-5.webp",
+      "audio": "media/audio/stories/hare-and-tortoise-5.mp3"
+    },
+    {
+      "text": "The tortoise kept going, slowly and steadily, past the sleeping hare.",
+      "image": "media/images/stories/hare-and-tortoise-6.webp",
+      "audio": "media/audio/stories/hare-and-tortoise-6.mp3"
+    },
+    {
+      "text": "The hare woke up and ran, but the tortoise had already won the race. Slow and steady wins the race!",
+      "image": "media/images/stories/hare-and-tortoise-7.webp",
+      "audio": "media/audio/stories/hare-and-tortoise-7.mp3"
+    }
+  ],
+  "question": {
+    "text": "Who won the race?",
+    "audio": "media/audio/stories/hare-and-tortoise-question.mp3",
+    "answer": "tortoise",
+    "model": {
+      "text": "The slow and steady tortoise won the race.",
+      "audio": "media/audio/stories/hare-and-tortoise-answer.mp3"
+    },
+    "pictures": [
+      {
+        "id": "hare",
+        "image": "media/images/hare.webp"
+      },
+      {
+        "id": "tortoise",
+        "image": "media/images/tortoise.webp"
+      }
+    ]
+  }
+}

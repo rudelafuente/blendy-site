@@ -1,0 +1,2455 @@
+{
+  "id": "green",
+  "title": "Green series",
+  "colour": "--color-phonogram",
+  "kind": "reading",
+  "newSounds": [
+    {
+      "id": "th",
+      "ipa": "θ",
+      "audio": "media/sounds/th.mp3"
+    },
+    {
+      "id": "th-voiced",
+      "ipa": "ð",
+      "audio": "media/sounds/th-voiced.mp3",
+      "label": "/th/ as in this"
+    },
+    {
+      "id": "oi",
+      "ipa": "ɔɪ",
+      "audio": "media/sounds/oi.mp3"
+    },
+    {
+      "id": "ear",
+      "ipa": "ɪə",
+      "audio": "media/sounds/ear.mp3"
+    }
+  ],
+  "newGpcs": [
+    {
+      "id": "sh",
+      "grapheme": "sh",
+      "soundId": "sh",
+      "kind": "digraph"
+    },
+    {
+      "id": "ch",
+      "grapheme": "ch",
+      "soundId": "ch",
+      "kind": "digraph"
+    },
+    {
+      "id": "th",
+      "grapheme": "th",
+      "soundId": "th",
+      "kind": "digraph"
+    },
+    {
+      "id": "ng",
+      "grapheme": "ng",
+      "soundId": "ng",
+      "kind": "digraph"
+    },
+    {
+      "id": "ai",
+      "grapheme": "ai",
+      "soundId": "ai",
+      "kind": "digraph"
+    },
+    {
+      "id": "ee",
+      "grapheme": "ee",
+      "soundId": "ee",
+      "kind": "digraph"
+    },
+    {
+      "id": "igh",
+      "grapheme": "igh",
+      "soundId": "igh",
+      "kind": "trigraph"
+    },
+    {
+      "id": "oa",
+      "grapheme": "oa",
+      "soundId": "oa",
+      "kind": "digraph"
+    },
+    {
+      "id": "oo-long",
+      "grapheme": "oo",
+      "soundId": "oo-long",
+      "kind": "digraph"
+    },
+    {
+      "id": "oo-short",
+      "grapheme": "oo",
+      "soundId": "oo-short",
+      "kind": "digraph"
+    },
+    {
+      "id": "ar",
+      "grapheme": "ar",
+      "soundId": "ar",
+      "kind": "digraph"
+    },
+    {
+      "id": "or",
+      "grapheme": "or",
+      "soundId": "or",
+      "kind": "digraph"
+    },
+    {
+      "id": "ur",
+      "grapheme": "ur",
+      "soundId": "ur",
+      "kind": "digraph"
+    },
+    {
+      "id": "ow",
+      "grapheme": "ow",
+      "soundId": "ow",
+      "kind": "digraph"
+    },
+    {
+      "id": "oi",
+      "grapheme": "oi",
+      "soundId": "oi",
+      "kind": "digraph"
+    },
+    {
+      "id": "ear",
+      "grapheme": "ear",
+      "soundId": "ear",
+      "kind": "trigraph"
+    },
+    {
+      "id": "air",
+      "grapheme": "air",
+      "soundId": "air",
+      "kind": "trigraph"
+    },
+    {
+      "id": "er",
+      "grapheme": "er",
+      "soundId": "schwa",
+      "kind": "digraph"
+    }
+  ],
+  "secondSounds": [
+    {
+      "id": "th-voiced",
+      "grapheme": "th",
+      "soundId": "th-voiced",
+      "kind": "digraph",
+      "words": ["this", "that", "then", "them", "with"]
+    }
+  ],
+  "puzzleWords": [
+    {
+      "id": "puzzle-said",
+      "spelling": "said",
+      "audio": "media/audio/words/puzzle-said.mp3"
+    },
+    {
+      "id": "puzzle-have",
+      "spelling": "have",
+      "audio": "media/audio/words/puzzle-have.mp3"
+    },
+    {
+      "id": "puzzle-like",
+      "spelling": "like",
+      "audio": "media/audio/words/puzzle-like.mp3",
+      "gpcs": ["l", "i-e", "k"]
+    },
+    {
+      "id": "puzzle-so",
+      "spelling": "so",
+      "audio": "media/audio/words/puzzle-so.mp3"
+    },
+    {
+      "id": "puzzle-do",
+      "spelling": "do",
+      "audio": "media/audio/words/puzzle-do.mp3"
+    },
+    {
+      "id": "puzzle-some",
+      "spelling": "some",
+      "audio": "media/audio/words/puzzle-some.mp3"
+    },
+    {
+      "id": "puzzle-come",
+      "spelling": "come",
+      "audio": "media/audio/words/puzzle-come.mp3"
+    },
+    {
+      "id": "puzzle-were",
+      "spelling": "were",
+      "audio": "media/audio/words/puzzle-were.mp3"
+    },
+    {
+      "id": "puzzle-there",
+      "spelling": "there",
+      "audio": "media/audio/words/puzzle-there.mp3"
+    },
+    {
+      "id": "puzzle-little",
+      "spelling": "little",
+      "audio": "media/audio/words/puzzle-little.mp3"
+    },
+    {
+      "id": "puzzle-one",
+      "spelling": "one",
+      "audio": "media/audio/words/puzzle-one.mp3"
+    },
+    {
+      "id": "puzzle-when",
+      "spelling": "when",
+      "audio": "media/audio/words/puzzle-when.mp3"
+    },
+    {
+      "id": "puzzle-out",
+      "spelling": "out",
+      "audio": "media/audio/words/puzzle-out.mp3",
+      "gpcs": ["ou", "t"]
+    },
+    {
+      "id": "puzzle-what",
+      "spelling": "what",
+      "audio": "media/audio/words/puzzle-what.mp3"
+    }
+  ],
+  "firstSoundWords": ["hoot"],
+  "words": [
+    {
+      "id": "ship",
+      "spelling": "ship",
+      "gpcs": ["sh", "i", "p"],
+      "imageable": true,
+      "image": "media/images/ship.webp",
+      "audio": "media/audio/words/ship.mp3",
+      "example": {
+        "text": "This is a ship. The ship sails on the sea.",
+        "audio": "media/audio/examples/ship.mp3"
+      }
+    },
+    {
+      "id": "fish",
+      "spelling": "fish",
+      "gpcs": ["f", "i", "sh"],
+      "imageable": true,
+      "image": "media/images/fish.webp",
+      "audio": "media/audio/words/fish.mp3",
+      "example": {
+        "text": "This is a fish. The fish swims in the water.",
+        "audio": "media/audio/examples/fish.mp3"
+      }
+    },
+    {
+      "id": "shop",
+      "spelling": "shop",
+      "gpcs": ["sh", "o", "p"],
+      "imageable": true,
+      "image": "media/images/shop.webp",
+      "audio": "media/audio/words/shop.mp3",
+      "example": {
+        "text": "This is a shop. We buy bread at the shop.",
+        "audio": "media/audio/examples/shop.mp3"
+      }
+    },
+    {
+      "id": "shell",
+      "spelling": "shell",
+      "gpcs": ["sh", "e", "ll"],
+      "imageable": true,
+      "image": "media/images/shell.webp",
+      "audio": "media/audio/words/shell.mp3",
+      "example": {
+        "text": "This is a shell. I found a shell on the beach.",
+        "audio": "media/audio/examples/shell.mp3"
+      }
+    },
+    {
+      "id": "dish",
+      "spelling": "dish",
+      "gpcs": ["d", "i", "sh"],
+      "imageable": true,
+      "image": "media/images/dish.webp",
+      "audio": "media/audio/words/dish.mp3",
+      "example": {
+        "text": "This is a dish. The food is in a dish.",
+        "audio": "media/audio/examples/dish.mp3"
+      }
+    },
+    {
+      "id": "brush",
+      "spelling": "brush",
+      "gpcs": ["b", "r", "u", "sh"],
+      "imageable": true,
+      "image": "media/images/brush.webp",
+      "audio": "media/audio/words/brush.mp3",
+      "example": {
+        "text": "This is a brush. I brush my hair with a brush.",
+        "audio": "media/audio/examples/brush.mp3"
+      }
+    },
+    {
+      "id": "shed",
+      "spelling": "shed",
+      "gpcs": ["sh", "e", "d"],
+      "imageable": true,
+      "image": "media/images/shed.webp",
+      "audio": "media/audio/words/shed.mp3",
+      "example": {
+        "text": "This is a shed. The bikes are in the shed.",
+        "audio": "media/audio/examples/shed.mp3"
+      }
+    },
+    {
+      "id": "shelf",
+      "spelling": "shelf",
+      "gpcs": ["sh", "e", "l", "f"],
+      "imageable": true,
+      "image": "media/images/shelf.webp",
+      "audio": "media/audio/words/shelf.mp3",
+      "example": {
+        "text": "This is a shelf. The books are on the shelf.",
+        "audio": "media/audio/examples/shelf.mp3"
+      }
+    },
+    {
+      "id": "chip",
+      "spelling": "chip",
+      "gpcs": ["ch", "i", "p"],
+      "imageable": true,
+      "image": "media/images/chip.webp",
+      "audio": "media/audio/words/chip.mp3",
+      "example": {
+        "text": "This is a chip. I eat a hot chip.",
+        "audio": "media/audio/examples/chip.mp3"
+      }
+    },
+    {
+      "id": "chin",
+      "spelling": "chin",
+      "gpcs": ["ch", "i", "n"],
+      "imageable": true,
+      "image": "media/images/chin.webp",
+      "audio": "media/audio/words/chin.mp3",
+      "example": {
+        "text": "This is my chin. My chin is under my mouth.",
+        "audio": "media/audio/examples/chin.mp3"
+      }
+    },
+    {
+      "id": "chick",
+      "spelling": "chick",
+      "gpcs": ["ch", "i", "ck"],
+      "imageable": true,
+      "image": "media/images/chick.webp",
+      "audio": "media/audio/words/chick.mp3",
+      "example": {
+        "text": "This is a chick. The little chick is yellow.",
+        "audio": "media/audio/examples/chick.mp3"
+      }
+    },
+    {
+      "id": "chicken",
+      "spelling": "chicken",
+      "gpcs": ["ch", "i", "ck", "e", "n"],
+      "imageable": true,
+      "image": "media/images/chicken.webp",
+      "audio": "media/audio/words/chicken.mp3",
+      "example": {
+        "text": "This is a chicken. The chicken lays an egg.",
+        "audio": "media/audio/examples/chicken.mp3"
+      }
+    },
+    {
+      "id": "chest",
+      "spelling": "chest",
+      "gpcs": ["ch", "e", "s", "t"],
+      "imageable": true,
+      "image": "media/images/chest.webp",
+      "audio": "media/audio/words/chest.mp3",
+      "example": {
+        "text": "This is a chest. The toys are in the chest.",
+        "audio": "media/audio/examples/chest.mp3"
+      }
+    },
+    {
+      "id": "bench",
+      "spelling": "bench",
+      "gpcs": ["b", "e", "n", "ch"],
+      "imageable": true,
+      "image": "media/images/bench.webp",
+      "audio": "media/audio/words/bench.mp3",
+      "example": {
+        "text": "This is a bench. We sit on the bench in the park.",
+        "audio": "media/audio/examples/bench.mp3"
+      }
+    },
+    {
+      "id": "lunch",
+      "spelling": "lunch",
+      "gpcs": ["l", "u", "n", "ch"],
+      "imageable": true,
+      "image": "media/images/lunch.webp",
+      "audio": "media/audio/words/lunch.mp3",
+      "example": {
+        "text": "This is lunch. We eat lunch at school.",
+        "audio": "media/audio/examples/lunch.mp3"
+      }
+    },
+    {
+      "id": "chimp",
+      "spelling": "chimp",
+      "gpcs": ["ch", "i", "m", "p"],
+      "imageable": true,
+      "image": "media/images/chimp.webp",
+      "audio": "media/audio/words/chimp.mp3",
+      "example": {
+        "text": "This is a chimp. The chimp climbs a tree.",
+        "audio": "media/audio/examples/chimp.mp3"
+      }
+    },
+    {
+      "id": "chess",
+      "spelling": "chess",
+      "gpcs": ["ch", "e", "ss"],
+      "imageable": true,
+      "image": "media/images/chess.webp",
+      "audio": "media/audio/words/chess.mp3",
+      "example": {
+        "text": "This is chess. We play chess on a board.",
+        "audio": "media/audio/examples/chess.mp3"
+      }
+    },
+    {
+      "id": "moth",
+      "spelling": "moth",
+      "gpcs": ["m", "o", "th"],
+      "imageable": true,
+      "image": "media/images/moth.webp",
+      "audio": "media/audio/words/moth.mp3",
+      "example": {
+        "text": "This is a moth. The moth flies to the light.",
+        "audio": "media/audio/examples/moth.mp3"
+      }
+    },
+    {
+      "id": "teeth",
+      "spelling": "teeth",
+      "gpcs": ["t", "ee", "th"],
+      "imageable": true,
+      "image": "media/images/teeth.webp",
+      "audio": "media/audio/words/teeth.mp3",
+      "example": {
+        "text": "These are teeth. I brush my teeth every day.",
+        "audio": "media/audio/examples/teeth.mp3"
+      }
+    },
+    {
+      "id": "tooth",
+      "spelling": "tooth",
+      "gpcs": ["t", "oo-long", "th"],
+      "imageable": true,
+      "image": "media/images/tooth.webp",
+      "audio": "media/audio/words/tooth.mp3",
+      "example": {
+        "text": "This is a tooth. My tooth is wobbly.",
+        "audio": "media/audio/examples/tooth.mp3"
+      }
+    },
+    {
+      "id": "three",
+      "spelling": "three",
+      "gpcs": ["th", "r", "ee"],
+      "imageable": true,
+      "image": "media/images/three.webp",
+      "audio": "media/audio/words/three.mp3",
+      "example": {
+        "text": "This is three. I have three red balloons.",
+        "audio": "media/audio/examples/three.mp3"
+      }
+    },
+    {
+      "id": "thorn",
+      "spelling": "thorn",
+      "gpcs": ["th", "or", "n"],
+      "imageable": true,
+      "image": "media/images/thorn.webp",
+      "audio": "media/audio/words/thorn.mp3",
+      "example": {
+        "text": "This is a thorn. A rose has sharp thorns.",
+        "audio": "media/audio/examples/thorn.mp3"
+      }
+    },
+    {
+      "id": "cloth",
+      "spelling": "cloth",
+      "gpcs": ["c", "l", "o", "th"],
+      "imageable": true,
+      "image": "media/images/cloth.webp",
+      "audio": "media/audio/words/cloth.mp3",
+      "example": {
+        "text": "This is a cloth. I wipe the table with a cloth.",
+        "audio": "media/audio/examples/cloth.mp3"
+      }
+    },
+    {
+      "id": "thigh",
+      "spelling": "thigh",
+      "gpcs": ["th", "igh"],
+      "imageable": true,
+      "image": "media/images/thigh.webp",
+      "audio": "media/audio/words/thigh.mp3",
+      "example": {
+        "text": "This is my thigh. My thigh is at the top of my leg.",
+        "audio": "media/audio/examples/thigh.mp3"
+      }
+    },
+    {
+      "id": "throat",
+      "spelling": "throat",
+      "gpcs": ["th", "r", "oa", "t"],
+      "imageable": true,
+      "image": "media/images/throat.webp",
+      "audio": "media/audio/words/throat.mp3",
+      "example": {
+        "text": "This is my throat. I drink, and the water goes down my throat.",
+        "audio": "media/audio/examples/throat.mp3"
+      }
+    },
+    {
+      "id": "ring",
+      "spelling": "ring",
+      "gpcs": ["r", "i", "ng"],
+      "imageable": true,
+      "image": "media/images/ring.webp",
+      "audio": "media/audio/words/ring.mp3",
+      "example": {
+        "text": "This is a ring. The ring is on my finger.",
+        "audio": "media/audio/examples/ring.mp3"
+      }
+    },
+    {
+      "id": "king",
+      "spelling": "king",
+      "gpcs": ["k", "i", "ng"],
+      "imageable": true,
+      "image": "media/images/king.webp",
+      "audio": "media/audio/words/king.mp3",
+      "example": {
+        "text": "This is a king. The king has a crown.",
+        "audio": "media/audio/examples/king.mp3"
+      }
+    },
+    {
+      "id": "wing",
+      "spelling": "wing",
+      "gpcs": ["w", "i", "ng"],
+      "imageable": true,
+      "image": "media/images/wing.webp",
+      "audio": "media/audio/words/wing.mp3",
+      "example": {
+        "text": "This is a wing. A bird flaps its wings.",
+        "audio": "media/audio/examples/wing.mp3"
+      }
+    },
+    {
+      "id": "swing",
+      "spelling": "swing",
+      "gpcs": ["s", "w", "i", "ng"],
+      "imageable": true,
+      "image": "media/images/swing.webp",
+      "audio": "media/audio/words/swing.mp3",
+      "example": {
+        "text": "This is a swing. I go up high on the swing.",
+        "audio": "media/audio/examples/swing.mp3"
+      }
+    },
+    {
+      "id": "string",
+      "spelling": "string",
+      "gpcs": ["s", "t", "r", "i", "ng"],
+      "imageable": true,
+      "image": "media/images/string.webp",
+      "audio": "media/audio/words/string.mp3",
+      "example": {
+        "text": "This is a string. The kite has a long string.",
+        "audio": "media/audio/examples/string.mp3"
+      }
+    },
+    {
+      "id": "fang",
+      "spelling": "fang",
+      "gpcs": ["f", "a", "ng"],
+      "imageable": true,
+      "image": "media/images/fang.webp",
+      "audio": "media/audio/words/fang.mp3",
+      "example": {
+        "text": "This is a fang. The snake has a long fang.",
+        "audio": "media/audio/examples/fang.mp3"
+      }
+    },
+    {
+      "id": "sing",
+      "spelling": "sing",
+      "gpcs": ["s", "i", "ng"],
+      "imageable": true,
+      "image": "media/images/sing.webp",
+      "audio": "media/audio/words/sing.mp3",
+      "example": {
+        "text": "They sing. We sing a happy song.",
+        "audio": "media/audio/examples/sing.mp3"
+      }
+    },
+    {
+      "id": "spring",
+      "spelling": "spring",
+      "gpcs": ["s", "p", "r", "i", "ng"],
+      "imageable": true,
+      "image": "media/images/spring.webp",
+      "audio": "media/audio/words/spring.mp3",
+      "example": {
+        "text": "This is a spring. The spring goes boing!",
+        "audio": "media/audio/examples/spring.mp3"
+      }
+    },
+    {
+      "id": "rain",
+      "spelling": "rain",
+      "gpcs": ["r", "ai", "n"],
+      "imageable": true,
+      "image": "media/images/rain.webp",
+      "audio": "media/audio/words/rain.mp3",
+      "example": {
+        "text": "This is rain. The rain falls from the clouds.",
+        "audio": "media/audio/examples/rain.mp3"
+      }
+    },
+    {
+      "id": "snail",
+      "spelling": "snail",
+      "gpcs": ["s", "n", "ai", "l"],
+      "imageable": true,
+      "image": "media/images/snail.webp",
+      "audio": "media/audio/words/snail.mp3",
+      "example": {
+        "text": "This is a snail. The snail is very slow.",
+        "audio": "media/audio/examples/snail.mp3"
+      }
+    },
+    {
+      "id": "tail",
+      "spelling": "tail",
+      "gpcs": ["t", "ai", "l"],
+      "imageable": true,
+      "image": "media/images/tail.webp",
+      "audio": "media/audio/words/tail.mp3",
+      "example": {
+        "text": "This is a tail. The dog wags its tail.",
+        "audio": "media/audio/examples/tail.mp3"
+      }
+    },
+    {
+      "id": "train",
+      "spelling": "train",
+      "gpcs": ["t", "r", "ai", "n"],
+      "imageable": true,
+      "image": "media/images/train.webp",
+      "audio": "media/audio/words/train.mp3",
+      "example": {
+        "text": "This is a train. The train goes on the track.",
+        "audio": "media/audio/examples/train.mp3"
+      }
+    },
+    {
+      "id": "nail",
+      "spelling": "nail",
+      "gpcs": ["n", "ai", "l"],
+      "imageable": true,
+      "image": "media/images/nail.webp",
+      "audio": "media/audio/words/nail.mp3",
+      "example": {
+        "text": "This is a nail. Dad hits the nail with a hammer.",
+        "audio": "media/audio/examples/nail.mp3"
+      }
+    },
+    {
+      "id": "sail",
+      "spelling": "sail",
+      "gpcs": ["s", "ai", "l"],
+      "imageable": true,
+      "image": "media/images/sail.webp",
+      "audio": "media/audio/words/sail.mp3",
+      "example": {
+        "text": "This is a sail. The wind blows the sail.",
+        "audio": "media/audio/examples/sail.mp3"
+      }
+    },
+    {
+      "id": "paint",
+      "spelling": "paint",
+      "gpcs": ["p", "ai", "n", "t"],
+      "imageable": true,
+      "image": "media/images/paint.webp",
+      "audio": "media/audio/words/paint.mp3",
+      "example": {
+        "text": "This is paint. I paint a picture with red paint.",
+        "audio": "media/audio/examples/paint.mp3"
+      }
+    },
+    {
+      "id": "chain",
+      "spelling": "chain",
+      "gpcs": ["ch", "ai", "n"],
+      "imageable": true,
+      "image": "media/images/chain.webp",
+      "audio": "media/audio/words/chain.mp3",
+      "example": {
+        "text": "This is a chain. The bike has a chain.",
+        "audio": "media/audio/examples/chain.mp3"
+      }
+    },
+    {
+      "id": "bee",
+      "spelling": "bee",
+      "gpcs": ["b", "ee"],
+      "imageable": true,
+      "image": "media/images/bee.webp",
+      "audio": "media/audio/words/bee.mp3",
+      "example": {
+        "text": "This is a bee. The bee buzzes round the flowers.",
+        "audio": "media/audio/examples/bee.mp3"
+      }
+    },
+    {
+      "id": "tree",
+      "spelling": "tree",
+      "gpcs": ["t", "r", "ee"],
+      "imageable": true,
+      "image": "media/images/tree.webp",
+      "audio": "media/audio/words/tree.mp3",
+      "example": {
+        "text": "This is a tree. The tree has green leaves.",
+        "audio": "media/audio/examples/tree.mp3"
+      }
+    },
+    {
+      "id": "feet",
+      "spelling": "feet",
+      "gpcs": ["f", "ee", "t"],
+      "imageable": true,
+      "image": "media/images/feet.webp",
+      "audio": "media/audio/words/feet.mp3",
+      "example": {
+        "text": "These are feet. I put socks on my feet.",
+        "audio": "media/audio/examples/feet.mp3"
+      }
+    },
+    {
+      "id": "sheep",
+      "spelling": "sheep",
+      "gpcs": ["sh", "ee", "p"],
+      "imageable": true,
+      "image": "media/images/sheep.webp",
+      "audio": "media/audio/words/sheep.mp3",
+      "example": {
+        "text": "This is a sheep. The sheep says baa.",
+        "audio": "media/audio/examples/sheep.mp3"
+      }
+    },
+    {
+      "id": "green",
+      "spelling": "green",
+      "gpcs": ["g", "r", "ee", "n"],
+      "imageable": true,
+      "image": "media/images/green.webp",
+      "audio": "media/audio/words/green.mp3",
+      "example": {
+        "text": "This is green. The grass is green.",
+        "audio": "media/audio/examples/green.mp3"
+      }
+    },
+    {
+      "id": "seed",
+      "spelling": "seed",
+      "gpcs": ["s", "ee", "d"],
+      "imageable": true,
+      "image": "media/images/seed.webp",
+      "audio": "media/audio/words/seed.mp3",
+      "example": {
+        "text": "This is a seed. A seed grows into a plant.",
+        "audio": "media/audio/examples/seed.mp3"
+      }
+    },
+    {
+      "id": "jeep",
+      "spelling": "jeep",
+      "gpcs": ["j", "ee", "p"],
+      "imageable": true,
+      "image": "media/images/jeep.webp",
+      "audio": "media/audio/words/jeep.mp3",
+      "example": {
+        "text": "This is a jeep. The jeep drives over the hills.",
+        "audio": "media/audio/examples/jeep.mp3"
+      }
+    },
+    {
+      "id": "queen",
+      "spelling": "queen",
+      "gpcs": ["qu", "ee", "n"],
+      "imageable": true,
+      "image": "media/images/queen.webp",
+      "audio": "media/audio/words/queen.mp3",
+      "example": {
+        "text": "This is a queen. The queen wears a crown.",
+        "audio": "media/audio/examples/queen.mp3"
+      }
+    },
+    {
+      "id": "night",
+      "spelling": "night",
+      "gpcs": ["n", "igh", "t"],
+      "imageable": true,
+      "image": "media/images/night.webp",
+      "audio": "media/audio/words/night.mp3",
+      "example": {
+        "text": "This is night. At night the sky is dark.",
+        "audio": "media/audio/examples/night.mp3"
+      }
+    },
+    {
+      "id": "light",
+      "spelling": "light",
+      "gpcs": ["l", "igh", "t"],
+      "imageable": true,
+      "image": "media/images/light.webp",
+      "audio": "media/audio/words/light.mp3",
+      "example": {
+        "text": "This is a light. I switch on the light.",
+        "audio": "media/audio/examples/light.mp3"
+      }
+    },
+    {
+      "id": "lightbulb",
+      "spelling": "lightbulb",
+      "gpcs": ["l", "igh", "t", "b", "u", "l", "b"],
+      "imageable": true,
+      "image": "media/images/lightbulb.webp",
+      "audio": "media/audio/words/lightbulb.mp3",
+      "example": {
+        "text": "This is a lightbulb. The lightbulb glows in the lamp.",
+        "audio": "media/audio/examples/lightbulb.mp3"
+      }
+    },
+    {
+      "id": "lightning",
+      "spelling": "lightning",
+      "gpcs": ["l", "igh", "t", "n", "i", "ng"],
+      "imageable": true,
+      "image": "media/images/lightning.webp",
+      "audio": "media/audio/words/lightning.mp3",
+      "example": {
+        "text": "This is lightning. The lightning flashes in the storm.",
+        "audio": "media/audio/examples/lightning.mp3"
+      }
+    },
+    {
+      "id": "highchair",
+      "spelling": "highchair",
+      "gpcs": ["h", "igh", "ch", "air"],
+      "imageable": true,
+      "image": "media/images/highchair.webp",
+      "audio": "media/audio/words/highchair.mp3",
+      "example": {
+        "text": "This is a highchair. The baby sits in the highchair.",
+        "audio": "media/audio/examples/highchair.mp3"
+      }
+    },
+    {
+      "id": "moonlight",
+      "spelling": "moonlight",
+      "gpcs": ["m", "oo-long", "n", "l", "igh", "t"],
+      "imageable": true,
+      "image": "media/images/moonlight.webp",
+      "audio": "media/audio/words/moonlight.mp3",
+      "example": {
+        "text": "This is moonlight. The moonlight shines at night.",
+        "audio": "media/audio/examples/moonlight.mp3"
+      }
+    },
+    {
+      "id": "sunlight",
+      "spelling": "sunlight",
+      "gpcs": ["s", "u", "n", "l", "igh", "t"],
+      "imageable": true,
+      "image": "media/images/sunlight.webp",
+      "audio": "media/audio/words/sunlight.mp3",
+      "example": {
+        "text": "This is sunlight. The sunlight is warm.",
+        "audio": "media/audio/examples/sunlight.mp3"
+      }
+    },
+    {
+      "id": "tights",
+      "spelling": "tights",
+      "gpcs": ["t", "igh", "t", "s"],
+      "imageable": true,
+      "image": "media/images/tights.webp",
+      "audio": "media/audio/words/tights.mp3",
+      "example": {
+        "text": "These are tights. She wears red tights.",
+        "audio": "media/audio/examples/tights.mp3"
+      }
+    },
+    {
+      "id": "boat",
+      "spelling": "boat",
+      "gpcs": ["b", "oa", "t"],
+      "imageable": true,
+      "image": "media/images/boat.webp",
+      "audio": "media/audio/words/boat.mp3",
+      "example": {
+        "text": "This is a boat. The boat floats on the water.",
+        "audio": "media/audio/examples/boat.mp3"
+      }
+    },
+    {
+      "id": "goat",
+      "spelling": "goat",
+      "gpcs": ["g", "oa", "t"],
+      "imageable": true,
+      "image": "media/images/goat.webp",
+      "audio": "media/audio/words/goat.mp3",
+      "example": {
+        "text": "This is a goat. The goat eats grass.",
+        "audio": "media/audio/examples/goat.mp3"
+      }
+    },
+    {
+      "id": "coat",
+      "spelling": "coat",
+      "gpcs": ["c", "oa", "t"],
+      "imageable": true,
+      "image": "media/images/coat.webp",
+      "audio": "media/audio/words/coat.mp3",
+      "example": {
+        "text": "This is a coat. I wear a coat when it is cold.",
+        "audio": "media/audio/examples/coat.mp3"
+      }
+    },
+    {
+      "id": "road",
+      "spelling": "road",
+      "gpcs": ["r", "oa", "d"],
+      "imageable": true,
+      "image": "media/images/road.webp",
+      "audio": "media/audio/words/road.mp3",
+      "example": {
+        "text": "This is a road. The cars drive on the road.",
+        "audio": "media/audio/examples/road.mp3"
+      }
+    },
+    {
+      "id": "soap",
+      "spelling": "soap",
+      "gpcs": ["s", "oa", "p"],
+      "imageable": true,
+      "image": "media/images/soap.webp",
+      "audio": "media/audio/words/soap.mp3",
+      "example": {
+        "text": "This is soap. I wash my hands with soap.",
+        "audio": "media/audio/examples/soap.mp3"
+      }
+    },
+    {
+      "id": "toad",
+      "spelling": "toad",
+      "gpcs": ["t", "oa", "d"],
+      "imageable": true,
+      "image": "media/images/toad.webp",
+      "audio": "media/audio/words/toad.mp3",
+      "example": {
+        "text": "This is a toad. The toad sits by the pond.",
+        "audio": "media/audio/examples/toad.mp3"
+      }
+    },
+    {
+      "id": "toast",
+      "spelling": "toast",
+      "gpcs": ["t", "oa", "s", "t"],
+      "imageable": true,
+      "image": "media/images/toast.webp",
+      "audio": "media/audio/words/toast.mp3",
+      "example": {
+        "text": "This is toast. I eat toast with butter.",
+        "audio": "media/audio/examples/toast.mp3"
+      }
+    },
+    {
+      "id": "coal",
+      "spelling": "coal",
+      "gpcs": ["c", "oa", "l"],
+      "imageable": true,
+      "image": "media/images/coal.webp",
+      "audio": "media/audio/words/coal.mp3",
+      "example": {
+        "text": "This is coal. Coal is black.",
+        "audio": "media/audio/examples/coal.mp3"
+      }
+    },
+    {
+      "id": "moon",
+      "spelling": "moon",
+      "gpcs": ["m", "oo-long", "n"],
+      "imageable": true,
+      "image": "media/images/moon.webp",
+      "audio": "media/audio/words/moon.mp3",
+      "example": {
+        "text": "This is the moon. The moon shines at night.",
+        "audio": "media/audio/examples/moon.mp3"
+      }
+    },
+    {
+      "id": "spoon",
+      "spelling": "spoon",
+      "gpcs": ["s", "p", "oo-long", "n"],
+      "imageable": true,
+      "image": "media/images/spoon.webp",
+      "audio": "media/audio/words/spoon.mp3",
+      "example": {
+        "text": "This is a spoon. I eat soup with a spoon.",
+        "audio": "media/audio/examples/spoon.mp3"
+      }
+    },
+    {
+      "id": "food",
+      "spelling": "food",
+      "gpcs": ["f", "oo-long", "d"],
+      "imageable": true,
+      "image": "media/images/food.webp",
+      "audio": "media/audio/words/food.mp3",
+      "example": {
+        "text": "This is food. We eat good food.",
+        "audio": "media/audio/examples/food.mp3"
+      }
+    },
+    {
+      "id": "boot",
+      "spelling": "boot",
+      "gpcs": ["b", "oo-long", "t"],
+      "imageable": true,
+      "image": "media/images/boot.webp",
+      "audio": "media/audio/words/boot.mp3",
+      "example": {
+        "text": "This is a boot. I wear boots in the rain.",
+        "audio": "media/audio/examples/boot.mp3"
+      }
+    },
+    {
+      "id": "roof",
+      "spelling": "roof",
+      "gpcs": ["r", "oo-long", "f"],
+      "imageable": true,
+      "image": "media/images/roof.webp",
+      "audio": "media/audio/words/roof.mp3",
+      "example": {
+        "text": "This is a roof. The roof is on top of the house.",
+        "audio": "media/audio/examples/roof.mp3"
+      }
+    },
+    {
+      "id": "zoo",
+      "spelling": "zoo",
+      "gpcs": ["z", "oo-long"],
+      "imageable": true,
+      "image": "media/images/zoo.webp",
+      "audio": "media/audio/words/zoo.mp3",
+      "example": {
+        "text": "This is a zoo. We see lions at the zoo.",
+        "audio": "media/audio/examples/zoo.mp3"
+      }
+    },
+    {
+      "id": "pool",
+      "spelling": "pool",
+      "gpcs": ["p", "oo-long", "l"],
+      "imageable": true,
+      "image": "media/images/pool.webp",
+      "audio": "media/audio/words/pool.mp3",
+      "example": {
+        "text": "This is a pool. We swim in the pool.",
+        "audio": "media/audio/examples/pool.mp3"
+      }
+    },
+    {
+      "id": "broom",
+      "spelling": "broom",
+      "gpcs": ["b", "r", "oo-long", "m"],
+      "imageable": true,
+      "image": "media/images/broom.webp",
+      "audio": "media/audio/words/broom.mp3",
+      "example": {
+        "text": "This is a broom. I sweep the floor with a broom.",
+        "audio": "media/audio/examples/broom.mp3"
+      }
+    },
+    {
+      "id": "book",
+      "spelling": "book",
+      "gpcs": ["b", "oo-short", "k"],
+      "imageable": true,
+      "image": "media/images/book.webp",
+      "audio": "media/audio/words/book.mp3",
+      "example": {
+        "text": "This is a book. We read a book at bedtime.",
+        "audio": "media/audio/examples/book.mp3"
+      }
+    },
+    {
+      "id": "cook",
+      "spelling": "cook",
+      "gpcs": ["c", "oo-short", "k"],
+      "imageable": true,
+      "image": "media/images/cook.webp",
+      "audio": "media/audio/words/cook.mp3",
+      "example": {
+        "text": "This is a cook. The cook makes dinner.",
+        "audio": "media/audio/examples/cook.mp3"
+      }
+    },
+    {
+      "id": "foot",
+      "spelling": "foot",
+      "gpcs": ["f", "oo-short", "t"],
+      "imageable": true,
+      "image": "media/images/foot.webp",
+      "audio": "media/audio/words/foot.mp3",
+      "example": {
+        "text": "This is a foot. I hop on one foot.",
+        "audio": "media/audio/examples/foot.mp3"
+      }
+    },
+    {
+      "id": "hook",
+      "spelling": "hook",
+      "gpcs": ["h", "oo-short", "k"],
+      "imageable": true,
+      "image": "media/images/hook.webp",
+      "audio": "media/audio/words/hook.mp3",
+      "example": {
+        "text": "This is a hook. My coat hangs on the hook.",
+        "audio": "media/audio/examples/hook.mp3"
+      }
+    },
+    {
+      "id": "wood",
+      "spelling": "wood",
+      "gpcs": ["w", "oo-short", "d"],
+      "imageable": true,
+      "image": "media/images/wood.webp",
+      "audio": "media/audio/words/wood.mp3",
+      "example": {
+        "text": "This is wood. The table is made of wood.",
+        "audio": "media/audio/examples/wood.mp3"
+      }
+    },
+    {
+      "id": "wool",
+      "spelling": "wool",
+      "gpcs": ["w", "oo-short", "l"],
+      "imageable": true,
+      "image": "media/images/wool.webp",
+      "audio": "media/audio/words/wool.mp3",
+      "example": {
+        "text": "This is wool. My hat is made of wool.",
+        "audio": "media/audio/examples/wool.mp3"
+      }
+    },
+    {
+      "id": "hood",
+      "spelling": "hood",
+      "gpcs": ["h", "oo-short", "d"],
+      "imageable": true,
+      "image": "media/images/hood.webp",
+      "audio": "media/audio/words/hood.mp3",
+      "example": {
+        "text": "This is a hood. I put up my hood in the rain.",
+        "audio": "media/audio/examples/hood.mp3"
+      }
+    },
+    {
+      "id": "footprint",
+      "spelling": "footprint",
+      "gpcs": ["f", "oo-short", "t", "p", "r", "i", "n", "t"],
+      "imageable": true,
+      "image": "media/images/footprint.webp",
+      "audio": "media/audio/words/footprint.mp3",
+      "example": {
+        "text": "This is a footprint. I see a footprint in the sand.",
+        "audio": "media/audio/examples/footprint.mp3"
+      }
+    },
+    {
+      "id": "car",
+      "spelling": "car",
+      "gpcs": ["c", "ar"],
+      "imageable": true,
+      "image": "media/images/car.webp",
+      "audio": "media/audio/words/car.mp3",
+      "example": {
+        "text": "This is a car. The car goes fast.",
+        "audio": "media/audio/examples/car.mp3"
+      }
+    },
+    {
+      "id": "farm",
+      "spelling": "farm",
+      "gpcs": ["f", "ar", "m"],
+      "imageable": true,
+      "image": "media/images/farm.webp",
+      "audio": "media/audio/words/farm.mp3",
+      "example": {
+        "text": "This is a farm. Cows and pigs live on the farm.",
+        "audio": "media/audio/examples/farm.mp3"
+      }
+    },
+    {
+      "id": "park",
+      "spelling": "park",
+      "gpcs": ["p", "ar", "k"],
+      "imageable": true,
+      "image": "media/images/park.webp",
+      "audio": "media/audio/words/park.mp3",
+      "example": {
+        "text": "This is a park. We play in the park.",
+        "audio": "media/audio/examples/park.mp3"
+      }
+    },
+    {
+      "id": "star",
+      "spelling": "star",
+      "gpcs": ["s", "t", "ar"],
+      "imageable": true,
+      "image": "media/images/star.webp",
+      "audio": "media/audio/words/star.mp3",
+      "example": {
+        "text": "This is a star. The star twinkles in the sky.",
+        "audio": "media/audio/examples/star.mp3"
+      }
+    },
+    {
+      "id": "jar",
+      "spelling": "jar",
+      "gpcs": ["j", "ar"],
+      "imageable": true,
+      "image": "media/images/jar.webp",
+      "audio": "media/audio/words/jar.mp3",
+      "example": {
+        "text": "This is a jar. The jam is in a jar.",
+        "audio": "media/audio/examples/jar.mp3"
+      }
+    },
+    {
+      "id": "arm",
+      "spelling": "arm",
+      "gpcs": ["ar", "m"],
+      "imageable": true,
+      "image": "media/images/arm.webp",
+      "audio": "media/audio/words/arm.mp3",
+      "example": {
+        "text": "This is an arm. I wave my arm.",
+        "audio": "media/audio/examples/arm.mp3"
+      }
+    },
+    {
+      "id": "shark",
+      "spelling": "shark",
+      "gpcs": ["sh", "ar", "k"],
+      "imageable": true,
+      "image": "media/images/shark.webp",
+      "audio": "media/audio/words/shark.mp3",
+      "example": {
+        "text": "This is a shark. The shark swims in the sea.",
+        "audio": "media/audio/examples/shark.mp3"
+      }
+    },
+    {
+      "id": "scarf",
+      "spelling": "scarf",
+      "gpcs": ["s", "c", "ar", "f"],
+      "imageable": true,
+      "image": "media/images/scarf.webp",
+      "audio": "media/audio/words/scarf.mp3",
+      "example": {
+        "text": "This is a scarf. I wear a scarf when it is cold.",
+        "audio": "media/audio/examples/scarf.mp3"
+      }
+    },
+    {
+      "id": "fork",
+      "spelling": "fork",
+      "gpcs": ["f", "or", "k"],
+      "imageable": true,
+      "image": "media/images/fork.webp",
+      "audio": "media/audio/words/fork.mp3",
+      "example": {
+        "text": "This is a fork. I eat with a fork.",
+        "audio": "media/audio/examples/fork.mp3"
+      }
+    },
+    {
+      "id": "horn",
+      "spelling": "horn",
+      "gpcs": ["h", "or", "n"],
+      "imageable": true,
+      "image": "media/images/horn.webp",
+      "audio": "media/audio/words/horn.mp3",
+      "example": {
+        "text": "This is a horn. The goat has two horns.",
+        "audio": "media/audio/examples/horn.mp3"
+      }
+    },
+    {
+      "id": "corn",
+      "spelling": "corn",
+      "gpcs": ["c", "or", "n"],
+      "imageable": true,
+      "image": "media/images/corn.webp",
+      "audio": "media/audio/words/corn.mp3",
+      "example": {
+        "text": "This is corn. Corn is yellow.",
+        "audio": "media/audio/examples/corn.mp3"
+      }
+    },
+    {
+      "id": "storm",
+      "spelling": "storm",
+      "gpcs": ["s", "t", "or", "m"],
+      "imageable": true,
+      "image": "media/images/storm.webp",
+      "audio": "media/audio/words/storm.mp3",
+      "example": {
+        "text": "This is a storm. The wind blows in the storm.",
+        "audio": "media/audio/examples/storm.mp3"
+      }
+    },
+    {
+      "id": "torch",
+      "spelling": "torch",
+      "gpcs": ["t", "or", "ch"],
+      "imageable": true,
+      "image": "media/images/torch.webp",
+      "audio": "media/audio/words/torch.mp3",
+      "example": {
+        "text": "This is a torch. I shine a torch in the dark.",
+        "audio": "media/audio/examples/torch.mp3"
+      }
+    },
+    {
+      "id": "shorts",
+      "spelling": "shorts",
+      "gpcs": ["sh", "or", "t", "s"],
+      "imageable": true,
+      "image": "media/images/shorts.webp",
+      "audio": "media/audio/words/shorts.mp3",
+      "example": {
+        "text": "These are shorts. I wear shorts in the summer.",
+        "audio": "media/audio/examples/shorts.mp3"
+      }
+    },
+    {
+      "id": "popcorn",
+      "spelling": "popcorn",
+      "gpcs": ["p", "o", "p", "c", "or", "n"],
+      "imageable": true,
+      "image": "media/images/popcorn.webp",
+      "audio": "media/audio/words/popcorn.mp3",
+      "example": {
+        "text": "This is popcorn. We eat popcorn at the cinema.",
+        "audio": "media/audio/examples/popcorn.mp3"
+      }
+    },
+    {
+      "id": "fort",
+      "spelling": "fort",
+      "gpcs": ["f", "or", "t"],
+      "imageable": true,
+      "image": "media/images/fort.webp",
+      "audio": "media/audio/words/fort.mp3",
+      "example": {
+        "text": "This is a fort. We build a fort with boxes.",
+        "audio": "media/audio/examples/fort.mp3"
+      }
+    },
+    {
+      "id": "fur",
+      "spelling": "fur",
+      "gpcs": ["f", "ur"],
+      "imageable": true,
+      "image": "media/images/fur.webp",
+      "audio": "media/audio/words/fur.mp3",
+      "example": {
+        "text": "This is fur. The cat has soft fur.",
+        "audio": "media/audio/examples/fur.mp3"
+      }
+    },
+    {
+      "id": "church",
+      "spelling": "church",
+      "gpcs": ["ch", "ur", "ch"],
+      "imageable": true,
+      "image": "media/images/church.webp",
+      "audio": "media/audio/words/church.mp3",
+      "example": {
+        "text": "This is a church. The church has a tall tower.",
+        "audio": "media/audio/examples/church.mp3"
+      }
+    },
+    {
+      "id": "turnip",
+      "spelling": "turnip",
+      "gpcs": ["t", "ur", "n", "i", "p"],
+      "imageable": true,
+      "image": "media/images/turnip.webp",
+      "audio": "media/audio/words/turnip.mp3",
+      "example": {
+        "text": "This is a turnip. A turnip grows in the ground.",
+        "audio": "media/audio/examples/turnip.mp3"
+      }
+    },
+    {
+      "id": "curl",
+      "spelling": "curl",
+      "gpcs": ["c", "ur", "l"],
+      "imageable": true,
+      "image": "media/images/curl.webp",
+      "audio": "media/audio/words/curl.mp3",
+      "example": {
+        "text": "This is a curl. Her hair has a curl.",
+        "audio": "media/audio/examples/curl.mp3"
+      }
+    },
+    {
+      "id": "surf",
+      "spelling": "surf",
+      "gpcs": ["s", "ur", "f"],
+      "imageable": true,
+      "image": "media/images/surf.webp",
+      "audio": "media/audio/words/surf.mp3",
+      "example": {
+        "text": "They surf. We surf on the big waves.",
+        "audio": "media/audio/examples/surf.mp3"
+      }
+    },
+    {
+      "id": "burger",
+      "spelling": "burger",
+      "gpcs": ["b", "ur", "g", "er"],
+      "imageable": true,
+      "image": "media/images/burger.webp",
+      "audio": "media/audio/words/burger.mp3",
+      "example": {
+        "text": "This is a burger. I eat a burger in a bun.",
+        "audio": "media/audio/examples/burger.mp3"
+      }
+    },
+    {
+      "id": "burn",
+      "spelling": "burn",
+      "gpcs": ["b", "ur", "n"],
+      "imageable": true,
+      "image": "media/images/burn.webp",
+      "audio": "media/audio/words/burn.mp3",
+      "example": {
+        "text": "The fire can burn. Do not touch it, it can burn you.",
+        "audio": "media/audio/examples/burn.mp3"
+      }
+    },
+    {
+      "id": "burst",
+      "spelling": "burst",
+      "gpcs": ["b", "ur", "s", "t"],
+      "imageable": true,
+      "image": "media/images/burst.webp",
+      "audio": "media/audio/words/burst.mp3",
+      "example": {
+        "text": "The bubble can burst. It goes pop in the air.",
+        "audio": "media/audio/examples/burst.mp3"
+      }
+    },
+    {
+      "id": "cow",
+      "spelling": "cow",
+      "gpcs": ["c", "ow"],
+      "imageable": true,
+      "image": "media/images/cow.webp",
+      "audio": "media/audio/words/cow.mp3",
+      "example": {
+        "text": "This is a cow. The cow says moo.",
+        "audio": "media/audio/examples/cow.mp3"
+      }
+    },
+    {
+      "id": "owl",
+      "spelling": "owl",
+      "gpcs": ["ow", "l"],
+      "imageable": true,
+      "image": "media/images/owl.webp",
+      "audio": "media/audio/words/owl.mp3",
+      "example": {
+        "text": "This is an owl. The owl hoots at night.",
+        "audio": "media/audio/examples/owl.mp3"
+      }
+    },
+    {
+      "id": "town",
+      "spelling": "town",
+      "gpcs": ["t", "ow", "n"],
+      "imageable": true,
+      "image": "media/images/town.webp",
+      "audio": "media/audio/words/town.mp3",
+      "example": {
+        "text": "This is a town. There are lots of houses in the town.",
+        "audio": "media/audio/examples/town.mp3"
+      }
+    },
+    {
+      "id": "crown",
+      "spelling": "crown",
+      "gpcs": ["c", "r", "ow", "n"],
+      "imageable": true,
+      "image": "media/images/crown.webp",
+      "audio": "media/audio/words/crown.mp3",
+      "example": {
+        "text": "This is a crown. The king wears a crown.",
+        "audio": "media/audio/examples/crown.mp3"
+      }
+    },
+    {
+      "id": "clown",
+      "spelling": "clown",
+      "gpcs": ["c", "l", "ow", "n"],
+      "imageable": true,
+      "image": "media/images/clown.webp",
+      "audio": "media/audio/words/clown.mp3",
+      "example": {
+        "text": "This is a clown. The clown has a red nose.",
+        "audio": "media/audio/examples/clown.mp3"
+      }
+    },
+    {
+      "id": "towel",
+      "spelling": "towel",
+      "gpcs": ["t", "ow", "e", "l"],
+      "imageable": true,
+      "image": "media/images/towel.webp",
+      "audio": "media/audio/words/towel.mp3",
+      "example": {
+        "text": "This is a towel. I dry my hands with a towel.",
+        "audio": "media/audio/examples/towel.mp3"
+      }
+    },
+    {
+      "id": "flower",
+      "spelling": "flower",
+      "gpcs": ["f", "l", "ow", "er"],
+      "imageable": true,
+      "image": "media/images/flower.webp",
+      "audio": "media/audio/words/flower.mp3",
+      "example": {
+        "text": "This is a flower. The flower smells nice.",
+        "audio": "media/audio/examples/flower.mp3"
+      }
+    },
+    {
+      "id": "shower",
+      "spelling": "shower",
+      "gpcs": ["sh", "ow", "er"],
+      "imageable": true,
+      "image": "media/images/shower.webp",
+      "audio": "media/audio/words/shower.mp3",
+      "example": {
+        "text": "This is a shower. I wash in the shower.",
+        "audio": "media/audio/examples/shower.mp3"
+      }
+    },
+    {
+      "id": "coin",
+      "spelling": "coin",
+      "gpcs": ["c", "oi", "n"],
+      "imageable": true,
+      "image": "media/images/coin.webp",
+      "audio": "media/audio/words/coin.mp3",
+      "example": {
+        "text": "This is a coin. I put a coin in my money box.",
+        "audio": "media/audio/examples/coin.mp3"
+      }
+    },
+    {
+      "id": "oil",
+      "spelling": "oil",
+      "gpcs": ["oi", "l"],
+      "imageable": true,
+      "image": "media/images/oil.webp",
+      "audio": "media/audio/words/oil.mp3",
+      "example": {
+        "text": "This is oil. We cook with oil.",
+        "audio": "media/audio/examples/oil.mp3"
+      }
+    },
+    {
+      "id": "soil",
+      "spelling": "soil",
+      "gpcs": ["s", "oi", "l"],
+      "imageable": true,
+      "image": "media/images/soil.webp",
+      "audio": "media/audio/words/soil.mp3",
+      "example": {
+        "text": "This is soil. The plants grow in the soil.",
+        "audio": "media/audio/examples/soil.mp3"
+      }
+    },
+    {
+      "id": "foil",
+      "spelling": "foil",
+      "gpcs": ["f", "oi", "l"],
+      "imageable": true,
+      "image": "media/images/foil.webp",
+      "audio": "media/audio/words/foil.mp3",
+      "example": {
+        "text": "This is foil. We wrap the sandwich in foil.",
+        "audio": "media/audio/examples/foil.mp3"
+      }
+    },
+    {
+      "id": "toilet",
+      "spelling": "toilet",
+      "gpcs": ["t", "oi", "l", "e", "t"],
+      "imageable": true,
+      "image": "media/images/toilet.webp",
+      "audio": "media/audio/words/toilet.mp3",
+      "example": {
+        "text": "This is a toilet. The toilet is in the bathroom.",
+        "audio": "media/audio/examples/toilet.mp3"
+      }
+    },
+    {
+      "id": "point",
+      "spelling": "point",
+      "gpcs": ["p", "oi", "n", "t"],
+      "imageable": true,
+      "image": "media/images/point.webp",
+      "audio": "media/audio/words/point.mp3",
+      "example": {
+        "text": "I point. I point at the moon with my finger.",
+        "audio": "media/audio/examples/point.mp3"
+      }
+    },
+    {
+      "id": "boil",
+      "spelling": "boil",
+      "gpcs": ["b", "oi", "l"],
+      "imageable": true,
+      "image": "media/images/boil.webp",
+      "audio": "media/audio/words/boil.mp3",
+      "example": {
+        "text": "The water boils. The water is very hot when it boils.",
+        "audio": "media/audio/examples/boil.mp3"
+      }
+    },
+    {
+      "id": "coil",
+      "spelling": "coil",
+      "gpcs": ["c", "oi", "l"],
+      "imageable": true,
+      "image": "media/images/coil.webp",
+      "audio": "media/audio/words/coil.mp3",
+      "example": {
+        "text": "This is a coil. The rope is in a coil.",
+        "audio": "media/audio/examples/coil.mp3"
+      }
+    },
+    {
+      "id": "teardrop",
+      "spelling": "teardrop",
+      "gpcs": ["t", "ear", "d", "r", "o", "p"],
+      "imageable": true,
+      "image": "media/images/teardrop.webp",
+      "audio": "media/audio/words/teardrop.mp3",
+      "example": {
+        "text": "This is a teardrop. A teardrop rolls down my cheek.",
+        "audio": "media/audio/examples/teardrop.mp3"
+      }
+    },
+    {
+      "id": "beard",
+      "spelling": "beard",
+      "gpcs": ["b", "ear", "d"],
+      "imageable": true,
+      "image": "media/images/beard.webp",
+      "audio": "media/audio/words/beard.mp3",
+      "example": {
+        "text": "This is a beard. Grandad has a long beard.",
+        "audio": "media/audio/examples/beard.mp3"
+      }
+    },
+    {
+      "id": "earwig",
+      "spelling": "earwig",
+      "gpcs": ["ear", "w", "i", "g"],
+      "imageable": true,
+      "image": "media/images/earwig.webp",
+      "audio": "media/audio/words/earwig.mp3",
+      "example": {
+        "text": "This is an earwig. The earwig hides under a leaf.",
+        "audio": "media/audio/examples/earwig.mp3"
+      }
+    },
+    {
+      "id": "gear",
+      "spelling": "gear",
+      "gpcs": ["g", "ear"],
+      "imageable": true,
+      "image": "media/images/gear.webp",
+      "audio": "media/audio/words/gear.mp3",
+      "example": {
+        "text": "This is a gear. The gear turns round and round.",
+        "audio": "media/audio/examples/gear.mp3"
+      }
+    },
+    {
+      "id": "earring",
+      "spelling": "earring",
+      "gpcs": ["ear", "r", "i", "ng"],
+      "imageable": true,
+      "image": "media/images/earring.webp",
+      "audio": "media/audio/words/earring.mp3",
+      "example": {
+        "text": "This is an earring. She wears an earring in her ear.",
+        "audio": "media/audio/examples/earring.mp3"
+      }
+    },
+    {
+      "id": "earmuffs",
+      "spelling": "earmuffs",
+      "gpcs": ["ear", "m", "u", "ff", "s"],
+      "imageable": true,
+      "image": "media/images/earmuffs.webp",
+      "audio": "media/audio/words/earmuffs.mp3",
+      "example": {
+        "text": "These are earmuffs. Earmuffs keep my ears warm.",
+        "audio": "media/audio/examples/earmuffs.mp3"
+      }
+    },
+    {
+      "id": "hear",
+      "spelling": "hear",
+      "gpcs": ["h", "ear"],
+      "imageable": true,
+      "image": "media/images/hear.webp",
+      "audio": "media/audio/words/hear.mp3",
+      "example": {
+        "text": "I hear. I hear a bird sing.",
+        "audio": "media/audio/examples/hear.mp3"
+      }
+    },
+    {
+      "id": "shears",
+      "spelling": "shears",
+      "gpcs": ["sh", "ear", "s"],
+      "imageable": true,
+      "image": "media/images/shears.webp",
+      "audio": "media/audio/words/shears.mp3",
+      "example": {
+        "text": "These are shears. Grandad cuts the hedge with shears.",
+        "audio": "media/audio/examples/shears.mp3"
+      }
+    },
+    {
+      "id": "hair",
+      "spelling": "hair",
+      "gpcs": ["h", "air"],
+      "imageable": true,
+      "image": "media/images/hair.webp",
+      "audio": "media/audio/words/hair.mp3",
+      "example": {
+        "text": "This is hair. I brush my hair.",
+        "audio": "media/audio/examples/hair.mp3"
+      }
+    },
+    {
+      "id": "chair",
+      "spelling": "chair",
+      "gpcs": ["ch", "air"],
+      "imageable": true,
+      "image": "media/images/chair.webp",
+      "audio": "media/audio/words/chair.mp3",
+      "example": {
+        "text": "This is a chair. I sit on a chair.",
+        "audio": "media/audio/examples/chair.mp3"
+      }
+    },
+    {
+      "id": "stairs",
+      "spelling": "stairs",
+      "gpcs": ["s", "t", "air", "s"],
+      "imageable": true,
+      "image": "media/images/stairs.webp",
+      "audio": "media/audio/words/stairs.mp3",
+      "example": {
+        "text": "These are stairs. I go up the stairs to bed.",
+        "audio": "media/audio/examples/stairs.mp3"
+      }
+    },
+    {
+      "id": "pair",
+      "spelling": "pair",
+      "gpcs": ["p", "air"],
+      "imageable": true,
+      "image": "media/images/pair.webp",
+      "audio": "media/audio/words/pair.mp3",
+      "example": {
+        "text": "This is a pair of socks. A pair is two.",
+        "audio": "media/audio/examples/pair.mp3"
+      }
+    },
+    {
+      "id": "fair",
+      "spelling": "fair",
+      "gpcs": ["f", "air"],
+      "imageable": true,
+      "image": "media/images/fair.webp",
+      "audio": "media/audio/words/fair.mp3",
+      "example": {
+        "text": "This is a fair. We ride on the big wheel at the fair.",
+        "audio": "media/audio/examples/fair.mp3"
+      }
+    },
+    {
+      "id": "hairbrush",
+      "spelling": "hairbrush",
+      "gpcs": ["h", "air", "b", "r", "u", "sh"],
+      "imageable": true,
+      "image": "media/images/hairbrush.webp",
+      "audio": "media/audio/words/hairbrush.mp3",
+      "example": {
+        "text": "This is a hairbrush. I brush my hair with a hairbrush.",
+        "audio": "media/audio/examples/hairbrush.mp3"
+      }
+    },
+    {
+      "id": "armchair",
+      "spelling": "armchair",
+      "gpcs": ["ar", "m", "ch", "air"],
+      "imageable": true,
+      "image": "media/images/armchair.webp",
+      "audio": "media/audio/words/armchair.mp3",
+      "example": {
+        "text": "This is an armchair. Grandma sits in the armchair.",
+        "audio": "media/audio/examples/armchair.mp3"
+      }
+    },
+    {
+      "id": "airport",
+      "spelling": "airport",
+      "gpcs": ["air", "p", "or", "t"],
+      "imageable": true,
+      "image": "media/images/airport.webp",
+      "audio": "media/audio/words/airport.mp3",
+      "example": {
+        "text": "This is an airport. The planes land at the airport.",
+        "audio": "media/audio/examples/airport.mp3"
+      }
+    },
+    {
+      "id": "hammer",
+      "spelling": "hammer",
+      "gpcs": ["h", "a", "m", "m", "er"],
+      "imageable": true,
+      "image": "media/images/hammer.webp",
+      "audio": "media/audio/words/hammer.mp3",
+      "example": {
+        "text": "This is a hammer. I hit the nail with a hammer.",
+        "audio": "media/audio/examples/hammer.mp3"
+      }
+    },
+    {
+      "id": "ladder",
+      "spelling": "ladder",
+      "gpcs": ["l", "a", "d", "d", "er"],
+      "imageable": true,
+      "image": "media/images/ladder.webp",
+      "audio": "media/audio/words/ladder.mp3",
+      "example": {
+        "text": "This is a ladder. I climb up the ladder.",
+        "audio": "media/audio/examples/ladder.mp3"
+      }
+    },
+    {
+      "id": "letter",
+      "spelling": "letter",
+      "gpcs": ["l", "e", "t", "t", "er"],
+      "imageable": true,
+      "image": "media/images/letter.webp",
+      "audio": "media/audio/words/letter.mp3",
+      "example": {
+        "text": "This is a letter. I post a letter to Grandma.",
+        "audio": "media/audio/examples/letter.mp3"
+      }
+    },
+    {
+      "id": "dinner",
+      "spelling": "dinner",
+      "gpcs": ["d", "i", "n", "n", "er"],
+      "imageable": true,
+      "image": "media/images/dinner.webp",
+      "audio": "media/audio/words/dinner.mp3",
+      "example": {
+        "text": "This is dinner. We eat dinner at the table.",
+        "audio": "media/audio/examples/dinner.mp3"
+      }
+    },
+    {
+      "id": "butter",
+      "spelling": "butter",
+      "gpcs": ["b", "u", "t", "t", "er"],
+      "imageable": true,
+      "image": "media/images/butter.webp",
+      "audio": "media/audio/words/butter.mp3",
+      "example": {
+        "text": "This is butter. I put butter on my toast.",
+        "audio": "media/audio/examples/butter.mp3"
+      }
+    },
+    {
+      "id": "sister",
+      "spelling": "sister",
+      "gpcs": ["s", "i", "s", "t", "er"],
+      "imageable": true,
+      "image": "media/images/sister.webp",
+      "audio": "media/audio/words/sister.mp3",
+      "example": {
+        "text": "This is my sister. My sister is five.",
+        "audio": "media/audio/examples/sister.mp3"
+      }
+    },
+    {
+      "id": "jumper",
+      "spelling": "jumper",
+      "gpcs": ["j", "u", "m", "p", "er"],
+      "imageable": true,
+      "image": "media/images/jumper.webp",
+      "audio": "media/audio/words/jumper.mp3",
+      "example": {
+        "text": "This is a jumper. My jumper is warm.",
+        "audio": "media/audio/examples/jumper.mp3"
+      }
+    },
+    {
+      "id": "slipper",
+      "spelling": "slipper",
+      "gpcs": ["s", "l", "i", "p", "p", "er"],
+      "imageable": true,
+      "image": "media/images/slipper.webp",
+      "audio": "media/audio/words/slipper.mp3",
+      "example": {
+        "text": "This is a slipper. I wear slippers at home.",
+        "audio": "media/audio/examples/slipper.mp3"
+      }
+    },
+    {
+      "id": "duckling",
+      "spelling": "duckling",
+      "gpcs": ["d", "u", "ck", "l", "i", "ng"],
+      "imageable": true,
+      "image": "media/images/duckling.webp",
+      "audio": "media/audio/words/duckling.mp3",
+      "example": {
+        "text": "This is a duckling. A duckling is a baby duck.",
+        "audio": "media/audio/examples/duckling.mp3"
+      }
+    },
+    {
+      "id": "ketchup",
+      "spelling": "ketchup",
+      "gpcs": ["k", "e", "t", "ch", "u", "p"],
+      "imageable": true,
+      "image": "media/images/ketchup.webp",
+      "audio": "media/audio/words/ketchup.mp3",
+      "example": {
+        "text": "This is ketchup. I put ketchup on my chips.",
+        "audio": "media/audio/examples/ketchup.mp3"
+      }
+    },
+    {
+      "id": "kitchen",
+      "spelling": "kitchen",
+      "gpcs": ["k", "i", "t", "ch", "e", "n"],
+      "imageable": true,
+      "image": "media/images/kitchen.webp",
+      "audio": "media/audio/words/kitchen.mp3",
+      "example": {
+        "text": "This is a kitchen. Mum cooks in the kitchen.",
+        "audio": "media/audio/examples/kitchen.mp3"
+      }
+    },
+    {
+      "id": "nutshell",
+      "spelling": "nutshell",
+      "gpcs": ["n", "u", "t", "sh", "e", "ll"],
+      "imageable": true,
+      "image": "media/images/nutshell.webp",
+      "audio": "media/audio/words/nutshell.mp3",
+      "example": {
+        "text": "This is a nutshell. The nut is inside the nutshell.",
+        "audio": "media/audio/examples/nutshell.mp3"
+      }
+    },
+    {
+      "id": "otter",
+      "spelling": "otter",
+      "gpcs": ["o", "t", "t", "er"],
+      "imageable": true,
+      "image": "media/images/otter.webp",
+      "audio": "media/audio/words/otter.mp3",
+      "example": {
+        "text": "This is an otter. The otter swims in the river.",
+        "audio": "media/audio/examples/otter.mp3"
+      }
+    }
+  ],
+  "phrases": [
+    {
+      "id": "a-red-coat",
+      "text": "a red coat",
+      "image": "media/images/phrases/a-red-coat.webp",
+      "audio": "media/audio/phrases/a-red-coat.mp3",
+      "foil": {
+        "id": "a-red-boat",
+        "text": "a red boat",
+        "image": "media/images/phrases/a-red-boat.webp"
+      }
+    },
+    {
+      "id": "a-red-boat",
+      "text": "a red boat",
+      "image": "media/images/phrases/a-red-boat.webp",
+      "audio": "media/audio/phrases/a-red-boat.mp3",
+      "foil": {
+        "id": "a-red-coat",
+        "text": "a red coat",
+        "image": "media/images/phrases/a-red-coat.webp"
+      }
+    },
+    {
+      "id": "a-big-sheep",
+      "text": "a big sheep",
+      "image": "media/images/phrases/a-big-sheep.webp",
+      "audio": "media/audio/phrases/a-big-sheep.mp3",
+      "foil": {
+        "id": "a-big-goat",
+        "text": "a big goat",
+        "image": "media/images/phrases/a-big-goat.webp"
+      }
+    },
+    {
+      "id": "a-big-goat",
+      "text": "a big goat",
+      "image": "media/images/phrases/a-big-goat.webp",
+      "audio": "media/audio/phrases/a-big-goat.mp3",
+      "foil": {
+        "id": "a-big-sheep",
+        "text": "a big sheep",
+        "image": "media/images/phrases/a-big-sheep.webp"
+      }
+    },
+    {
+      "id": "a-fish-in-a-dish",
+      "text": "a fish in a dish",
+      "image": "media/images/phrases/a-fish-in-a-dish.webp",
+      "audio": "media/audio/phrases/a-fish-in-a-dish.mp3",
+      "foil": {
+        "id": "a-fish-in-a-pool",
+        "text": "a fish in a pool",
+        "image": "media/images/phrases/a-fish-in-a-pool.webp"
+      }
+    },
+    {
+      "id": "a-fish-in-a-pool",
+      "text": "a fish in a pool",
+      "image": "media/images/phrases/a-fish-in-a-pool.webp",
+      "audio": "media/audio/phrases/a-fish-in-a-pool.mp3",
+      "foil": {
+        "id": "a-fish-in-a-dish",
+        "text": "a fish in a dish",
+        "image": "media/images/phrases/a-fish-in-a-dish.webp"
+      }
+    },
+    {
+      "id": "a-cow-in-the-rain",
+      "text": "a cow in the rain",
+      "image": "media/images/phrases/a-cow-in-the-rain.webp",
+      "audio": "media/audio/phrases/a-cow-in-the-rain.mp3",
+      "foil": {
+        "id": "a-goat-in-the-rain",
+        "text": "a goat in the rain",
+        "image": "media/images/phrases/a-goat-in-the-rain.webp"
+      }
+    },
+    {
+      "id": "a-goat-in-the-rain",
+      "text": "a goat in the rain",
+      "image": "media/images/phrases/a-goat-in-the-rain.webp",
+      "audio": "media/audio/phrases/a-goat-in-the-rain.mp3",
+      "foil": {
+        "id": "a-cow-in-the-rain",
+        "text": "a cow in the rain",
+        "image": "media/images/phrases/a-cow-in-the-rain.webp"
+      }
+    },
+    {
+      "id": "a-coin-in-a-jar",
+      "text": "a coin in a jar",
+      "image": "media/images/phrases/a-coin-in-a-jar.webp",
+      "audio": "media/audio/phrases/a-coin-in-a-jar.mp3",
+      "foil": {
+        "id": "a-ring-in-a-jar",
+        "text": "a ring in a jar",
+        "image": "media/images/phrases/a-ring-in-a-jar.webp"
+      }
+    },
+    {
+      "id": "a-ring-in-a-jar",
+      "text": "a ring in a jar",
+      "image": "media/images/phrases/a-ring-in-a-jar.webp",
+      "audio": "media/audio/phrases/a-ring-in-a-jar.mp3",
+      "foil": {
+        "id": "a-coin-in-a-jar",
+        "text": "a coin in a jar",
+        "image": "media/images/phrases/a-coin-in-a-jar.webp"
+      }
+    }
+  ],
+  "sentences": [
+    {
+      "id": "the-owl-sat-on-the-roof",
+      "text": "The owl sat on the roof.",
+      "image": "media/images/sentences/the-owl-sat-on-the-roof.webp",
+      "audio": "media/audio/sentences/the-owl-sat-on-the-roof.mp3",
+      "foil": {
+        "id": "the-cat-sat-on-the-roof",
+        "text": "The cat sat on the roof.",
+        "image": "media/images/sentences/the-cat-sat-on-the-roof.webp"
+      }
+    },
+    {
+      "id": "the-cat-sat-on-the-roof",
+      "text": "The cat sat on the roof.",
+      "image": "media/images/sentences/the-cat-sat-on-the-roof.webp",
+      "audio": "media/audio/sentences/the-cat-sat-on-the-roof.mp3",
+      "foil": {
+        "id": "the-owl-sat-on-the-roof",
+        "text": "The owl sat on the roof.",
+        "image": "media/images/sentences/the-owl-sat-on-the-roof.webp"
+      }
+    },
+    {
+      "id": "the-king-has-a-crown",
+      "text": "The king has a crown.",
+      "image": "media/images/sentences/the-king-has-a-crown.webp",
+      "audio": "media/audio/sentences/the-king-has-a-crown.mp3",
+      "foil": {
+        "id": "the-king-has-a-ring",
+        "text": "The king has a ring.",
+        "image": "media/images/sentences/the-king-has-a-ring.webp"
+      }
+    },
+    {
+      "id": "the-king-has-a-ring",
+      "text": "The king has a ring.",
+      "image": "media/images/sentences/the-king-has-a-ring.webp",
+      "audio": "media/audio/sentences/the-king-has-a-ring.mp3",
+      "foil": {
+        "id": "the-king-has-a-crown",
+        "text": "The king has a crown.",
+        "image": "media/images/sentences/the-king-has-a-crown.webp"
+      }
+    },
+    {
+      "id": "she-can-see-a-shark",
+      "text": "She can see a shark.",
+      "image": "media/images/sentences/she-can-see-a-shark.webp",
+      "audio": "media/audio/sentences/she-can-see-a-shark.mp3",
+      "foil": {
+        "id": "she-can-see-a-boat",
+        "text": "She can see a boat.",
+        "image": "media/images/sentences/she-can-see-a-boat.webp"
+      }
+    },
+    {
+      "id": "she-can-see-a-boat",
+      "text": "She can see a boat.",
+      "image": "media/images/sentences/she-can-see-a-boat.webp",
+      "audio": "media/audio/sentences/she-can-see-a-boat.mp3",
+      "foil": {
+        "id": "she-can-see-a-shark",
+        "text": "She can see a shark.",
+        "image": "media/images/sentences/she-can-see-a-shark.webp"
+      }
+    },
+    {
+      "id": "we-had-chips-for-lunch",
+      "text": "We had chips for lunch.",
+      "image": "media/images/sentences/we-had-chips-for-lunch.webp",
+      "audio": "media/audio/sentences/we-had-chips-for-lunch.mp3",
+      "foil": {
+        "id": "we-had-corn-for-lunch",
+        "text": "We had corn for lunch.",
+        "image": "media/images/sentences/we-had-corn-for-lunch.webp"
+      }
+    },
+    {
+      "id": "we-had-corn-for-lunch",
+      "text": "We had corn for lunch.",
+      "image": "media/images/sentences/we-had-corn-for-lunch.webp",
+      "audio": "media/audio/sentences/we-had-corn-for-lunch.mp3",
+      "foil": {
+        "id": "we-had-chips-for-lunch",
+        "text": "We had chips for lunch.",
+        "image": "media/images/sentences/we-had-chips-for-lunch.webp"
+      }
+    },
+    {
+      "id": "the-goat-is-in-the-barn",
+      "text": "The goat is in the barn.",
+      "image": "media/images/sentences/the-goat-is-in-the-barn.webp",
+      "audio": "media/audio/sentences/the-goat-is-in-the-barn.mp3",
+      "foil": {
+        "id": "the-cow-is-in-the-barn",
+        "text": "The cow is in the barn.",
+        "image": "media/images/sentences/the-cow-is-in-the-barn.webp"
+      }
+    },
+    {
+      "id": "the-cow-is-in-the-barn",
+      "text": "The cow is in the barn.",
+      "image": "media/images/sentences/the-cow-is-in-the-barn.webp",
+      "audio": "media/audio/sentences/the-cow-is-in-the-barn.mp3",
+      "foil": {
+        "id": "the-goat-is-in-the-barn",
+        "text": "The goat is in the barn.",
+        "image": "media/images/sentences/the-goat-is-in-the-barn.webp"
+      }
+    },
+    {
+      "id": "my-coat-is-on-the-chair",
+      "text": "My coat is on the chair.",
+      "image": "media/images/sentences/my-coat-is-on-the-chair.webp",
+      "audio": "media/audio/sentences/my-coat-is-on-the-chair.mp3",
+      "foil": {
+        "id": "my-scarf-is-on-the-chair",
+        "text": "My scarf is on the chair.",
+        "image": "media/images/sentences/my-scarf-is-on-the-chair.webp"
+      }
+    },
+    {
+      "id": "my-scarf-is-on-the-chair",
+      "text": "My scarf is on the chair.",
+      "image": "media/images/sentences/my-scarf-is-on-the-chair.webp",
+      "audio": "media/audio/sentences/my-scarf-is-on-the-chair.mp3",
+      "foil": {
+        "id": "my-coat-is-on-the-chair",
+        "text": "My coat is on the chair.",
+        "image": "media/images/sentences/my-coat-is-on-the-chair.webp"
+      }
+    }
+  ],
+  "booklets": [
+    {
+      "id": "the-shark",
+      "title": "The shark",
+      "pages": [
+        {
+          "text": "A big shark swims in the dark.",
+          "image": "media/images/booklets/the-shark-1.webp",
+          "audio": "media/audio/booklets/the-shark-1.mp3"
+        },
+        {
+          "text": "It has sharp teeth.",
+          "image": "media/images/booklets/the-shark-2.webp",
+          "audio": "media/audio/booklets/the-shark-2.mp3"
+        },
+        {
+          "text": "Some little fish swim off.",
+          "image": "media/images/booklets/the-shark-3.webp",
+          "audio": "media/audio/booklets/the-shark-3.mp3"
+        },
+        {
+          "text": "The shark did not get one fish!",
+          "image": "media/images/booklets/the-shark-4.webp",
+          "audio": "media/audio/booklets/the-shark-4.mp3"
+        }
+      ]
+    },
+    {
+      "id": "the-farm",
+      "title": "The farm",
+      "pages": [
+        {
+          "text": "This is a farm.",
+          "image": "media/images/booklets/the-farm-1.webp",
+          "audio": "media/audio/booklets/the-farm-1.mp3"
+        },
+        {
+          "text": "There is a cow and a goat.",
+          "image": "media/images/booklets/the-farm-2.webp",
+          "audio": "media/audio/booklets/the-farm-2.mp3"
+        },
+        {
+          "text": "The hens have corn in the barn.",
+          "image": "media/images/booklets/the-farm-3.webp",
+          "audio": "media/audio/booklets/the-farm-3.mp3"
+        },
+        {
+          "text": "What a big farm!",
+          "image": "media/images/booklets/the-farm-4.webp",
+          "audio": "media/audio/booklets/the-farm-4.mp3"
+        }
+      ]
+    },
+    {
+      "id": "the-rain",
+      "title": "The rain",
+      "pages": [
+        {
+          "text": "When it rains, I get wet.",
+          "image": "media/images/booklets/the-rain-1.webp",
+          "audio": "media/audio/booklets/the-rain-1.mp3"
+        },
+        {
+          "text": "I have my coat and boots.",
+          "image": "media/images/booklets/the-rain-2.webp",
+          "audio": "media/audio/booklets/the-rain-2.mp3"
+        },
+        {
+          "text": "Mum said, \"Come in!\"",
+          "image": "media/images/booklets/the-rain-3.webp",
+          "audio": "media/audio/booklets/the-rain-3.mp3"
+        },
+        {
+          "text": "We sit and see the rain.",
+          "image": "media/images/booklets/the-rain-4.webp",
+          "audio": "media/audio/booklets/the-rain-4.mp3"
+        }
+      ]
+    },
+    {
+      "id": "the-moon",
+      "title": "The moon",
+      "pages": [
+        {
+          "text": "It is night.",
+          "image": "media/images/booklets/the-moon-1.webp",
+          "audio": "media/audio/booklets/the-moon-1.mp3"
+        },
+        {
+          "text": "The moon is up and the stars are out.",
+          "image": "media/images/booklets/the-moon-2.webp",
+          "audio": "media/audio/booklets/the-moon-2.mp3"
+        },
+        {
+          "text": "An owl hoots in the dark.",
+          "image": "media/images/booklets/the-moon-3.webp",
+          "audio": "media/audio/booklets/the-moon-3.mp3"
+        },
+        {
+          "text": "So I go to sleep.",
+          "image": "media/images/booklets/the-moon-4.webp",
+          "audio": "media/audio/booklets/the-moon-4.mp3"
+        }
+      ]
+    },
+    {
+      "id": "the-cook",
+      "title": "The cook",
+      "pages": [
+        {
+          "text": "Dad is a cook.",
+          "image": "media/images/booklets/the-cook-1.webp",
+          "audio": "media/audio/booklets/the-cook-1.mp3"
+        },
+        {
+          "text": "He cooks fish and chips.",
+          "image": "media/images/booklets/the-cook-2.webp",
+          "audio": "media/audio/booklets/the-cook-2.mp3"
+        },
+        {
+          "text": "Do you like fish?",
+          "image": "media/images/booklets/the-cook-3.webp",
+          "audio": "media/audio/booklets/the-cook-3.mp3"
+        },
+        {
+          "text": "Yes! I like fish and chips.",
+          "image": "media/images/booklets/the-cook-4.webp",
+          "audio": "media/audio/booklets/the-cook-4.mp3"
+        }
+      ]
+    },
+    {
+      "id": "the-storm",
+      "title": "The storm",
+      "pages": [
+        {
+          "text": "A storm hit the town.",
+          "image": "media/images/booklets/the-storm-1.webp",
+          "audio": "media/audio/booklets/the-storm-1.mp3"
+        },
+        {
+          "text": "We were in the shed.",
+          "image": "media/images/booklets/the-storm-2.webp",
+          "audio": "media/audio/booklets/the-storm-2.mp3"
+        },
+        {
+          "text": "Then the sun was out.",
+          "image": "media/images/booklets/the-storm-3.webp",
+          "audio": "media/audio/booklets/the-storm-3.mp3"
+        },
+        {
+          "text": "We had fun in the park.",
+          "image": "media/images/booklets/the-storm-4.webp",
+          "audio": "media/audio/booklets/the-storm-4.mp3"
+        }
+      ]
+    }
+  ],
+  "stickers": [
+    {
+      "id": "shark",
+      "image": "media/images/shark.webp"
+    },
+    {
+      "id": "owl",
+      "image": "media/images/owl.webp"
+    },
+    {
+      "id": "chimp",
+      "image": "media/images/chimp.webp"
+    },
+    {
+      "id": "queen",
+      "image": "media/images/queen.webp"
+    },
+    {
+      "id": "star",
+      "image": "media/images/star.webp"
+    },
+    {
+      "id": "flower",
+      "image": "media/images/flower.webp"
+    }
+  ]
+}

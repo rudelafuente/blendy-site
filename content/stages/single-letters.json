@@ -1,0 +1,292 @@
+{
+  "id": "single-letters",
+  "title": "Single letters",
+  "colour": "--color-consonant",
+  "kind": "letters",
+  "newSounds": [
+    {
+      "id": "s",
+      "ipa": "s",
+      "audio": "media/sounds/s.mp3"
+    },
+    {
+      "id": "a",
+      "ipa": "æ",
+      "audio": "media/sounds/a.mp3"
+    },
+    {
+      "id": "t",
+      "ipa": "t",
+      "audio": "media/sounds/t.mp3"
+    },
+    {
+      "id": "p",
+      "ipa": "p",
+      "audio": "media/sounds/p.mp3"
+    },
+    {
+      "id": "i",
+      "ipa": "ɪ",
+      "audio": "media/sounds/i.mp3"
+    },
+    {
+      "id": "n",
+      "ipa": "n",
+      "audio": "media/sounds/n.mp3"
+    },
+    {
+      "id": "m",
+      "ipa": "m",
+      "audio": "media/sounds/m.mp3"
+    },
+    {
+      "id": "d",
+      "ipa": "d",
+      "audio": "media/sounds/d.mp3"
+    },
+    {
+      "id": "g",
+      "ipa": "ɡ",
+      "audio": "media/sounds/g.mp3"
+    },
+    {
+      "id": "o",
+      "ipa": "ɒ",
+      "audio": "media/sounds/o.mp3"
+    },
+    {
+      "id": "k",
+      "ipa": "k",
+      "audio": "media/sounds/k.mp3"
+    },
+    {
+      "id": "e",
+      "ipa": "e",
+      "audio": "media/sounds/e.mp3"
+    },
+    {
+      "id": "u",
+      "ipa": "ʌ",
+      "audio": "media/sounds/u.mp3"
+    },
+    {
+      "id": "r",
+      "ipa": "r",
+      "audio": "media/sounds/r.mp3"
+    },
+    {
+      "id": "h",
+      "ipa": "h",
+      "audio": "media/sounds/h.mp3"
+    },
+    {
+      "id": "b",
+      "ipa": "b",
+      "audio": "media/sounds/b.mp3"
+    },
+    {
+      "id": "f",
+      "ipa": "f",
+      "audio": "media/sounds/f.mp3"
+    },
+    {
+      "id": "l",
+      "ipa": "l",
+      "audio": "media/sounds/l.mp3"
+    }
+  ],
+  "newGpcs": [
+    {
+      "id": "s",
+      "grapheme": "s",
+      "soundId": "s",
+      "kind": "single",
+      "example": "sun"
+    },
+    {
+      "id": "a",
+      "grapheme": "a",
+      "soundId": "a",
+      "kind": "single",
+      "example": "ant",
+      "vowel": true
+    },
+    {
+      "id": "t",
+      "grapheme": "t",
+      "soundId": "t",
+      "kind": "single",
+      "example": "tap"
+    },
+    {
+      "id": "p",
+      "grapheme": "p",
+      "soundId": "p",
+      "kind": "single",
+      "example": "pig"
+    },
+    {
+      "id": "i",
+      "grapheme": "i",
+      "soundId": "i",
+      "kind": "single",
+      "example": "ink",
+      "vowel": true
+    },
+    {
+      "id": "n",
+      "grapheme": "n",
+      "soundId": "n",
+      "kind": "single",
+      "example": "nut"
+    },
+    {
+      "id": "m",
+      "grapheme": "m",
+      "soundId": "m",
+      "kind": "single",
+      "example": "mug"
+    },
+    {
+      "id": "d",
+      "grapheme": "d",
+      "soundId": "d",
+      "kind": "single",
+      "example": "dog"
+    },
+    {
+      "id": "g",
+      "grapheme": "g",
+      "soundId": "g",
+      "kind": "single",
+      "example": "goat"
+    },
+    {
+      "id": "o",
+      "grapheme": "o",
+      "soundId": "o",
+      "kind": "single",
+      "example": "octopus",
+      "vowel": true
+    },
+    {
+      "id": "c",
+      "grapheme": "c",
+      "soundId": "k",
+      "kind": "single",
+      "example": "cat"
+    },
+    {
+      "id": "k",
+      "grapheme": "k",
+      "soundId": "k",
+      "kind": "single",
+      "example": "kite"
+    },
+    {
+      "id": "ck",
+      "grapheme": "ck",
+      "soundId": "k",
+      "kind": "digraph",
+      "example": "duck"
+    },
+    {
+      "id": "e",
+      "grapheme": "e",
+      "soundId": "e",
+      "kind": "single",
+      "example": "egg",
+      "vowel": true
+    },
+    {
+      "id": "u",
+      "grapheme": "u",
+      "soundId": "u",
+      "kind": "single",
+      "example": "umbrella",
+      "vowel": true
+    },
+    {
+      "id": "r",
+      "grapheme": "r",
+      "soundId": "r",
+      "kind": "single",
+      "example": "rat"
+    },
+    {
+      "id": "h",
+      "grapheme": "h",
+      "soundId": "h",
+      "kind": "single",
+      "example": "hat"
+    },
+    {
+      "id": "b",
+      "grapheme": "b",
+      "soundId": "b",
+      "kind": "single",
+      "example": "bat"
+    },
+    {
+      "id": "f",
+      "grapheme": "f",
+      "soundId": "f",
+      "kind": "single",
+      "example": "fan"
+    },
+    {
+      "id": "ff",
+      "grapheme": "ff",
+      "soundId": "f",
+      "kind": "digraph",
+      "example": "muffin"
+    },
+    {
+      "id": "l",
+      "grapheme": "l",
+      "soundId": "l",
+      "kind": "single",
+      "example": "log"
+    },
+    {
+      "id": "ll",
+      "grapheme": "ll",
+      "soundId": "l",
+      "kind": "digraph",
+      "example": "bell"
+    },
+    {
+      "id": "ss",
+      "grapheme": "ss",
+      "soundId": "s",
+      "kind": "digraph",
+      "example": "dress"
+    }
+  ],
+  "stickers": [
+    {
+      "id": "kite",
+      "image": "media/images/kite.webp"
+    },
+    {
+      "id": "drum",
+      "image": "media/images/drum.webp"
+    },
+    {
+      "id": "guitar",
+      "image": "media/images/guitar.webp"
+    },
+    {
+      "id": "globe",
+      "image": "media/images/globe.webp"
+    },
+    {
+      "id": "umbrella",
+      "image": "media/images/umbrella.webp"
+    },
+    {
+      "id": "igloo",
+      "image": "media/images/igloo.webp"
+    }
+  ]
+}
